@@ -10,7 +10,7 @@ from openpilot.system.ui.widgets.label import gui_label
 
 
 class PrimeWidget(Widget):
-  """Widget for displaying comma prime subscription status"""
+  """Widget for displaying nmk prime subscription status"""
 
   PRIME_BG_COLOR = rl.Color(51, 51, 51, 255)
 
@@ -35,7 +35,7 @@ class PrimeWidget(Widget):
     # Description with wrapping
     desc_y = y + 140
     font = gui_app.font(FontWeight.NORMAL)
-    wrapped_text = "\n".join(wrap_text(font, tr("Become a comma prime member at connect.comma.ai"), 56, int(w)))
+    wrapped_text = "\n".join(wrap_text(font, tr("Become a nmk prime member at connect.nmk.ai"), 56, int(w)))
     text_size = measure_text_cached(font, wrapped_text, 56)
     rl.draw_text_ex(font, wrapped_text, rl.Vector2(x, desc_y), 56, 0, rl.WHITE)
 
@@ -60,4 +60,4 @@ class PrimeWidget(Widget):
 
     font = gui_app.font(FontWeight.BOLD)
     rl.draw_text_ex(font, tr("✓ SUBSCRIBED"), rl.Vector2(x, y), 41, 0, rl.Color(134, 255, 78, 255))
-    rl.draw_text_ex(font, tr("comma prime"), rl.Vector2(x, y + 61), 75, 0, rl.WHITE)
+    rl.draw_text_ex(font, tr("nmk prime"), rl.Vector2(x, y + 61), 75, 0, rl.WHITE)

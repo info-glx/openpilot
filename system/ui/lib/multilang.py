@@ -2,6 +2,7 @@ from importlib.resources import files
 import json
 import os
 import re
+import unicodedata
 from openpilot.common.basedir import BASEDIR
 from openpilot.common.swaglog import cloudlog
 
@@ -16,6 +17,7 @@ TRANSLATIONS_DIR = UI_DIR.joinpath("translations")
 LANGUAGES_FILE = TRANSLATIONS_DIR.joinpath("languages.json")
 
 UNIFONT_LANGUAGES = [
+  "ar",
   "th",
   "zh-CHT",
   "zh-CHS",
@@ -32,12 +34,120 @@ PLURAL_SELECTORS = {
   'es': lambda n: 0 if n == 1 else 1,
   'tr': lambda n: 0 if n == 1 else 1,
   'uk': lambda n: 0 if n % 10 == 1 and n % 100 != 11 else (1 if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 2),
+  'ar': lambda n: 0 if n == 0 else (1 if n == 1 else (2 if n == 2 else (3 if 3 <= n % 100 <= 10 else (4 if 11 <= n % 100 <= 99 else 5)))),
   'th': lambda n: 0,
   'zh-CHT': lambda n: 0,
   'zh-CHS': lambda n: 0,
   'ko': lambda n: 0,
   'ja': lambda n: 0,
 }
+
+_ARABIC_FORMS = {
+  '\u0621': ('\ufe80', None, None, None), '\u0622': ('\ufe81', '\ufe82', None, None),
+  '\u0623': ('\ufe83', '\ufe84', None, None), '\u0624': ('\ufe85', '\ufe86', None, None),
+  '\u0625': ('\ufe87', '\ufe88', None, None), '\u0626': ('\ufe89', '\ufe8a', '\ufe8b', '\ufe8c'),
+  '\u0627': ('\ufe8d', '\ufe8e', None, None), '\u0628': ('\ufe8f', '\ufe90', '\ufe91', '\ufe92'),
+  '\u0629': ('\ufe93', '\ufe94', None, None), '\u062a': ('\ufe95', '\ufe96', '\ufe97', '\ufe98'),
+  '\u062b': ('\ufe99', '\ufe9a', '\ufe9b', '\ufe9c'), '\u062c': ('\ufe9d', '\ufe9e', '\ufe9f', '\ufea0'),
+  '\u062d': ('\ufea1', '\ufea2', '\ufea3', '\ufea4'), '\u062e': ('\ufea5', '\ufea6', '\ufea7', '\ufea8'),
+  '\u062f': ('\ufea9', '\ufeaa', None, None), '\u0630': ('\ufeab', '\ufeac', None, None),
+  '\u0631': ('\ufead', '\ufeae', None, None), '\u0632': ('\ufeaf', '\ufeb0', None, None),
+  '\u0633': ('\ufeb1', '\ufeb2', '\ufeb3', '\ufeb4'), '\u0634': ('\ufeb5', '\ufeb6', '\ufeb7', '\ufeb8'),
+  '\u0635': ('\ufeb9', '\ufeba', '\ufebb', '\ufebc'), '\u0636': ('\ufebd', '\ufebe', '\ufebf', '\ufec0'),
+  '\u0637': ('\ufec1', '\ufec2', '\ufec3', '\ufec4'), '\u0638': ('\ufec5', '\ufec6', '\ufec7', '\ufec8'),
+  '\u0639': ('\ufec9', '\ufeca', '\ufecb', '\ufecc'), '\u063a': ('\ufecd', '\ufece', '\ufecf', '\ufed0'),
+  '\u0641': ('\ufed1', '\ufed2', '\ufed3', '\ufed4'), '\u0642': ('\ufed5', '\ufed6', '\ufed7', '\ufed8'),
+  '\u0643': ('\ufed9', '\ufeda', '\ufedb', '\ufedc'), '\u0644': ('\ufedd', '\ufede', '\ufedf', '\ufee0'),
+  '\u0645': ('\ufee1', '\ufee2', '\ufee3', '\ufee4'), '\u0646': ('\ufee5', '\ufee6', '\ufee7', '\ufee8'),
+  '\u0647': ('\ufee9', '\ufeea', '\ufeeb', '\ufeec'), '\u0648': ('\ufeed', '\ufeee', None, None),
+  '\u0649': ('\ufeef', '\ufef0', None, None), '\u064a': ('\ufef1', '\ufef2', '\ufef3', '\ufef4'),
+  '\u0671': ('\ufb50', '\ufb51', None, None), '\u067e': ('\ufb56', '\ufb57', '\ufb58', '\ufb59'),
+  '\u0686': ('\ufb7a', '\ufb7b', '\ufb7c', '\ufb7d'), '\u06a4': ('\ufb6a', '\ufb6b', '\ufb6c', '\ufb6d'),
+  '\u06af': ('\ufb92', '\ufb93', '\ufb94', '\ufb95'), '\u06cc': ('\ufbfc', '\ufbfd', '\ufbfe', '\ufbff'),
+}
+_ARABIC_DIACRITICS = set(chr(c) for c in range(0x064b, 0x0660))
+_ARABIC_RANGES = ((0x0600, 0x06ff), (0x0750, 0x077f), (0x08a0, 0x08ff), (0xfb50, 0xfdff), (0xfe70, 0xfeff))
+
+
+def _is_arabic_char(ch: str) -> bool:
+  cp = ord(ch)
+  return any(start <= cp <= end for start, end in _ARABIC_RANGES)
+
+
+def _is_strong_ltr(ch: str) -> bool:
+  return unicodedata.bidirectional(ch) in ('L',)
+
+
+def _can_connect_before(ch: str) -> bool:
+  forms = _ARABIC_FORMS.get(ch)
+  return bool(forms and forms[1])
+
+
+def _can_connect_after(ch: str) -> bool:
+  forms = _ARABIC_FORMS.get(ch)
+  return bool(forms and forms[2])
+
+
+def _shape_arabic_run(text: str) -> str:
+  chars = list(text)
+  shaped: list[str] = []
+  for i, ch in enumerate(chars):
+    forms = _ARABIC_FORMS.get(ch)
+    if not forms:
+      shaped.append(ch)
+      continue
+
+    prev_ch = next((chars[j] for j in range(i - 1, -1, -1) if chars[j] not in _ARABIC_DIACRITICS), '')
+    next_ch = next((chars[j] for j in range(i + 1, len(chars)) if chars[j] not in _ARABIC_DIACRITICS), '')
+    connect_prev = _can_connect_after(prev_ch) and _can_connect_before(ch)
+    connect_next = _can_connect_after(ch) and _can_connect_before(next_ch)
+
+    if connect_prev and connect_next and forms[3]:
+      shaped.append(forms[3])
+    elif connect_prev and forms[1]:
+      shaped.append(forms[1])
+    elif connect_next and forms[2]:
+      shaped.append(forms[2])
+    else:
+      shaped.append(forms[0])
+  return ''.join(shaped)
+
+
+def _first_strong_is_arabic(text: str) -> bool:
+  for ch in text:
+    if _is_arabic_char(ch):
+      return True
+    if _is_strong_ltr(ch):
+      return False
+  return False
+
+
+def _shape_arabic_for_ltr_renderer(text: str) -> str:
+  if not any(_is_arabic_char(ch) for ch in text):
+    return text
+
+  runs: list[tuple[bool, str]] = []
+  current: list[str] = []
+  current_is_arabic: bool | None = None
+
+  for ch in text:
+    is_arabic = _is_arabic_char(ch) or ch in _ARABIC_DIACRITICS
+    if current and is_arabic != current_is_arabic:
+      runs.append((bool(current_is_arabic), ''.join(current)))
+      current = []
+    current.append(ch)
+    current_is_arabic = is_arabic
+
+  if current:
+    runs.append((bool(current_is_arabic), ''.join(current)))
+
+  visual_runs = []
+  for is_arabic, run in runs:
+    visual_runs.append(_shape_arabic_run(run)[::-1] if is_arabic else run)
+
+  if _first_strong_is_arabic(text):
+    visual_runs.reverse()
+  return ''.join(visual_runs)
 
 
 def _parse_quoted(s: str) -> str:
@@ -192,6 +302,11 @@ class Multilang:
         return forms[idx]
     return singular if n == 1 else plural
 
+  def display_text(self, text: str) -> str:
+    if self._language == "ar":
+      return _shape_arabic_for_ltr_renderer(text)
+    return text
+
   def _load_languages(self):
     with LANGUAGES_FILE.open(encoding='utf-8') as f:
       self.languages = json.load(f)
@@ -207,6 +322,7 @@ multilang = Multilang()
 multilang.setup()
 
 tr, trn = multilang.tr, multilang.trn
+display_text = multilang.display_text
 
 
 # no-op marker for static strings translated later

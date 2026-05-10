@@ -11,6 +11,7 @@ from openpilot.system.ui.lib.text_measure import measure_text_cached
 from openpilot.system.ui.lib.utils import GuiStyleContext
 from openpilot.system.ui.lib.emoji import find_emoji, emoji_tex
 from openpilot.system.ui.lib.wrap_text import wrap_text
+from openpilot.system.ui.lib.multilang import display_text
 
 ICON_PADDING = 15
 
@@ -98,7 +99,7 @@ def gui_text_box(
     rl.gui_set_font(gui_app.font(font_weight))
 
   with GuiStyleContext(styles):
-    rl.gui_label(rect, text)
+    rl.gui_label(rect, display_text(text))
 
   if font_weight != FontWeight.NORMAL:
     rl.gui_set_font(gui_app.font(FontWeight.NORMAL))

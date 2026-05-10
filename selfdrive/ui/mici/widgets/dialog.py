@@ -8,6 +8,7 @@ from openpilot.system.ui.widgets.label import UnifiedLabel
 from openpilot.system.ui.widgets.mici_keyboard import MiciKeyboard
 from openpilot.system.ui.lib.text_measure import measure_text_cached
 from openpilot.system.ui.lib.application import gui_app, FontWeight, MousePos
+from openpilot.system.ui.lib.multilang import tr
 from openpilot.system.ui.widgets.slider import RedBigSlider, BigSlider
 from openpilot.common.filter_simple import FirstOrderFilter
 from openpilot.selfdrive.ui.mici.widgets.button import BigCircleButton, BigButton, GreyBigButton
@@ -46,9 +47,9 @@ class BigConfirmationDialog(BigDialogBase):
 
     self._slider: BigSlider | RedBigSlider
     if red:
-      self._slider = self._child(RedBigSlider(title, icon, confirm_callback=self._on_confirm))
+      self._slider = self._child(RedBigSlider(tr(title), icon, confirm_callback=self._on_confirm))
     else:
-      self._slider = self._child(BigSlider(title, icon, confirm_callback=self._on_confirm))
+      self._slider = self._child(BigSlider(tr(title), icon, confirm_callback=self._on_confirm))
     self._slider.set_enabled(lambda: self.enabled and not self.is_dismissing)  # for nav stack + NavWidget
 
   def _on_confirm(self):

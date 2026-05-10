@@ -25,7 +25,7 @@ class SunnylinkConsentPage(NavScroller):
     self._scroller.add_widgets([
       GreyBigButton("sunnylink", "scroll to continue",
                     gui_app.texture("../../sunnypilot/selfdrive/assets/logo.png", 64, 64)),
-      GreyBigButton("", "sunnylink enables secured remote access to your comma device from anywhere."),
+      GreyBigButton("", "sunnylink enables secured remote access to your nmk device from anywhere."),
       self._accept_button,
       self._decline_button,
     ])

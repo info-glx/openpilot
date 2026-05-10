@@ -24,7 +24,7 @@ class SunnylinkConsentPage(Widget):
 
     self._content = [
       {
-        "text": tr("sunnylink enables secured remote access to your comma device from anywhere, " +
+        "text": tr("sunnylink enables secured remote access to your nmk device from anywhere, " +
                    "including settings management, remote monitoring, real-time dashboard, etc."),
         "primary_btn": tr("Enable"),
         "secondary_btn": tr("Disable"),
