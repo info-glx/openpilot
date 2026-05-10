@@ -69,6 +69,23 @@ _ARABIC_DIACRITICS = set(chr(c) for c in range(0x064b, 0x0660))
 _ARABIC_RANGES = ((0x0600, 0x06ff), (0x0750, 0x077f), (0x08a0, 0x08ff), (0xfb50, 0xfdff), (0xfe70, 0xfeff))
 
 
+_UNIFONT_CHAR_RANGES = (
+  (0x0600, 0x06FF), (0x0750, 0x077F), (0x08A0, 0x08FF), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF),  # Arabic
+  (0x0E00, 0x0E7F),  # Thai
+  (0x3040, 0x30FF), (0x31F0, 0x31FF),  # Japanese kana
+  (0x3400, 0x4DBF), (0x4E00, 0x9FFF), (0xF900, 0xFAFF),  # CJK ideographs
+  (0x1100, 0x11FF), (0x3130, 0x318F), (0xAC00, 0xD7AF),  # Hangul
+)
+
+
+def text_requires_unifont(text: str) -> bool:
+  for ch in text:
+    cp = ord(ch)
+    if any(start <= cp <= end for start, end in _UNIFONT_CHAR_RANGES):
+      return True
+  return False
+
+
 def _is_arabic_char(ch: str) -> bool:
   cp = ord(ch)
   return any(start <= cp <= end for start, end in _ARABIC_RANGES)

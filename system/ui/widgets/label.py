@@ -5,13 +5,13 @@ from itertools import zip_longest
 from typing import Union
 import pyray as rl
 
-from openpilot.system.ui.lib.application import gui_app, FontWeight, DEFAULT_TEXT_SIZE, DEFAULT_TEXT_COLOR, FONT_SCALE
+from openpilot.system.ui.lib.application import gui_app, FontWeight, DEFAULT_TEXT_SIZE, DEFAULT_TEXT_COLOR, FONT_SCALE, font_fallback
 from openpilot.system.ui.widgets import Widget
 from openpilot.system.ui.lib.text_measure import measure_text_cached
 from openpilot.system.ui.lib.utils import GuiStyleContext
 from openpilot.system.ui.lib.emoji import find_emoji, emoji_tex
 from openpilot.system.ui.lib.wrap_text import wrap_text
-from openpilot.system.ui.lib.multilang import display_text
+from openpilot.system.ui.lib.multilang import display_text, text_requires_unifont
 
 ICON_PADDING = 15
 
@@ -39,7 +39,9 @@ def gui_label(
   alignment_vertical: int = rl.GuiTextAlignmentVertical.TEXT_ALIGN_MIDDLE,
   elide_right: bool = True
 ):
-  font = gui_app.font(font_weight)
+  font = font_fallback(gui_app.font(font_weight))
+  if text_requires_unifont(text):
+    font = gui_app.font(FontWeight.UNIFONT)
   text_size = measure_text_cached(font, text, font_size)
   display_text = text
 
@@ -122,7 +124,7 @@ class Label(Widget):
 
     super().__init__()
     self._font_weight = font_weight
-    self._font = gui_app.font(self._font_weight)
+    self._font = font_fallback(gui_app.font(self._font_weight))
     self._font_size = font_size
     self._text_alignment = text_alignment
     self._text_alignment_vertical = text_alignment_vertical
@@ -150,6 +152,7 @@ class Label(Widget):
     self._emojis = []
     self._text_size = []
     text = _resolve_value(text)
+    self._font = gui_app.font(FontWeight.UNIFONT) if text_requires_unifont(text) else font_fallback(gui_app.font(self._font_weight))
 
     if self._elide_right:
       display_text = text
@@ -269,7 +272,7 @@ class UnifiedLabel(Widget):
     self._text = text
     self._font_size = font_size
     self._font_weight = font_weight
-    self._font = gui_app.font(self._font_weight)
+    self._font = font_fallback(gui_app.font(self._font_weight))
     self._text_color = text_color
     self._alignment = alignment
     self._alignment_vertical = alignment_vertical
@@ -362,7 +365,7 @@ class UnifiedLabel(Widget):
     """Update the font weight."""
     if self._font_weight != font_weight:
       self._font_weight = font_weight
-      self._font = gui_app.font(self._font_weight)
+      self._font = font_fallback(gui_app.font(self._font_weight))
       self._cached_text = None  # Invalidate cache
 
   def set_alignment(self, alignment: int):
