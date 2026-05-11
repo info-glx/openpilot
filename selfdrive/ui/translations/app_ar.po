@@ -175,7 +175,7 @@ msgstr "رفض وإلغاء تثبيت القائد الآلي"
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Developer"
-msgstr "المطور"
+msgstr "المطوّر"
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Device"
@@ -320,7 +320,7 @@ msgstr "إنهاء الإعداد"
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Firehose"
-msgstr "المشاركة الكاملة"
+msgstr "التدفق الكامل"
 
 #: openpilot/selfdrive/ui/layouts/settings/firehose.py
 msgid "Firehose Mode"
@@ -515,7 +515,7 @@ msgstr "مراجعة"
 
 #: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
 msgid "Re-enter the \"sunnylink\" panel to verify sponsorship status"
-msgstr "ادخل إلى لوحة \"sunnylink\" مرة أخرى للتحقق من حالة الرعاية"
+msgstr "ادخل إلى لوحة \"NMK\" مرة أخرى للتحقق من حالة الرعاية"
 
 #: openpilot/selfdrive/ui/layouts/settings/device.py
 msgid "Reboot"
@@ -651,7 +651,7 @@ msgstr "كلمة مرور نقطة الاتصال"
 
 #: openpilot/selfdrive/ui/layouts/settings/settings.py
 msgid "Toggles"
-msgstr "الخيارات"
+msgstr "المفاتيح"
 
 #: openpilot/selfdrive/ui/layouts/settings/developer.py
 msgid "UI Debug Mode"
@@ -1423,7 +1423,7 @@ msgid "Backup Settings"
 msgstr "نسخ الإعدادات احتياطيًا"
 
 msgid "Enable sunnylink"
-msgstr "تفعيل sunnylink"
+msgstr "تفعيل NMK"
 
 msgid "Not Paired"
 msgstr "غير مقترن"
@@ -1633,7 +1633,7 @@ msgid "device id"
 msgstr "معرف الجهاز"
 
 msgid "enable sunnylink"
-msgstr "تفعيل sunnylink"
+msgstr "تفعيل NMK"
 
 msgid "failed"
 msgstr "فشل"
@@ -1672,10 +1672,10 @@ msgid "sponsor tier"
 msgstr "مستوى الرعاية"
 
 msgid "sunnylink dongle id not found"
-msgstr "لم يتم العثور على معرف دونجل sunnylink"
+msgstr "لم يتم العثور على معرف دونجل NMK"
 
 msgid "sunnylink uploader"
-msgstr "رافع sunnylink"
+msgstr "رافع NMK"
 
 msgid "thanks"
 msgstr "شكرًا"
@@ -1687,7 +1687,7 @@ msgid "become a sunnypilot sponsor"
 msgstr "كن راعيًا للقائد الآلي"
 
 msgid "pair with sunnylink"
-msgstr "الاقتران مع sunnylink"
+msgstr "الاقتران مع NMK"
 
 msgid "Near"
 msgstr "قريب"
@@ -1867,16 +1867,16 @@ msgid "slide to forget"
 msgstr "اسحب للنسيان"
 
 msgid "sunnylink"
-msgstr "sunnylink"
+msgstr "NMK"
 
 msgid "Disable the sunnypilot Longitudinal Control (alpha) toggle to allow Intelligent Cruise Button Management."
-msgstr "Disable the القائد الآلي Longitudinal Control (alpha) toggle to allow Intelligent Cruise Button Management."
+msgstr "عطّل مفتاح التحكم الطولي في القائد الآلي (ألفا) للسماح بإدارة أزرار مثبت السرعة الذكية."
 
 msgid "Enable custom Short & Long press increments for cruise speed increase/decrease."
 msgstr "تفعيل زيادات مخصصة للضغط القصير والطويل عند رفع أو خفض سرعة المثبت."
 
 msgid "Enable toggle to allow the model to determine when to use sunnypilot ACC or sunnypilot End to End Longitudinal."
-msgstr "Enable toggle to allow the model to determine when to use القائد الآلي ACC or القائد الآلي End to End Longitudinal."
+msgstr "فعّل المفتاح للسماح للنموذج بتحديد وقت استخدام ACC الخاص بالقائد الآلي أو التحكم الطولي من طرف إلى طرف الخاص بالقائد الآلي."
 
 msgid "Intelligent Cruise Button Management is currently unavailable on this platform."
 msgstr "إدارة أزرار مثبت السرعة الذكية غير متوفرة حاليًا على هذه المنصة."
@@ -1966,7 +1966,7 @@ msgid "Delay before lateral control resumes after the turn signal ends."
 msgstr "التأخير قبل استئناف التحكم الجانبي بعد انتهاء إشارة الانعطاف."
 
 msgid "Enable this to enforce sunnypilot to steer with Torque lateral control."
-msgstr "Enable this to enforce القائد الآلي to steer with Torque lateral control."
+msgstr "فعّل هذا لفرض التوجيه عبر التحكم الجانبي بالعزم في القائد الآلي."
 
 msgid "Pause lateral control with blinker when traveling below the desired speed selected."
 msgstr "إيقاف التحكم الجانبي مؤقتًا مع الإشارة عند القيادة بسرعة أقل من السرعة المختارة."
@@ -1981,7 +1981,7 @@ msgid "s"
 msgstr "ث"
 
 msgid "Choose how Automatic Lane Centering (ALC) behaves after the brake pedal is manually pressed in sunnypilot."
-msgstr "Choose how Automatic Lane Centering (ALC) behaves after the brake pedal is manually pressed in القائد الآلي."
+msgstr "اختر كيفية تصرّف التمركز التلقائي في المسار (ALC) بعد الضغط اليدوي على دواسة الفرامل في القائد الآلي."
 
 msgid "Disengage: ALC will disengage when the brake pedal is pressed."
 msgstr "إلغاء التفعيل: سيتم إلغاء تفعيل ALC عند الضغط على دواسة الفرامل."
@@ -2020,31 +2020,31 @@ msgid ", but we'll be here when you're ready to come back."
 msgstr "، وسنكون هنا عندما تكون جاهزًا للعودة."
 
 msgid "Are you sure you want to backup your current sunnypilot settings?"
-msgstr "Are you sure you want to backup your current القائد الآلي settings?"
+msgstr "هل أنت متأكد أنك تريد نسخ إعدادات القائد الآلي الحالية احتياطيًا؟"
 
 msgid "Are you sure you want to restore the last backed up sunnypilot settings?"
-msgstr "Are you sure you want to restore the last backed up القائد الآلي settings?"
+msgstr "هل أنت متأكد أنك تريد استعادة آخر نسخة احتياطية من إعدادات القائد الآلي؟"
 
 msgid "Become a sponsor of sunnypilot to get early access to sunnylink features when they become available."
-msgstr "Become a sponsor of القائد الآلي to get early access to sunnylink features when they become available."
+msgstr "كن راعيًا للقائد الآلي للحصول على وصول مبكر إلى ميزات NMK عند توفرها."
 
 msgid "Click the Sponsor button for more details"
 msgstr "اضغط زر الراعي لمزيد من التفاصيل"
 
 msgid "Enable sunnylink uploader (infrastructure test)"
-msgstr "تفعيل رافع sunnylink (اختبار البنية التحتية)"
+msgstr "تفعيل رافع NMK (اختبار البنية التحتية)"
 
 msgid "Enable sunnylink uploader to allow sunnypilot to upload your driving data to sunnypilot servers. "
-msgstr "Enable sunnylink uploader to allow القائد الآلي to upload your driving data to القائد الآلي servers. "
+msgstr "فعّل رافع NMK للسماح للقائد الآلي برفع بيانات قيادتك إلى خوادم القائد الآلي."
 
 msgid "For secure backup, restore, and remote configuration"
 msgstr "للنسخ الاحتياطي والاستعادة والتهيئة عن بعد بأمان"
 
 msgid "Not going to lie, it's sad to see you disabled sunnylink"
-msgstr "بصراحة، من المؤسف رؤية تعطيلك لـ sunnylink"
+msgstr "بصراحة، من المؤسف رؤية تعطيلك لـ NMK"
 
 msgid "Pair your GitHub account to grant your device sponsor benefits, including API access on sunnylink."
-msgstr "اقرن حساب GitHub لمنح جهازك مزايا الرعاية، بما في ذلك الوصول إلى API على sunnylink."
+msgstr "اقرن حساب GitHub لمنح جهازك مزايا الرعاية، بما في ذلك الوصول إلى API على NMK."
 
 msgid "Please reboot and try again."
 msgstr "يرجى إعادة التشغيل والمحاولة مرة أخرى."
@@ -2062,19 +2062,19 @@ msgid "THANKS ♥"
 msgstr "شكرًا ♥"
 
 msgid "This is the master switch, it will allow you to cutoff any sunnylink requests should you want to do that."
-msgstr "هذا هو المفتاح الرئيسي، ويسمح لك بإيقاف أي طلبات sunnylink إذا أردت ذلك."
+msgstr "هذا هو المفتاح الرئيسي، ويسمح لك بإيقاف أي طلبات NMK إذا أردت ذلك."
 
 msgid "This may be due to weak internet connection or sunnylink registration issue. "
-msgstr "قد يكون ذلك بسبب ضعف الاتصال بالإنترنت أو مشكلة في تسجيل sunnylink. "
+msgstr "قد يكون ذلك بسبب ضعف الاتصال بالإنترنت أو مشكلة في تسجيل NMK. "
 
 msgid "Unable to restore the settings, try again later."
 msgstr "تعذرت استعادة الإعدادات، حاول لاحقًا."
 
 msgid "Welcome back!! We're excited to see you've enabled sunnylink again!"
-msgstr "مرحبًا بعودتك! يسعدنا أنك فعّلت sunnylink مرة أخرى!"
+msgstr "مرحبًا بعودتك! يسعدنا أنك فعّلت NMK مرة أخرى!"
 
 msgid "sunnylink Dongle ID not found. "
-msgstr "لم يتم العثور على معرف دونجل sunnylink. "
+msgstr "لم يتم العثور على معرف دونجل NMK. "
 
 msgid "This feature is unavailable because sunnypilot Longitudinal Control (Alpha) is not enabled."
 msgstr "This feature is unavailable because القائد الآلي Longitudinal Control (Alpha) is not enabled."
