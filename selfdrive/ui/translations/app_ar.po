@@ -1867,16 +1867,16 @@ msgid "slide to forget"
 msgstr "اسحب للنسيان"
 
 msgid "sunnylink"
-msgstr "sunnylink"
+msgstr "NMK"
 
 msgid "Disable the sunnypilot Longitudinal Control (alpha) toggle to allow Intelligent Cruise Button Management."
-msgstr "Disable the القائد الآلي Longitudinal Control (alpha) toggle to allow Intelligent Cruise Button Management."
+msgstr "عطّل مفتاح التحكم الطولي في القائد الآلي (ألفا) للسماح بإدارة أزرار مثبت السرعة الذكية."
 
 msgid "Enable custom Short & Long press increments for cruise speed increase/decrease."
 msgstr "تفعيل زيادات مخصصة للضغط القصير والطويل عند رفع أو خفض سرعة المثبت."
 
 msgid "Enable toggle to allow the model to determine when to use sunnypilot ACC or sunnypilot End to End Longitudinal."
-msgstr "Enable toggle to allow the model to determine when to use القائد الآلي ACC or القائد الآلي End to End Longitudinal."
+msgstr "فعّل المفتاح للسماح للنموذج بتحديد وقت استخدام ACC الخاص بالقائد الآلي أو التحكم الطولي من طرف إلى طرف الخاص بالقائد الآلي."
 
 msgid "Intelligent Cruise Button Management is currently unavailable on this platform."
 msgstr "إدارة أزرار مثبت السرعة الذكية غير متوفرة حاليًا على هذه المنصة."
@@ -1966,7 +1966,7 @@ msgid "Delay before lateral control resumes after the turn signal ends."
 msgstr "التأخير قبل استئناف التحكم الجانبي بعد انتهاء إشارة الانعطاف."
 
 msgid "Enable this to enforce sunnypilot to steer with Torque lateral control."
-msgstr "Enable this to enforce القائد الآلي to steer with Torque lateral control."
+msgstr "فعّل هذا لفرض التوجيه عبر التحكم الجانبي بالعزم في القائد الآلي."
 
 msgid "Pause lateral control with blinker when traveling below the desired speed selected."
 msgstr "إيقاف التحكم الجانبي مؤقتًا مع الإشارة عند القيادة بسرعة أقل من السرعة المختارة."
@@ -1981,7 +1981,7 @@ msgid "s"
 msgstr "ث"
 
 msgid "Choose how Automatic Lane Centering (ALC) behaves after the brake pedal is manually pressed in sunnypilot."
-msgstr "Choose how Automatic Lane Centering (ALC) behaves after the brake pedal is manually pressed in القائد الآلي."
+msgstr "اختر كيفية تصرّف التمركز التلقائي في المسار (ALC) بعد الضغط اليدوي على دواسة الفرامل في القائد الآلي."
 
 msgid "Disengage: ALC will disengage when the brake pedal is pressed."
 msgstr "إلغاء التفعيل: سيتم إلغاء تفعيل ALC عند الضغط على دواسة الفرامل."
