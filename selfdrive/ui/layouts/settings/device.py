@@ -157,8 +157,7 @@ class DeviceLayout(Widget):
         cloudlog.exception("invalid LiveTorqueParameters")
 
     desc += "<br><br>"
-    desc += tr("sunnypilot is continuously calibrating, resetting is rarely required. " +
-               "Resetting calibration will restart sunnypilot if the car is powered on.")
+    desc += "القائد الآلي يعاير باستمرار، نادرا ما تحتاج لإعادة الضبط. إعادة المعايرة ستعيد تشغيل القائد الآلي إذا كانت السيارة قيد التشغيل."
 
     self._reset_calib_btn.set_description(desc)
 

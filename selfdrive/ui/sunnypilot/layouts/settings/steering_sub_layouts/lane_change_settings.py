@@ -48,8 +48,7 @@ class LaneChangeSettingsLayout(Widget):
     self._bsm_delay = toggle_item_sp(
       param="AutoLaneChangeBsmDelay",
       title=lambda: tr("Auto Lane Change: Delay with Blind Spot"),
-      description=lambda: tr("Toggle to enable a delay timer for seamless lane changes when blind spot monitoring " +
-                             "(BSM) detects a obstructing vehicle, ensuring safe maneuvering."),
+      description=lambda: "فعل لتمكين مؤقت تأخير لتغيير المسار بسلاسة عند اكتشاف نظام النقطة العمياء (BSM) لمركبة معترضة، لضمان المناورة الآمنة.",
     )
 
     items = [
