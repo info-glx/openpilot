@@ -13,8 +13,8 @@ from openpilot.system.ui.widgets import Widget
 
 CHEVRON_INFO_DESCRIPTION = {
   "enabled": tr_noop("Display useful metrics below the chevron that tracks the lead car " +
-                     "only applicable to cars with sunnypilot longitudinal control."),
-  "disabled": tr_noop("This feature requires sunnypilot longitudinal control to be available.")
+                     "تنطبق فقط على السيارات ذات التحكم الطولي للقائد الآلي."),
+  "disabled": tr_noop("تتطلب هذه الميزة تفعيل التحكم الطولي للقائد الآلي.")
 }
 
 
@@ -52,9 +52,7 @@ class VisualsLayout(Widget):
       ),
       "RoadNameToggle": (
         lambda: tr("Display Road Name"),
-        tr("Displays the name of the road the car is traveling on." +
-           "<br>The OpenStreetMap database of the location must be downloaded from " +
-           "the OSM panel to fetch the road name."),
+        tr("يعرض اسم الطريق الذي تسير عليه السيارة.<br>يجب تحميل قاعدة بيانات OpenStreetMap للموقع من لوحة OSM لجلب اسم الطريق."),
         None,
       ),
       "GreenLightAlert": (

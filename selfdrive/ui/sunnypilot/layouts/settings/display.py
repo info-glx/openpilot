@@ -51,9 +51,7 @@ class DisplayLayout(Widget):
     self._interactivity_timeout = option_item_sp(
       param="InteractivityTimeout",
       title=lambda: tr("Interactivity Timeout"),
-      description=lambda: tr("Apply a custom timeout for settings UI." +
-                             "<br>This is the time after which settings UI closes automatically " +
-                             "if user is not interacting with the screen."),
+      description=lambda: "تطبيق مهلة مخصصة لواجهة الإعدادات.<br>هذه هي المدة التي تغلق بعدها واجهة الإعدادات تلقائيا إذا لم يتفاعل المستخدم مع الشاشة.",
       min_value=0,
       max_value=120,
       value_change_step=10,
