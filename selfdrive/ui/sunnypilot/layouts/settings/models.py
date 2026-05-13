@@ -49,7 +49,7 @@ class ModelsLayout(Widget):
 
   def _initialize_items(self):
     self.current_model_item = ListItemSP(
-      title=tr("Current Model"),
+      title=tr("النموذج الحالي"),
       description="",
       action_item=NoElideButtonAction(tr("SELECT")),
       callback=self._handle_current_model_clicked
@@ -61,12 +61,12 @@ class ModelsLayout(Widget):
     self.off_policy_label = progress_item(tr("Off-Policy Model"))
     self.on_policy_label = progress_item(tr("On-Policy Model"))
 
-    self.refresh_item = button_item(tr("Refresh Model List"), tr("REFRESH"), "",
+    self.refresh_item = button_item(tr("تحديث قائمة النماذج"), tr("REFRESH"), "",
                                     lambda: (ui_state.params.put("ModelManager_LastSyncTime", 0),
                                              gui_app.push_widget(alert_dialog(tr("Fetching Latest Models")))))
 
     self.clear_cache_item = ListItemSP(
-      title=tr("Clear Model Cache"),
+      title=tr("مسح ذاكرة النماذج"),
       description="",
       action_item=NoElideButtonAction(tr("CLEAR")),
       callback=self._clear_cache
@@ -80,7 +80,7 @@ class ModelsLayout(Widget):
                                                   lambda v: f"{int(round(v / 100 * (CV.MPH_TO_KPH if ui_state.is_metric else 1)))}" +
                                                             f" {'km/h' if ui_state.is_metric else 'mph'}")
 
-    self.lane_turn_desire_toggle = toggle_item_sp(tr("Use Lane Turn Desires"),
+    self.lane_turn_desire_toggle = toggle_item_sp(tr("استخدام رغبات تغيير المسار"),
                                                   tr("If you're driving at 20 mph (32 km/h) or below and have your blinker on," +
                                                      " the car will plan a turn in that direction at the nearest drivable path. " +
                                                      "This prevents situations (like at red lights) where the car might plan the wrong turn direction."),
@@ -90,7 +90,7 @@ class ModelsLayout(Widget):
                                         tr("Adjust the software delay when Live Learning Steer Delay is toggled off. The default software delay value is 0.2"),
                                         1, None, True, "", style.BUTTON_ACTION_WIDTH, None, True, lambda v: f"{v / 100:.2f}s")
 
-    self.lagd_toggle = toggle_item_sp(tr("Live Learning Steer Delay"), "", param="LagdToggle")
+    self.lagd_toggle = toggle_item_sp(tr("تعلم تأخير التوجيه المباشر"), "", param="LagdToggle")
 
     self.items = [self.current_model_item, self.cancel_download_item, self.supercombo_label, self.vision_label,
                   self.policy_label, self.off_policy_label, self.on_policy_label, self.refresh_item, self.clear_cache_item, self.lane_turn_desire_toggle,

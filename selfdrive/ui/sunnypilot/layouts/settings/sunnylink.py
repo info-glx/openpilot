@@ -39,7 +39,7 @@ class SunnylinkHeader(Widget):
     )
 
     self._description = UnifiedLabel(
-      text=tr("For secure backup, restore, and remote configuration"),
+      text=tr("للنسخ الاحتياطي والاستعادة والتهيئة عن بعد بأمان"),
       font_size=40,
       font_weight=FontWeight.NORMAL,
       text_color=rl.Color(0, 255, 0, 255),  # Green
@@ -50,8 +50,8 @@ class SunnylinkHeader(Widget):
     )
 
     self._sponsor_msg = UnifiedLabel(
-      text=tr("Sponsorship isn't required for basic backup/restore") + "\n" +
-           tr("Click the Sponsor button for more details"),
+      text=tr("الرعاية غير مطلوبة للنسخ الاحتياطي أو الاستعادة الأساسية") + "\n" +
+           tr("اضغط زر الراعي لمزيد من التفاصيل"),
       font_size=35,
       font_weight=FontWeight.NORMAL,
       text_color=rl.Color(255, 165, 0, 255),  # Orange
@@ -151,7 +151,7 @@ class SunnylinkLayout(Widget):
 
   def _initialize_items(self):
     self._sunnylink_toggle = toggle_item_sp(
-      title=tr("Enable sunnylink"),
+      title=tr("تفعيل القائد الآلي"),
       description=tr("This is the master switch, it will allow you to cutoff any sunnylink requests should you want to do that."),
       param="SunnylinkEnabled",
       callback=self._sunnylink_toggle_callback
@@ -161,21 +161,21 @@ class SunnylinkLayout(Widget):
     self._sunnylink_description.set_visible(False)
 
     self._sponsor_btn = button_item_sp(
-      title=tr("Sponsor Status"),
+      title=tr("حالة الرعاية"),
       button_text=tr("SPONSOR"),
       description=tr(
         "Become a sponsor of sunnypilot to get early access to sunnylink features when they become available."),
       callback=lambda: self._handle_pair_btn(False)
     )
     self._pair_btn = button_item_sp(
-      title=tr("Pair GitHub Account"),
+      title=tr("إقران حساب GitHub"),
       button_text=tr("Not Paired"),
       description=tr(
         "Pair your GitHub account to grant your device sponsor benefits, including API access on sunnylink."),
       callback=lambda: self._handle_pair_btn(True)
     )
     self._sunnylink_uploader_toggle = toggle_item_sp(
-      title=tr("Enable sunnylink uploader (infrastructure test)"),
+      title=tr("تفعيل رافع القائد الآلي (اختبار البنية التحتية)"),
       description=tr("Enable sunnylink uploader to allow sunnypilot to upload your driving data to sunnypilot servers. ") +
                   tr("(Only for highest tiers, and does NOT bring ANY benefit to you yet. We are just testing data volume.)"),
       param="EnableSunnylinkUploader"

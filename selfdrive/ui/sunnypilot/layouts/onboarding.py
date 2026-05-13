@@ -34,7 +34,7 @@ class SunnylinkConsentPage(Widget):
         "text": tr("sunnylink is designed to be enabled as part of sunnypilot's core functionality. " +
                    "If sunnylink is disabled, features such as settings management, remote monitoring, " +
                    "real-time dashboards will be unavailable."),
-        "secondary_btn": tr("Back"),
+        "secondary_btn": tr("رجوع"),
         "danger_btn": tr("Disable"),
         "highlight_primary": True
       }

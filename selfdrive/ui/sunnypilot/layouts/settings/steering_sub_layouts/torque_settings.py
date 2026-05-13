@@ -27,7 +27,7 @@ TORQUE_VERSIONS_PATH = os.path.join(BASEDIR, "sunnypilot", "selfdrive", "control
 class TorqueSettingsLayout(Widget):
   def __init__(self, back_btn_callback: Callable):
     super().__init__()
-    self._back_button = NavButton(tr("Back"))
+    self._back_button = NavButton(tr("رجوع"))
     self._back_button.set_click_callback(back_btn_callback)
     self._torque_version_dialog: TreeOptionDialog | None = None
     self.cached_torque_versions = {}
@@ -41,7 +41,7 @@ class TorqueSettingsLayout(Widget):
 
   def _initialize_items(self):
     self._torque_control_versions = ListItemSP(
-      title=tr("Torque Control Tune Version"),
+      title=tr("إصدار ضبط التحكم بالعزم"),
       description="Select the version of Torque Control Tune to use.",
       action_item=NoElideButtonAction(tr("SELECT")),
       callback=self._show_torque_version_dialog,

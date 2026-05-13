@@ -20,7 +20,7 @@ from openpilot.sunnypilot.selfdrive.controls.lib.auto_lane_change import AutoLan
 class LaneChangeSettingsLayout(Widget):
   def __init__(self, back_btn_callback: Callable):
     super().__init__()
-    self._back_button = NavButton(tr("Back"))
+    self._back_button = NavButton(tr("رجوع"))
     self._back_button.set_click_callback(back_btn_callback)
 
     items = self._initialize_items()

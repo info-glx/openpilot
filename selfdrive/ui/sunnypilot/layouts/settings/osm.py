@@ -46,11 +46,11 @@ class OSMLayout(Widget):
     self._scroller = Scroller(self.items, line_separator=True, spacing=0)
 
   def _initialize_items(self):
-    self._mapd_version = text_item(tr("Mapd Version"), lambda: ui_state.params.get("MapdVersion") or "Loading...")
-    self._delete_maps_btn = ListItemSP(tr("Downloaded Maps"), action_item=NoElideButtonAction(tr("DELETE"), enabled=True), callback=self._delete_maps)
-    self._progress = progress_item(tr("Downloading Map"))
-    self._update_btn = ListItemSP(tr("Database Update"), action_item=NoElideButtonAction(tr("CHECK"), enabled=True), callback=self._update_db)
-    self._country_btn = ListItemSP(tr("Country"), action_item=NoElideButtonAction(tr("SELECT"), enabled=True), callback=lambda: self._select_region("Country"))
+    self._mapd_version = text_item(tr("إصدار Mapd"), lambda: ui_state.params.get("MapdVersion") or "Loading...")
+    self._delete_maps_btn = ListItemSP(tr("الخرائط المحملة"), action_item=NoElideButtonAction(tr("DELETE"), enabled=True), callback=self._delete_maps)
+    self._progress = progress_item(tr("تحميل الخريطة"))
+    self._update_btn = ListItemSP(tr("تحديث قاعدة البيانات"), action_item=NoElideButtonAction(tr("CHECK"), enabled=True), callback=self._update_db)
+    self._country_btn = ListItemSP(tr("الدولة"), action_item=NoElideButtonAction(tr("SELECT"), enabled=True), callback=lambda: self._select_region("الدولة"))
     self._state_btn = ListItemSP(tr("State"), action_item=NoElideButtonAction(tr("SELECT"), enabled=True), callback=lambda: self._select_region("State"))
 
     self.items = [self._mapd_version, self._delete_maps_btn, self._progress, self._update_btn, self._country_btn, self._state_btn]
@@ -100,7 +100,7 @@ class OSMLayout(Widget):
                        lambda: ui_state.params.put_bool("OsmDbUpdatesCheck", True))
 
   def _select_region(self, region_type):
-    is_country = region_type == "Country"
+    is_country = region_type == "الدولة"
     btn = self._country_btn if is_country else self._state_btn
     btn.action_item.set_enabled(False)
     btn.action_item.set_text(tr("FETCHING..."))
@@ -116,7 +116,7 @@ class OSMLayout(Widget):
           self._update_labels()
       return
 
-    if region_type == "Country":
+    if region_type == "الدولة":
       ui_state.params.put_bool("OsmLocal", True)
       ui_state.params.remove("OsmStateName")
       ui_state.params.remove("OsmStateTitle")
@@ -125,14 +125,14 @@ class OSMLayout(Widget):
     name = next((n.data['display_name'] for n in locations if n.ref == ref), ref)
     ui_state.params.put(f"{key}Title", name)
 
-    if ref == "US" and region_type == "Country":
+    if ref == "US" and region_type == "الدولة":
       self._select_region("State")
     else:
       self._update_db()
 
   def _do_select_region(self, region_type, btn):
     base_url = "https://raw.githubusercontent.com/pfeiferj/openpilot-mapd/main/"
-    url = base_url + ("nation_bounding_boxes.json" if region_type == "Country" else "us_states_bounding_boxes.json")
+    url = base_url + ("nation_bounding_boxes.json" if region_type == "الدولة" else "us_states_bounding_boxes.json")
     try:
       data = requests.get(url, timeout=10).json()
       locations = sorted([TreeNode(ref=k, data={'display_name': v['full_name']}) for k, v in data.items()], key=lambda n: n.data['display_name'])
@@ -145,7 +145,7 @@ class OSMLayout(Widget):
     btn.action_item.set_enabled(True)
     btn.action_item.set_text(tr("SELECT"))
 
-    key = "OsmLocation" if region_type == "Country" else "OsmState"
+    key = "OsmLocation" if region_type == "الدولة" else "OsmState"
     current = ui_state.params.get(f"{key}Name") or ""
 
     dialog = TreeOptionDialog(tr(f"Select {region_type}"), [TreeFolder(folder="", nodes=locations)], current_ref=current, search_prompt="Perform a search")

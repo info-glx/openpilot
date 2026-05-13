@@ -46,7 +46,7 @@ class SpeedLimitSettingsLayout(Widget):
     super().__init__()
     self._current_panel = PanelType.SETTINGS
 
-    self._back_button = NavButton(tr("Back"))
+    self._back_button = NavButton(tr("رجوع"))
     self._back_button.set_click_callback(back_btn_callback)
 
     self._policy_layout = SpeedLimitPolicyLayout(lambda: self._set_current_panel(PanelType.SETTINGS))

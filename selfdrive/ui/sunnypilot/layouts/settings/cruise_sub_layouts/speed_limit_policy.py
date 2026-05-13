@@ -29,7 +29,7 @@ SPEED_LIMIT_POLICY_DESCRIPTIONS = [
 class SpeedLimitPolicyLayout(Widget):
   def __init__(self, back_btn_callback: Callable):
     super().__init__()
-    self._back_button = NavButton(tr("Back"))
+    self._back_button = NavButton(tr("رجوع"))
     self._back_button.set_click_callback(back_btn_callback)
 
     items = self._initialize_items()

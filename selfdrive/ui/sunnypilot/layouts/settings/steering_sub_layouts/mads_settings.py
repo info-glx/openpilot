@@ -17,9 +17,9 @@ from openpilot.system.ui.widgets.scroller_tici import Scroller
 from openpilot.system.ui.sunnypilot.widgets.list_view import multiple_button_item_sp, toggle_item_sp
 
 MADS_STEERING_MODE_OPTIONS = [
-  (tr("Remain Active"), tr_noop("Remain Active: ALC will remain active when the brake pedal is pressed.")),
-  (tr("Pause"), tr_noop("Pause: ALC will pause when the brake pedal is pressed.")),
-  (tr("Disengage"), tr_noop("Disengage: ALC will disengage when the brake pedal is pressed.")),
+  (tr("يبقى نشطاً"), tr_noop("يبقى نشطاً: التمركز يبقى مفعّلاً عند الضغط على دواسة الفرامل.")),
+  (tr("Pause"), tr_noop("إيقاف مؤقت: التمركز يتوقف عند الضغط على دواسة الفرامل.")),
+  (tr("إلغاء التحكم"), tr_noop("إلغاء التحكم: التمركز يُلغى عند الضغط على دواسة الفرامل.")),
 ]
 
 MADS_MAIN_CRUISE_BASE_DESC = tr("Note: For vehicles without LFA/LKAS button, disabling this will prevent lateral control engagement.")
@@ -37,7 +37,7 @@ STATUS_DISENGAGE_ONLY = tr("This platform only supports Disengage mode due to ve
 class MadsSettingsLayout(Widget):
   def __init__(self, back_btn_callback: Callable):
     super().__init__()
-    self._back_button = NavButton(tr("Back"))
+    self._back_button = NavButton(tr("رجوع"))
     self._back_button.set_click_callback(back_btn_callback)
     self._initialize_items()
     self._scroller = Scroller(self.items, line_separator=True, spacing=0)
