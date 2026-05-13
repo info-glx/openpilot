@@ -51,31 +51,31 @@ class ModelsLayout(Widget):
     self.current_model_item = ListItemSP(
       title=tr("النموذج الحالي"),
       description="",
-      action_item=NoElideButtonAction(tr("SELECT")),
+      action_item=NoElideButtonAction(tr("اختيار")),
       callback=self._handle_current_model_clicked
     )
 
-    self.supercombo_label = progress_item(tr("Driving Model"))
-    self.vision_label = progress_item(tr("Vision Model"))
-    self.policy_label = progress_item(tr("Policy Model"))
-    self.off_policy_label = progress_item(tr("Off-Policy Model"))
-    self.on_policy_label = progress_item(tr("On-Policy Model"))
+    self.supercombo_label = progress_item(tr("نموذج القيادة"))
+    self.vision_label = progress_item(tr("نموذج الرؤية"))
+    self.policy_label = progress_item(tr("نموذج السياسة"))
+    self.off_policy_label = progress_item(tr("نموذج خارج السياسة"))
+    self.on_policy_label = progress_item(tr("نموذج داخل السياسة"))
 
-    self.refresh_item = button_item(tr("تحديث قائمة النماذج"), tr("REFRESH"), "",
+    self.refresh_item = button_item(tr("تحديث قائمة النماذج"), tr("تحديث"), "",
                                     lambda: (ui_state.params.put("ModelManager_LastSyncTime", 0),
-                                             gui_app.push_widget(alert_dialog(tr("Fetching Latest Models")))))
+                                             gui_app.push_widget(alert_dialog(tr("جلب أحدث النماذج")))))
 
     self.clear_cache_item = ListItemSP(
       title=tr("مسح ذاكرة النماذج"),
       description="",
-      action_item=NoElideButtonAction(tr("CLEAR")),
+      action_item=NoElideButtonAction(tr("مسح")),
       callback=self._clear_cache
     )
 
-    self.cancel_download_item = button_item(tr("Cancel Download"), tr("Cancel"), "", lambda: ui_state.params.remove("ModelManager_DownloadIndex"))
+    self.cancel_download_item = button_item(tr("إلغاء التحميل"), tr("إلغاء"), "", lambda: ui_state.params.remove("ModelManager_DownloadIndex"))
 
-    self.lane_turn_value_control = option_item_sp(tr("Adjust Lane Turn Speed"), "LaneTurnValue", 500, 2000,
-                                                  tr("Set the maximum speed for lane turn desires. Default is 19 mph."),
+    self.lane_turn_value_control = option_item_sp(tr("ضبط سرعة تغيير المسار"), "LaneTurnValue", 500, 2000,
+                                                  tr("حدد السرعة القصوى لرغبات تغيير المسار. القيمة الافتراضية 19 ميل/س."),
                                                   int(round(100 / CV.MPH_TO_KPH)), None, True, "", style.BUTTON_ACTION_WIDTH, None, True,
                                                   lambda v: f"{int(round(v / 100 * (CV.MPH_TO_KPH if ui_state.is_metric else 1)))}" +
                                                             f" {'km/h' if ui_state.is_metric else 'mph'}")
@@ -86,8 +86,8 @@ class ModelsLayout(Widget):
                                                      "This prevents situations (like at red lights) where the car might plan the wrong turn direction."),
                                                   param="LaneTurnDesire")
 
-    self.delay_control = option_item_sp(tr("Adjust Software Delay"), "LagdToggleDelay", 5, 50,
-                                        tr("Adjust the software delay when Live Learning Steer Delay is toggled off. The default software delay value is 0.2"),
+    self.delay_control = option_item_sp(tr("ضبط تأخير البرنامج"), "LagdToggleDelay", 5, 50,
+                                        tr("ضبط تأخير البرنامج عند إيقاف تعلم تأخير التوجيه المباشر. القيمة الافتراضية 0.2"),
                                         1, None, True, "", style.BUTTON_ACTION_WIDTH, None, True, lambda v: f"{v / 100:.2f}s")
 
     self.lagd_toggle = toggle_item_sp(tr("تعلم تأخير التوجيه المباشر"), "", param="LagdToggle")
@@ -125,7 +125,7 @@ class ModelsLayout(Widget):
         self.clear_cache_item.action_item.set_value(f"{self.calculate_cache_size():.2f} MB")
 
     dialog = ConfirmDialog(tr("This will delete ALL downloaded models from the cache except the currently active model. Are you sure?"),
-                           tr("Clear Cache"), callback=_callback)
+                           tr("مسح الذاكرة المؤقتة"), callback=_callback)
     gui_app.push_widget(dialog)
 
   def _handle_bundle_download_progress(self):
@@ -181,14 +181,14 @@ class ModelsLayout(Widget):
         ui_state.params.remove("CalibrationParams")
         ui_state.params.remove("LiveTorqueParameters")
     msg = tr("Model download has started in the background. We suggest resetting calibration. Would you like to do that now?")
-    dialog = ConfirmDialog(msg, tr("Reset Calibration"), callback=_callback)
+    dialog = ConfirmDialog(msg, tr("إعادة ضبط المعايرة"), callback=_callback)
     gui_app.push_widget(dialog)
 
   def _on_model_selected(self, result):
     if result != DialogResult.CONFIRM:
       return
     selected_ref = self.model_dialog.selection_ref
-    if selected_ref == "Default":
+    if selected_ref == "افتراضي":
       ui_state.params.remove("ModelManager_ActiveBundle")
       self._show_reset_params_dialog()
     elif selected_bundle := next((bundle for bundle in self.model_manager.availableBundles if bundle.ref == selected_ref), None):
@@ -207,7 +207,7 @@ class ModelsLayout(Widget):
     for bundle in bundles:
       folders.setdefault(next((ov_ride.value for ov_ride in bundle.overrides if ov_ride.key == "folder"), ""), []).append(bundle)
 
-    folders_list = [TreeFolder("", [TreeNode("Default", {'display_name': tr("Default Model"), 'short_name': "Default"})])]
+    folders_list = [TreeFolder("", [TreeNode("افتراضي", {'display_name': tr("النموذج الافتراضي"), 'short_name': "افتراضي"})])]
     for folder, folder_bundles in sorted(folders.items(), key=lambda x: max((bundle.index for bundle in x[1]), default=-1), reverse=True):
       folder_bundles.sort(key=lambda bundle: bundle.index, reverse=True)
       name = folder + (f" - (Updated: {m.group(1)})" if folder_bundles and (m := re.search(r'\(([^)]*)\)[^(]*$', folder_bundles[0].displayName)) else "")
@@ -222,7 +222,7 @@ class ModelsLayout(Widget):
     favorites = set(favs.split(';')) if favs else set()
     folders_list = self._get_folders(favorites)
 
-    active_ref = self.model_manager.activeBundle.ref if self.model_manager.activeBundle else "Default"
+    active_ref = self.model_manager.activeBundle.ref if self.model_manager.activeBundle else "افتراضي"
     self.model_dialog = TreeOptionDialog(tr("Select a Model"), folders_list, active_ref, "ModelManager_Favs",
                                          get_folders_fn=self._get_folders, on_exit=self._on_model_selected)
     gui_app.push_widget(self.model_dialog)
@@ -243,7 +243,7 @@ class ModelsLayout(Widget):
     self._update_lagd_description(live_delay)
     self.model_manager = ui_state.sm["modelManagerSP"]
     self._handle_bundle_download_progress()
-    active_name = self.model_manager.activeBundle.internalName if self.model_manager and self.model_manager.activeBundle.ref else tr("Default Model")
+    active_name = self.model_manager.activeBundle.internalName if self.model_manager and self.model_manager.activeBundle.ref else tr("النموذج الافتراضي")
     self.current_model_item.action_item.set_value(active_name)
 
     if not ui_state.is_offroad():

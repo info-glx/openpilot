@@ -57,7 +57,7 @@ class DisplayLayout(Widget):
       min_value=0,
       max_value=120,
       value_change_step=10,
-      label_callback=lambda value: (tr("Default") if not value or value == 0 else
+      label_callback=lambda value: (tr("افتراضي") if not value or value == 0 else
                                     f"{value} s" if value < 60 else f"{int(value/60)} m"),
       inline=True
     )

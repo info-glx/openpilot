@@ -68,7 +68,7 @@ class SoftwareLayout(Widget):
     self._waiting_start_ts: float = 0.0
 
     # Branch switcher
-    self._branch_btn = button_item(lambda: tr("Target Branch"), lambda: tr("SELECT"), callback=self._on_select_branch)
+    self._branch_btn = button_item(lambda: tr("Target Branch"), lambda: tr("اختيار"), callback=self._on_select_branch)
     self._branch_btn.action_item.set_value(ui_state.params.get("UpdaterTargetBranch") or "")
     self._branch_dialog: MultiOptionDialog | None = None
 

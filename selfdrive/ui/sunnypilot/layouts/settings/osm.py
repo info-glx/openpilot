@@ -47,11 +47,11 @@ class OSMLayout(Widget):
 
   def _initialize_items(self):
     self._mapd_version = text_item(tr("إصدار Mapd"), lambda: ui_state.params.get("MapdVersion") or "Loading...")
-    self._delete_maps_btn = ListItemSP(tr("الخرائط المحملة"), action_item=NoElideButtonAction(tr("DELETE"), enabled=True), callback=self._delete_maps)
+    self._delete_maps_btn = ListItemSP(tr("الخرائط المحملة"), action_item=NoElideButtonAction(tr("حذف"), enabled=True), callback=self._delete_maps)
     self._progress = progress_item(tr("تحميل الخريطة"))
     self._update_btn = ListItemSP(tr("تحديث قاعدة البيانات"), action_item=NoElideButtonAction(tr("CHECK"), enabled=True), callback=self._update_db)
-    self._country_btn = ListItemSP(tr("الدولة"), action_item=NoElideButtonAction(tr("SELECT"), enabled=True), callback=lambda: self._select_region("الدولة"))
-    self._state_btn = ListItemSP(tr("State"), action_item=NoElideButtonAction(tr("SELECT"), enabled=True), callback=lambda: self._select_region("State"))
+    self._country_btn = ListItemSP(tr("الدولة"), action_item=NoElideButtonAction(tr("اختيار"), enabled=True), callback=lambda: self._select_region("الدولة"))
+    self._state_btn = ListItemSP(tr("State"), action_item=NoElideButtonAction(tr("اختيار"), enabled=True), callback=lambda: self._select_region("State"))
 
     self.items = [self._mapd_version, self._delete_maps_btn, self._progress, self._update_btn, self._country_btn, self._state_btn]
 
@@ -83,7 +83,7 @@ class OSMLayout(Widget):
       ui_state.params.remove(param)
 
     self._delete_maps_btn.action_item.set_enabled(True)
-    self._delete_maps_btn.action_item.set_text(tr("DELETE"))
+    self._delete_maps_btn.action_item.set_text(tr("حذف"))
     self._update_map_size()
 
   def _on_confirm_delete_maps(self):
@@ -143,7 +143,7 @@ class OSMLayout(Widget):
       locations.insert(0, TreeNode(ref="All", data={'display_name': tr("All states (~6.0 GB)")}))
 
     btn.action_item.set_enabled(True)
-    btn.action_item.set_text(tr("SELECT"))
+    btn.action_item.set_text(tr("اختيار"))
 
     key = "OsmLocation" if region_type == "الدولة" else "OsmState"
     current = ui_state.params.get(f"{key}Name") or ""

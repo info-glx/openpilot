@@ -162,14 +162,14 @@ class SunnylinkLayout(Widget):
 
     self._sponsor_btn = button_item_sp(
       title=tr("حالة الرعاية"),
-      button_text=tr("SPONSOR"),
+      button_text=tr("راعي"),
       description=tr(
         "Become a sponsor of sunnypilot to get early access to sunnylink features when they become available."),
       callback=lambda: self._handle_pair_btn(False)
     )
     self._pair_btn = button_item_sp(
       title=tr("إقران حساب GitHub"),
-      button_text=tr("Not Paired"),
+      button_text=tr("غير مقترن"),
       description=tr(
         "Pair your GitHub account to grant your device sponsor benefits, including API access on sunnylink."),
       callback=lambda: self._handle_pair_btn(True)
@@ -182,8 +182,8 @@ class SunnylinkLayout(Widget):
     )
     self._sunnylink_backup_restore_buttons = dual_button_item(
       description="",
-      left_text=tr("Backup Settings"),
-      right_text=tr("Restore Settings"),
+      left_text=tr("نسخ الإعدادات"),
+      right_text=tr("استعادة الإعدادات"),
       left_callback=self._handle_backup_btn,
       right_callback=self._handle_restore_btn
     )
@@ -223,7 +223,7 @@ class SunnylinkLayout(Widget):
       gui_app.push_widget(self._sunnylink_pairing_dialog)
 
   def _handle_backup_btn(self):
-    backup_dialog = ConfirmDialog(text=tr("Are you sure you want to backup your current sunnypilot settings?"), confirm_text="Backup",
+    backup_dialog = ConfirmDialog(text=tr("هل أنت متأكد من نسخ إعدادات القائد الآلي الحالية؟"), confirm_text="Backup",
                                   callback=self._backup_handler)
     gui_app.push_widget(backup_dialog)
 
@@ -265,7 +265,7 @@ class SunnylinkLayout(Widget):
       elif backup_status == custom.BackupManagerSP.Status.failed:
         self._backup_in_progress = False
         self._backup_btn.set_enabled(not ui_state.is_onroad())
-        self._backup_btn.set_text(tr("Backup Failed"))
+        self._backup_btn.set_text(tr("فشل النسخ الاحتياطي"))
 
       elif (backup_status == custom.BackupManagerSP.Status.completed or
             (backup_status == custom.BackupManagerSP.Status.idle and backup_progress == 100.0)):
@@ -286,7 +286,7 @@ class SunnylinkLayout(Widget):
       elif restore_status == custom.BackupManagerSP.Status.failed:
         self._restore_in_progress = False
         self._restore_btn.set_enabled(not ui_state.is_onroad())
-        self._restore_btn.set_text(tr("Restore Failed"))
+        self._restore_btn.set_text(tr("فشلت الاستعادة"))
         dialog = alert_dialog(tr("Unable to restore the settings, try again later."))
         gui_app.push_widget(dialog)
 
@@ -299,9 +299,9 @@ class SunnylinkLayout(Widget):
     else:
       can_enable = self._sunnylink_enabled and not ui_state.is_onroad()
       self._backup_btn.set_enabled(can_enable)
-      self._backup_btn.set_text(tr("Backup Settings"))
+      self._backup_btn.set_text(tr("نسخ الإعدادات"))
       self._restore_btn.set_enabled(can_enable)
-      self._restore_btn.set_text(tr("Restore Settings"))
+      self._restore_btn.set_text(tr("استعادة الإعدادات"))
 
   def _sunnylink_toggle_callback(self, state: bool):
     sl_consent: bool = ui_state.params.get("CompletedSunnylinkConsentVersion") == sunnylink_consent_version
@@ -336,19 +336,19 @@ class SunnylinkLayout(Widget):
   def _update_state(self):
     super()._update_state()
     self._sunnylink_enabled = ui_state.params.get_bool("SunnylinkEnabled")
-    self._sunnylink_toggle.set_right_value(tr("Dongle ID") + ": " + self._get_sunnylink_dongle_id())
+    self._sunnylink_toggle.set_right_value(tr("معرّف الجهاز") + ": " + self._get_sunnylink_dongle_id())
     self._sunnylink_toggle.action_item.set_enabled(not ui_state.is_onroad())
     self._sunnylink_toggle.action_item.set_state(self._sunnylink_enabled)
     self._sunnylink_uploader_toggle.action_item.set_enabled(self._sunnylink_enabled)
     self.handle_backup_restore_progress()
 
-    sponsor_btn_text = tr("THANKS ♥") if ui_state.sunnylink_state.is_sponsor() else tr("SPONSOR")
-    tier_name = ui_state.sunnylink_state.get_sponsor_tier().name.capitalize() or tr("Not Sponsor")
+    sponsor_btn_text = tr("شكراً ♥") if ui_state.sunnylink_state.is_sponsor() else tr("راعي")
+    tier_name = ui_state.sunnylink_state.get_sponsor_tier().name.capitalize() or tr("غير راعي")
     self._sponsor_btn.action_item.set_text(sponsor_btn_text)
     self._sponsor_btn.action_item.set_value(tier_name, ui_state.sunnylink_state.get_sponsor_tier_color())
     self._sponsor_btn.action_item.set_enabled(self._sunnylink_enabled)
 
-    pair_btn_text = tr("Paired") if ui_state.sunnylink_state.is_paired() else tr("Not Paired")
+    pair_btn_text = tr("مقترن") if ui_state.sunnylink_state.is_paired() else tr("غير مقترن")
     self._pair_btn.action_item.set_text(pair_btn_text)
     self._pair_btn.action_item.set_enabled(self._sunnylink_enabled)
 

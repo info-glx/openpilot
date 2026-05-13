@@ -72,7 +72,7 @@ class DeviceLayoutSP(DeviceLayout):
       title=lambda: tr("Wake Up Behavior"),
       description=self.wake_mode_description,
       param="DeviceBootMode",
-      buttons=[lambda: tr("Default"), lambda: tr("Offroad")],
+      buttons=[lambda: tr("افتراضي"), lambda: tr("Offroad")],
       button_width=364,
       callback=None,
       inline=True,
@@ -109,7 +109,7 @@ class DeviceLayoutSP(DeviceLayout):
     )
 
     items = [
-      text_item(lambda: tr("Dongle ID"), self._params.get("DongleId") or (lambda: tr("N/A"))),
+      text_item(lambda: tr("معرّف الجهاز"), self._params.get("DongleId") or (lambda: tr("N/A"))),
       LineSeparator(),
       text_item(lambda: tr("Serial"), self._params.get("HardwareSerial") or (lambda: tr("N/A"))),
       LineSeparator(),

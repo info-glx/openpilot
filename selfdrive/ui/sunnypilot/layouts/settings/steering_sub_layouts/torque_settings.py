@@ -43,7 +43,7 @@ class TorqueSettingsLayout(Widget):
     self._torque_control_versions = ListItemSP(
       title=tr("إصدار ضبط التحكم بالعزم"),
       description="Select the version of Torque Control Tune to use.",
-      action_item=NoElideButtonAction(tr("SELECT")),
+      action_item=NoElideButtonAction(tr("اختيار")),
       callback=self._show_torque_version_dialog,
     )
     self._self_tune_toggle = toggle_item_sp(
@@ -60,7 +60,7 @@ class TorqueSettingsLayout(Widget):
     )
     self._custom_tune_toggle = toggle_item_sp(
       param="CustomTorqueParams",
-      title=lambda: tr("Enable Custom Tuning"),
+      title=lambda: tr("تفعيل الضبط المخصص"),
       description=lambda: tr("Enables custom tuning for Torque lateral control. " +
                              "Modifying Lateral Acceleration Factor and Friction below will override the offline values " +
                              "indicated in the YAML files within \"opendbc/car/torque_data\". " +
@@ -73,7 +73,7 @@ class TorqueSettingsLayout(Widget):
                              "values from Self-Tune. Enabling this toggle overrides Self-Tune values."),
     )
     self._torque_lat_accel_factor = option_item_sp(
-      title=lambda: tr("Lateral Acceleration Factor"),
+      title=lambda: tr("معامل التسارع الجانبي"),
       param="TorqueParamsOverrideLatAccelFactor",
       description="",
       min_value=1,
@@ -84,7 +84,7 @@ class TorqueSettingsLayout(Widget):
     )
 
     self._torque_friction = option_item_sp(
-      title=lambda: tr("Friction"),
+      title=lambda: tr("الاحتكاك"),
       param="TorqueParamsOverrideFriction",
       description="",
       min_value=1,
@@ -123,9 +123,9 @@ class TorqueSettingsLayout(Widget):
     self._torque_lat_accel_factor.action_item.set_enabled(sliders_enabled)
     self._torque_friction.action_item.set_enabled(sliders_enabled)
 
-    title_text = tr("Real-Time & Offline") if ui_state.params.get("TorqueParamsOverrideEnabled") else tr("Offline Only")
-    self._torque_lat_accel_factor.set_title(lambda: tr("Lateral Acceleration Factor") + " (" + title_text + ")")
-    self._torque_friction.set_title(lambda: tr("Friction") + " (" + title_text + ")")
+    title_text = tr("في الوقت الحقيقي + غير متصل") if ui_state.params.get("TorqueParamsOverrideEnabled") else tr("غير متصل فقط")
+    self._torque_lat_accel_factor.set_title(lambda: tr("معامل التسارع الجانبي") + " (" + title_text + ")")
+    self._torque_friction.set_title(lambda: tr("الاحتكاك") + " (" + title_text + ")")
     self._torque_control_versions.action_item.set_value(self._get_current_torque_version_label())
 
   def _render(self, rect):
@@ -141,7 +141,7 @@ class TorqueSettingsLayout(Widget):
   def _get_current_torque_version_label(self):
     current_val_bytes = ui_state.params.get("TorqueControlTune")
     if current_val_bytes is None:
-      return tr("Default")
+      return tr("افتراضي")
 
     try:
       current_val = float(current_val_bytes)
@@ -151,7 +151,7 @@ class TorqueSettingsLayout(Widget):
     except (ValueError, KeyError):
       pass
 
-    return tr("Default")
+    return tr("افتراضي")
 
   def _show_torque_version_dialog(self):
     options_map = {}
@@ -164,7 +164,7 @@ class TorqueSettingsLayout(Widget):
     # Sort options by label in descending order
     sorted_labels = sorted(options_map.keys(), key=lambda k: options_map[k], reverse=True)
 
-    nodes = [TreeNode(tr("Default"))]
+    nodes = [TreeNode(tr("افتراضي"))]
     for label in sorted_labels:
       nodes.append(TreeNode(label))
 
@@ -175,7 +175,7 @@ class TorqueSettingsLayout(Widget):
     def handle_selection(result: int):
       if result == DialogResult.CONFIRM and self._torque_version_dialog:
         selected_ref = self._torque_version_dialog.selection_ref
-        if selected_ref == tr("Default"):
+        if selected_ref == tr("افتراضي"):
           ui_state.params.remove("TorqueControlTune")
         elif selected_ref in options_map:
           ui_state.params.put("TorqueControlTune", options_map[selected_ref])
