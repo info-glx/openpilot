@@ -17,7 +17,6 @@ TRANSLATIONS_DIR = UI_DIR.joinpath("translations")
 LANGUAGES_FILE = TRANSLATIONS_DIR.joinpath("languages.json")
 
 UNIFONT_LANGUAGES = [
-  "ar",
   "th",
   "zh-CHT",
   "zh-CHS",
@@ -70,7 +69,6 @@ _ARABIC_RANGES = ((0x0600, 0x06ff), (0x0750, 0x077f), (0x08a0, 0x08ff), (0xfb50,
 
 
 _UNIFONT_CHAR_RANGES = (
-  (0x0600, 0x06FF), (0x0750, 0x077F), (0x08A0, 0x08FF), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF),  # Arabic
   (0x0E00, 0x0E7F),  # Thai
   (0x3040, 0x30FF), (0x31F0, 0x31FF),  # Japanese kana
   (0x3400, 0x4DBF), (0x4E00, 0x9FFF), (0xF900, 0xFAFF),  # CJK ideographs
@@ -82,6 +80,14 @@ def text_requires_unifont(text: str) -> bool:
   for ch in text:
     cp = ord(ch)
     if any(start <= cp <= end for start, end in _UNIFONT_CHAR_RANGES):
+      return True
+  return False
+
+
+def text_is_arabic(text: str) -> bool:
+  for ch in text:
+    cp = ord(ch)
+    if any(start <= cp <= end for start, end in _ARABIC_RANGES):
       return True
   return False
 
@@ -320,7 +326,9 @@ class Multilang:
     return singular if n == 1 else plural
 
   def display_text(self, text: str) -> str:
-    if self._language == "ar":
+    # NMK_KSA: طبّق Arabic shaping على أي نص يحتوي على عربي، حتى لو لغة النظام ليست "ar"
+    # ضروري لأن AR_ALERT_TRANSLATIONS يرجع نصاً عربياً بغض النظر عن إعدادات اللغة
+    if self._language == "ar" or text_is_arabic(text):
       return _shape_arabic_for_ltr_renderer(text)
     return text
 

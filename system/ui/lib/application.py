@@ -104,14 +104,34 @@ class FontWeight(StrEnum):
   UNIFONT = "unifont.fnt"
   AUDIOWIDE = "Audiowide-Regular.fnt"
 
+  # Arabic (IBM Plex Sans Arabic — modern, Apple-like)
+  ARABIC_REGULAR = "IBMPlexSansArabic-Regular.fnt"
+  ARABIC_MEDIUM = "IBMPlexSansArabic-Medium.fnt"
+  ARABIC_SEMI_BOLD = "IBMPlexSansArabic-SemiBold.fnt"
+  ARABIC_BOLD = "IBMPlexSansArabic-Bold.fnt"
+
   # Small UI fonts
   DISPLAY_REGULAR = "Inter-Regular.fnt"
   ROMAN = "Inter-Regular.fnt"
   DISPLAY = "Inter-Bold.fnt"
 
 
+# Map base weights to their Arabic counterpart when the active language is Arabic.
+ARABIC_WEIGHT_MAP: dict[str, str] = {
+  FontWeight.NORMAL: FontWeight.ARABIC_MEDIUM,
+  FontWeight.MEDIUM: FontWeight.ARABIC_MEDIUM,
+  FontWeight.BOLD: FontWeight.ARABIC_BOLD,
+  FontWeight.SEMI_BOLD: FontWeight.ARABIC_SEMI_BOLD,
+  FontWeight.DISPLAY_REGULAR: FontWeight.ARABIC_REGULAR,
+  FontWeight.ROMAN: FontWeight.ARABIC_REGULAR,
+  FontWeight.DISPLAY: FontWeight.ARABIC_BOLD,
+}
+
+
 def font_fallback(font: rl.Font) -> rl.Font:
-  """Fall back to unifont for languages that require it."""
+  """Fall back to a language-appropriate font for non-Latin scripts."""
+  if multilang.language == "ar":
+    return gui_app.arabic_variant(font)
   if multilang.requires_unifont():
     return gui_app.font(FontWeight.UNIFONT)
   return font
@@ -678,6 +698,11 @@ class GuiApplication(GuiApplicationExt):
   def font(self, font_weight: FontWeight = FontWeight.NORMAL) -> rl.Font:
     return self._fonts[font_weight]
 
+  def arabic_variant(self, font: rl.Font) -> rl.Font:
+    weight = self._font_by_texture.get(int(font.texture.id))
+    arabic = ARABIC_WEIGHT_MAP.get(weight, FontWeight.ARABIC_MEDIUM)
+    return self._fonts[arabic]
+
   @property
   def width(self):
     return self._width
@@ -687,6 +712,7 @@ class GuiApplication(GuiApplicationExt):
     return self._height
 
   def _load_fonts(self):
+    self._font_by_texture = {}
     for font_weight_file in FontWeight:
       with as_file(FONT_DIR) as fspath:
         fnt_path = fspath / font_weight_file
@@ -695,7 +721,13 @@ class GuiApplication(GuiApplicationExt):
           rl.gen_texture_mipmaps(font.texture)
           rl.set_texture_filter(font.texture, rl.TextureFilter.TEXTURE_FILTER_TRILINEAR)
         self._fonts[font_weight_file] = font
-    default_font = FontWeight.UNIFONT if multilang.requires_unifont() else FontWeight.NORMAL
+        self._font_by_texture[int(font.texture.id)] = font_weight_file
+    if multilang.language == "ar":
+      default_font = FontWeight.ARABIC_MEDIUM
+    elif multilang.requires_unifont():
+      default_font = FontWeight.UNIFONT
+    else:
+      default_font = FontWeight.NORMAL
     rl.gui_set_font(self._fonts[default_font])
 
   def _set_styles(self):

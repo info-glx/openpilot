@@ -11,7 +11,8 @@ LANGUAGES_FILE = TRANSLATIONS_DIR / "languages.json"
 
 GLYPH_PADDING = 6
 EXTRA_CHARS = "–‑✓×°§•X⚙✕◀▶✔⌫⇧␣○●↳çêüñ–‑✓×°§•€£¥"
-UNIFONT_LANGUAGES = {"ar", "th", "zh-CHT", "zh-CHS", "ko", "ja"}
+UNIFONT_LANGUAGES = {"th", "zh-CHT", "zh-CHS", "ko", "ja"}
+ARABIC_LANGUAGES = {"ar"}
 ARABIC_PRESENTATION_RANGES = ((0xFB50, 0xFDFF), (0xFE70, 0xFEFF))
 
 
@@ -25,20 +26,28 @@ def _languages():
 def _char_sets():
   base = set(map(chr, range(32, 127))) | set(EXTRA_CHARS)
   unifont = set(base)
+  arabic = set(base)
+  for start, end in ARABIC_PRESENTATION_RANGES:
+    arabic.update(map(chr, range(start, end + 1)))
 
   for language, code in _languages().items():
     unifont.update(language)
-    if code == "ar":
-      for start, end in ARABIC_PRESENTATION_RANGES:
-        unifont.update(map(chr, range(start, end + 1)))
+    arabic.update(language)
     po_path = TRANSLATIONS_DIR / f"app_{code}.po"
     try:
       chars = set(po_path.read_text(encoding="utf-8"))
     except FileNotFoundError:
       continue
-    (unifont if code in UNIFONT_LANGUAGES else base).update(chars)
+    if code in ARABIC_LANGUAGES:
+      arabic.update(chars)
+    elif code in UNIFONT_LANGUAGES:
+      unifont.update(chars)
+    else:
+      base.update(chars)
 
-  return tuple(sorted(ord(c) for c in base)), tuple(sorted(ord(c) for c in unifont))
+  return (tuple(sorted(ord(c) for c in base)),
+          tuple(sorted(ord(c) for c in unifont)),
+          tuple(sorted(ord(c) for c in arabic)))
 
 
 def _glyph_metrics(glyphs, rects, codepoints):
@@ -122,12 +131,18 @@ def _process_font(font_path: Path, codepoints: tuple[int, ...]):
 
 
 def main():
-  base_cp, unifont_cp = _char_sets()
+  base_cp, unifont_cp, arabic_cp = _char_sets()
   fonts = sorted(FONT_DIR.glob("*.ttf")) + sorted(FONT_DIR.glob("*.otf"))
   for font in fonts:
-    if "emoji" in font.name.lower():
+    name = font.stem.lower()
+    if "emoji" in name:
       continue
-    glyphs = unifont_cp if font.stem.lower().startswith("unifont") else base_cp
+    if name.startswith("unifont"):
+      glyphs = unifont_cp
+    elif "arabic" in name:
+      glyphs = arabic_cp
+    else:
+      glyphs = base_cp
     _process_font(font, glyphs)
   return 0
 

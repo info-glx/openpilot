@@ -11,7 +11,7 @@ from openpilot.system.ui.lib.text_measure import measure_text_cached
 from openpilot.system.ui.lib.utils import GuiStyleContext
 from openpilot.system.ui.lib.emoji import find_emoji, emoji_tex
 from openpilot.system.ui.lib.wrap_text import wrap_text
-from openpilot.system.ui.lib.multilang import display_text, text_requires_unifont
+from openpilot.system.ui.lib.multilang import display_text, text_requires_unifont, text_is_arabic
 
 ICON_PADDING = 15
 
@@ -40,7 +40,9 @@ def gui_label(
   elide_right: bool = True
 ):
   font = font_fallback(gui_app.font(font_weight))
-  if text_requires_unifont(text):
+  if text_is_arabic(text):
+    font = gui_app.arabic_variant(gui_app.font(font_weight))
+  elif text_requires_unifont(text):
     font = gui_app.font(FontWeight.UNIFONT)
   text_size = measure_text_cached(font, text, font_size)
   display_text = text
@@ -152,7 +154,12 @@ class Label(Widget):
     self._emojis = []
     self._text_size = []
     text = _resolve_value(text)
-    self._font = gui_app.font(FontWeight.UNIFONT) if text_requires_unifont(text) else font_fallback(gui_app.font(self._font_weight))
+    if text_is_arabic(text):
+      self._font = gui_app.arabic_variant(gui_app.font(self._font_weight))
+    elif text_requires_unifont(text):
+      self._font = gui_app.font(FontWeight.UNIFONT)
+    else:
+      self._font = font_fallback(gui_app.font(self._font_weight))
 
     if self._elide_right:
       display_text = text
