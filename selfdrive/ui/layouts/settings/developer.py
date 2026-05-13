@@ -23,10 +23,10 @@ DESCRIPTIONS = {
     "other than your own. A nmk employee will NEVER ask you to add their GitHub username."
   ),
   'alpha_longitudinal': tr_noop(
-    "<b>WARNING: sunnypilot longitudinal control is in alpha for this car and will disable Automatic Emergency Braking (AEB).</b><br><br>" +
-    "On this car, sunnypilot defaults to the car's built-in ACC instead of sunnypilot's longitudinal control. " +
-    "Enable this to switch to sunnypilot longitudinal control. " +
-    "Enabling Experimental mode is recommended when enabling sunnypilot longitudinal control alpha. " +
+    "<b>تحذير: التحكم الطولي للقائد الآلي في مرحلة ألفا لهذه السيارة وسيعطّل الفرامل الطارئة التلقائية (AEB).</b><br><br>" +
+    "في هذه السيارة، القائد الآلي يستخدم افتراضياً نظام ACC المدمج بدلاً من التحكم الطولي للقائد الآلي. " +
+    "فعّل هذا للتبديل إلى التحكم الطولي للقائد الآلي. " +
+    "يُنصح بتفعيل الوضع التجريبي عند تفعيل التحكم الطولي للقائد الآلي ألفا. " +
     "Changing this setting will restart sunnypilot if the car is powered on."
   ),
 }

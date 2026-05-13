@@ -160,15 +160,15 @@ class TogglesLayout(Widget):
     ui_state.update_params()
 
     e2e_description = tr(
-      "sunnypilot defaults to driving in chill mode. Experimental mode enables alpha-level features that aren't ready for chill mode. " +
-      "Experimental features are listed below:<br>" +
-      "<h4>End-to-End Longitudinal Control</h4><br>" +
-      "Let the driving model control the gas and brakes. sunnypilot will drive as it thinks a human would, including stopping for red lights and stop signs. " +
-      "Since the driving model decides the speed to drive, the set speed will only act as an upper bound. This is an alpha quality feature; " +
-      "mistakes should be expected.<br>" +
-      "<h4>New Driving Visualization</h4><br>" +
-      "The driving visualization will transition to the road-facing wide-angle camera at low speeds to better show some turns. " +
-      "The Experimental mode logo will also be shown in the top right corner."
+      "القائد الآلي يعمل افتراضياً في الوضع الهادئ. الوضع التجريبي يفعّل ميزات في مرحلة الألفا غير جاهزة للوضع الهادئ. " +
+      "الميزات التجريبية مذكورة أدناه:<br>" +
+      "<h4>التحكم الطولي الكامل (E2E)</h4><br>" +
+      "دع نموذج القيادة يتحكم بالبنزين والفرامل. القائد الآلي سيقود كما يتوقع الإنسان، بما في ذلك التوقف عند الإشارات الحمراء وعلامات الوقوف. " +
+      "بما أن النموذج يقرر السرعة، فإن السرعة المحددة ستعمل كحد أعلى فقط. هذه ميزة بجودة ألفا، " +
+      "توقع وجود أخطاء.<br>" +
+      "<h4>تصور قيادة جديد</h4><br>" +
+      "سيتحول تصور القيادة إلى الكاميرا العريضة المواجهة للطريق عند السرعات المنخفضة لإظهار بعض المنعطفات بشكل أوضح. " +
+      "سيظهر أيضاً شعار الوضع التجريبي في الزاوية العلوية اليمنى."
     )
 
     if ui_state.CP is not None:

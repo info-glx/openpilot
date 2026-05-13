@@ -10,17 +10,17 @@ from openpilot.selfdrive.ui.mici.layouts.settings.firehose import FirehoseLayout
 TITLE = tr_noop("Firehose Mode")
 DESCRIPTION = tr_noop(
   "القائد الآلي يتعلم القيادة بمراقبة البشر، مثلك، أثناء القيادة.\n\n"
-  + "Firehose Mode allows you to maximize your training data uploads to improve "
-  + "openpilot's driving models. More data means bigger models, which means better Experimental Mode."
+  + "وضع المشاركة الكاملة يتيح رفع أقصى قدر من بيانات التدريب لتحسين نماذج قيادة "
+  + "القائد الآلي. بيانات أكثر = نماذج أكبر = وضع تجريبي أفضل."
 )
 INSTRUCTIONS = tr_noop(
   "لأفضل النتائج، أحضر جهازك للداخل وصله بمحول USB-C جيد و Wi-Fi أسبوعيا.\n\n"
   + "وضع المشاركة الكاملة يعمل أثناء القيادة أيضا لو اتصلت بنقطة إنترنت أو شريحة بيانات غير محدودة.\n\n\n"
   + "الأسئلة الشائعة\n\n"
-  + "Does it matter how or where I drive? Nope, just drive as you normally would.\n\n"
-  + "Do all of my segments get pulled in Firehose Mode? No, we selectively pull a subset of your segments.\n\n"
-  + "What's a good USB-C adapter? Any fast phone or laptop charger should be fine.\n\n"
-  + "Does it matter which software I run? Yes, only upstream openpilot (and particular forks) are able to be used for training."
+  + "هل تهم الطريقة أو المكان اللي أقود فيه؟ لا، قُد كما تقود عادةً.\n\n"
+  + "هل كل مقاطعي تُرفع في وضع المشاركة الكاملة؟ لا، نختار مجموعة فرعية فقط.\n\n"
+  + "ما هو محول USB-C الجيد؟ أي شاحن سريع للجوال أو اللاب توب يكفي.\n\n"
+  + "هل يهم البرنامج اللي أشغّله؟ نعم، فقط القائد الآلي الأصلي (وبعض الـ forks) يمكن استخدامها للتدريب."
 )
 
 

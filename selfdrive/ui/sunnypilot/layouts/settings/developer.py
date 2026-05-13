@@ -37,8 +37,8 @@ class DeveloperLayoutSP(DeveloperLayout):
 
   def _initialize_items(self):
     self.show_advanced_controls = toggle_item_sp(tr("Show Advanced Controls"),
-                                                 tr("Toggle visibility of advanced sunnypilot controls.<br>This only changes the visibility of the toggles; " +
-                                                    "it does not change the actual enabled/disabled state."), param="ShowAdvancedControls")
+                                                 tr("تبديل ظهور عناصر التحكم المتقدمة للقائد الآلي.<br>هذا يغيّر ظهور الخيارات فقط؛ " +
+                                                    "لا يغيّر الحالة الفعلية للتفعيل أو التعطيل."), param="ShowAdvancedControls")
 
     self.enable_github_runner_toggle = toggle_item_sp(tr("GitHub Runner Service"), tr("Enables or disables the GitHub runner service."),
                                                       param="EnableGithubRunner")

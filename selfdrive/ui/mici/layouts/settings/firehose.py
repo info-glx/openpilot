@@ -19,8 +19,8 @@ from openpilot.system.ui.widgets.scroller import NavRawScrollPanel
 TITLE = tr_noop("Firehose Mode")
 DESCRIPTION = tr_noop(
   "القائد الآلي يتعلم القيادة بمراقبة البشر، مثلك، أثناء القيادة.\n\n"
-  + "Firehose Mode allows you to maximize your training data uploads to improve "
-  + "openpilot's driving models. More data means bigger models, which means better Experimental Mode."
+  + "وضع المشاركة الكاملة يتيح رفع أقصى قدر من بيانات التدريب لتحسين نماذج قيادة "
+  + "القائد الآلي. بيانات أكثر = نماذج أكبر = وضع تجريبي أفضل."
 )
 INSTRUCTIONS_INTRO = tr_noop(
   "لأفضل النتائج، أحضر جهازك للداخل وصله بمحول USB-C جيد و Wi-Fi أسبوعيا.\n\n"
@@ -28,10 +28,10 @@ INSTRUCTIONS_INTRO = tr_noop(
 )
 FAQ_HEADER = tr_noop("الأسئلة الشائعة")
 FAQ_ITEMS = [
-  (tr_noop("Does it matter how or where I drive?"), tr_noop("Nope, just drive as you normally would.")),
-  (tr_noop("Do all of my segments get pulled in Firehose Mode?"), tr_noop("No, we selectively pull a subset of your segments.")),
-  (tr_noop("What's a good USB-C adapter?"), tr_noop("Any fast phone or laptop charger should be fine.")),
-  (tr_noop("Does it matter which software I run?"), tr_noop("Yes, only upstream openpilot (and particular forks) are able to be used for training.")),
+  (tr_noop("هل تهم الطريقة أو المكان اللي أقود فيه؟"), tr_noop("لا، قُد كما تقود عادةً.")),
+  (tr_noop("هل كل مقاطعي تُرفع في وضع المشاركة الكاملة؟"), tr_noop("لا، نختار مجموعة فرعية فقط.")),
+  (tr_noop("ما هو محول USB-C الجيد؟"), tr_noop("أي شاحن سريع للجوال أو اللاب توب يكفي.")),
+  (tr_noop("هل يهم البرنامج اللي أشغّله؟"), tr_noop("نعم، فقط القائد الآلي الأصلي (وبعض الـ forks) يمكن استخدامها للتدريب.")),
 ]
 
 

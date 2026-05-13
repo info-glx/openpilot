@@ -59,17 +59,17 @@ class VisualsLayout(Widget):
       ),
       "GreenLightAlert": (
         lambda: tr("Green Traffic Light Alert (Beta)"),
-        tr("A chime and on-screen alert will play when the traffic light you are waiting for " +
-           "turns green and you have no vehicle in front of you." +
-           "<br>Note: This chime is only designed as a notification. " +
-           "It is the driver's responsibility to observe their environment and make decisions accordingly."),
+        tr("سيشتغل تنبيه صوتي ورسالة على الشاشة عندما تتحول الإشارة المرورية التي تنتظرها " +
+           "إلى الأخضر ولا توجد أمامك مركبة." +
+           "<br>ملاحظة: هذا التنبيه مصمم كإشعار فقط. " +
+           "تقع على السائق مسؤولية مراقبة المحيط واتخاذ القرارات المناسبة."),
         None,
       ),
       "LeadDepartAlert": (
         lambda: tr("Lead Departure Alert (Beta)"),
-        tr("A chime and on-screen alert will play when you are stopped, and the vehicle in front of you start moving." +
-           "<br>Note: This chime is only designed as a notification. " +
-           "It is the driver's responsibility to observe their environment and make decisions accordingly."),
+        tr("سيشتغل تنبيه صوتي ورسالة على الشاشة عند التوقف وتحرك المركبة أمامك." +
+           "<br>ملاحظة: هذا التنبيه مصمم كإشعار فقط. " +
+           "تقع على السائق مسؤولية مراقبة المحيط واتخاذ القرارات المناسبة."),
         None,
       ),
       "TrueVEgoUI": (
