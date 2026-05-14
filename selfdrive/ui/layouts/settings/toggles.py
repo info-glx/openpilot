@@ -28,8 +28,7 @@ DESCRIPTIONS = {
     "your steering wheel distance button."
   ),
   "IsLdwEnabled": tr_noop(
-    "Receive alerts to steer back into the lane when your vehicle drifts over a detected lane line " +
-    "without a turn signal activated while driving over 31 mph (50 km/h)."
+    "ØªÙÙÙ ØªÙØ¨ÙÙØ§Øª ÙÙØ¹ÙØ¯Ø© Ø¥ÙÙ Ø§ÙÙØ³Ø§Ø± Ø¹ÙØ¯ Ø§ÙØ­Ø±Ø§Ù ÙØ±ÙØ¨ØªÙ Ø¹Ù Ø®Ø· ÙØ³Ø§Ø± ÙÙØªØ´Ù Ø¨Ø¯ÙÙ ØªÙØ¹ÙÙ Ø¥Ø´Ø§Ø±Ø© Ø§ÙØ§ÙØ¹Ø·Ø§ÙØ Ø£Ø«ÙØ§Ø¡ Ø§ÙÙÙØ§Ø¯Ø© Ø¨Ø³Ø±Ø¹Ø© ØªØ²ÙØ¯ Ø¹Ù 50 ÙÙ/Ø³."
   ),
   "AlwaysOnDM": tr_noop("Enable driver monitoring even when sunnypilot is not engaged."),
   'RecordFront': tr_noop("Upload data from the driver facing camera and help improve the driver monitoring algorithm."),

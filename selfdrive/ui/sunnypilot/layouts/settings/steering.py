@@ -37,8 +37,7 @@ class SteeringLayout(Widget):
     self._scroller = Scroller(items, line_separator=False, spacing=0)
 
   def _initialize_items(self):
-    self._mads_base_desc = tr("Enable the beloved MADS feature. " +
-                              "Disable toggle to revert back to stock sunnypilot engagement/disengagement.")
+    self._mads_base_desc = "ÙØ¹Ù ÙÙØ²Ø© MADS Ø§ÙÙØ­Ø¨ÙØ¨Ø©. Ø¹Ø·Ù Ø§ÙÙÙØªØ§Ø­ ÙÙØ¹ÙØ¯Ø© Ø¥ÙÙ Ø¢ÙÙØ© ØªÙØ¹ÙÙ/Ø¥ÙØºØ§Ø¡ Ø§ÙÙØ§Ø¦Ø¯ Ø§ÙØ¢ÙÙ Ø§ÙØ£ØµÙÙØ©."
     self._mads_limited_desc = tr("This platform supports limited MADS settings.")
     self._mads_full_desc = tr("This platform supports all MADS settings.")
     self._mads_check_compat_desc = tr("Start the vehicle to check vehicle compatibility.")
