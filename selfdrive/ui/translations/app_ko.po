@@ -1,0 +1,2136 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is complete."
+msgstr " 스티어링 토크 응답 보정이 완료되었습니다."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is {}% complete."
+msgstr " 스티어링 토크 응답 보정이 {}% 완료되었습니다."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Your device is pointed {:.1f}° {} and {:.1f}° {}."
+msgstr " 장치는 {:.1f}° {} 및 {:.1f}° {} 방향을 가리키고 있습니다."
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "--"
+msgstr "--"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "1 year of drive storage"
+msgstr "주행 데이터 1년 보관"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "24/7 LTE connectivity"
+msgstr "연중무휴 LTE 연결"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "2G"
+msgstr "2G"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "3G"
+msgstr "3G"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "5G"
+msgstr "5G"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is complete."
+msgstr "<br><br>스티어링 지연 보정이 완료되었습니다."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is {}% complete."
+msgstr "<br><br>스티어링 지연 보정이 {}% 완료되었습니다."
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "ADD"
+msgstr "추가"
+
+#: system/ui/widgets/network.py
+msgid "APN Setting"
+msgstr "APN 설정"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Acknowledge Excessive Actuation"
+msgstr "과도한 작동을 확인"
+
+#: system/ui/widgets/network.py
+msgid "Advanced"
+msgstr "고급"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Aggressive"
+msgstr "공격적"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Agree"
+msgstr "동의"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Always-On Driver Monitoring"
+msgstr "운전자 모니터링 항상 켜짐"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to power off?"
+msgstr "정말 전원을 끄시겠습니까?"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reboot?"
+msgstr "정말 재시작하시겠습니까?"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reset calibration?"
+msgstr "정말 보정을 재설정하시겠습니까?"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Are you sure you want to uninstall?"
+msgstr "정말 제거하시겠습니까?"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+#: system/ui/widgets/network.py
+msgid "Back"
+msgstr "뒤로"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Become a nmk prime member at connect.nmk.ai"
+msgstr "connect.nmk.ai에서 nmk prime 회원이 되세요"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Bookmark connect.nmk.ai to your home screen to use it like an app"
+msgstr "connect.nmk.ai를 홈 화면에 추가하여 앱처럼 사용하세요"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "CHANGE"
+msgstr "변경"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "CHECK"
+msgstr "확인"
+
+#: openpilot/selfdrive/ui/widgets/exp_mode_button.py
+msgid "CHILL MODE ON"
+msgstr "안정적 모드 켜짐"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+#: system/ui/widgets/network.py
+msgid "CONNECT"
+msgstr "연결"
+
+#: system/ui/widgets/network.py
+msgid "CONNECTING..."
+msgstr "연결 중..."
+
+#: system/ui/widgets/confirm_dialog.py
+#: system/ui/widgets/keyboard.py
+#: system/ui/widgets/network.py
+#: system/ui/widgets/option_dialog.py
+msgid "Cancel"
+msgstr "취소"
+
+#: system/ui/widgets/network.py
+msgid "Cellular Metered"
+msgstr "종량제 셀룰러"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Change Language"
+msgstr "언어 변경"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Changing this setting will restart sunnypilot if the car is powered on."
+msgstr ""
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Choose your sponsorship tier and confirm your support"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Click \"add new device\" and scan the QR code on the right"
+msgstr "\"add new device\"를 눌러 오른쪽의 QR 코드를 스캔하세요"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Close"
+msgstr "닫기"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Current Version"
+msgstr "현재 버전"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "DOWNLOAD"
+msgstr "다운로드"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline"
+msgstr "거부"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline, uninstall sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Developer"
+msgstr "개발자"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Device"
+msgstr "장치"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Disengage on Accelerator Pedal"
+msgstr "가속 페달로 해제"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Power Off"
+msgstr "해제 후 전원 끄기"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reboot"
+msgstr "해제 후 재시작"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reset Calibration"
+msgstr "해제 후 캘리브레이션 재설정"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Display speed in km/h instead of mph."
+msgstr "속도를 mph 대신 km/h로 표시합니다."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Dongle ID"
+msgstr "동글 ID"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Download"
+msgstr "다운로드"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Driver Camera"
+msgstr "운전자 카메라"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Driving Personality"
+msgstr "주행 성향"
+
+#: system/ui/widgets/network.py
+msgid "EDIT"
+msgstr "편집"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ERROR"
+msgstr "오류"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ETH"
+msgstr "ETH"
+
+#: openpilot/selfdrive/ui/widgets/exp_mode_button.py
+msgid "EXPERIMENTAL MODE ON"
+msgstr "실험 모드 켜짐"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Early Access: Become a sunnypilot Sponsor"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable"
+msgstr "사용"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable ADB"
+msgstr "ADB 사용"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable Lane Departure Warnings"
+msgstr "차선 이탈 경고 사용"
+
+#: system/ui/widgets/network.py
+msgid "Enable Roaming"
+msgstr "로밍 사용"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable SSH"
+msgstr "SSH 사용"
+
+#: system/ui/widgets/network.py
+msgid "Enable Tethering"
+msgstr "테더링 사용"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable driver monitoring even when sunnypilot is not engaged."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable the sunnypilot longitudinal control (alpha) toggle to allow Experimental mode."
+msgstr ""
+
+#: system/ui/widgets/network.py
+msgid "Enter APN"
+msgstr "APN 입력"
+
+#: system/ui/widgets/network.py
+msgid "Enter SSID"
+msgstr "SSID 입력"
+
+#: system/ui/widgets/network.py
+msgid "Enter new tethering password"
+msgstr "새 테더링 비밀번호 입력"
+
+#: system/ui/widgets/network.py
+msgid "Enter password"
+msgstr "비밀번호 입력"
+
+#: system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Enter search query"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "Enter your GitHub username"
+msgstr "GitHub 사용자 이름 입력"
+
+#: system/ui/widgets/list_view.py
+msgid "Error"
+msgstr "오류"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Experimental Mode"
+msgstr "실험 모드"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Experimental mode is currently unavailable on this car since the car's stock ACC is used for longitudinal control."
+msgstr "이 차량은 롱컨 제어에 순정 ACC를 사용하므로 현재 실험 모드를 사용할 수 없습니다."
+
+#: system/ui/widgets/network.py
+msgid "FORGETTING..."
+msgstr "삭제 중..."
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Finish Setup"
+msgstr "설정 완료"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Firehose"
+msgstr "파이어호스"
+
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+msgid "Firehose Mode"
+msgstr "파이어호스 모드"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Follow the prompts to complete the pairing process"
+msgstr ""
+
+#: system/ui/widgets/network.py
+msgid "Forget"
+msgstr "삭제"
+
+#: system/ui/widgets/network.py
+msgid "Forget Wi-Fi Network \"{}\"?"
+msgstr "Wi‑Fi 네트워크 \"{}\"를 삭제하시겠습니까?"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "GOOD"
+msgstr "양호"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Go to https://connect.nmk.ai on your phone"
+msgstr "휴대폰에서 https://connect.nmk.ai 에 접속하세요"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "HIGH"
+msgstr "높음"
+
+#: system/ui/widgets/network.py
+msgid "Hidden Network"
+msgstr "숨겨진 네트워크"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "INSTALL"
+msgstr "설치"
+
+#: system/ui/widgets/network.py
+msgid "IP Address"
+msgstr "IP 주소"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "If sponsorship status was not updated, please contact a moderator on the community forum at https://community.sunnypilot.ai"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Install Update"
+msgstr "업데이트 설치"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Join our Community Forum at https://community.sunnypilot.ai and reach out to a moderator if you have issues"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Joystick Debug Mode"
+msgstr "조이스틱 디버그 모드"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "LOADING"
+msgstr "로딩 중"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "LTE"
+msgstr "LTE"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Lateral Maneuver Mode"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Longitudinal Maneuver Mode"
+msgstr "롱컨 기동 모드"
+
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "MAX"
+msgstr "최대"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Maximize your training data uploads to improve openpilot's driving models."
+msgstr "학습 데이터 업로드를 최대화하여 openpilot의 주행 모델을 개선하세요."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "N/A"
+msgstr "해당 없음"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "NO"
+msgstr "아니오"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Network"
+msgstr "네트워크"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "No SSH keys found for user '{}'"
+msgstr "사용자 '{}'의 SSH 키를 찾을 수 없습니다"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "No release notes available."
+msgstr "릴리스 노트가 없습니다."
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "OFFLINE"
+msgstr "오프라인"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+#: system/ui/widgets/confirm_dialog.py
+#: system/ui/widgets/html_render.py
+msgid "OK"
+msgstr "확인"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ONLINE"
+msgstr "온라인"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Open"
+msgstr "열기"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "PAIR"
+msgstr "페어링"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "PANDA"
+msgstr "PANDA"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "PREVIEW"
+msgstr "미리보기"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "PRIME FEATURES:"
+msgstr "프라임 기능:"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Pair Device"
+msgstr "장치 페어링"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Pair device"
+msgstr "장치 페어링"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Pair your GitHub account"
+msgstr ""
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Pair your device to your nmk account"
+msgstr "장치를 귀하의 nmk 계정에 페어링하세요"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Pair your device with nmk connect (connect.nmk.ai) and claim your nmk prime offer."
+msgstr "장치를 nmk connect(connect.nmk.ai)와 페어링하고 nmk 프라임 혜택을 받으세요."
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Please connect to Wi-Fi to complete initial pairing"
+msgstr "초기 페어링을 완료하려면 Wi‑Fi에 연결하세요"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Power Off"
+msgstr "전원 끄기"
+
+#: system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered Wi-Fi connection"
+msgstr "종량제 Wi‑Fi 연결 시 대용량 업로드 방지"
+
+#: system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered cellular connection"
+msgstr "종량제 셀룰러 연결 시 대용량 업로드 방지"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Preview the driver facing camera to ensure that driver monitoring has good visibility. (vehicle must be off)"
+msgstr "운전자 모니터링의 가시성을 확인하기 위해 운전자 카메라를 미리 봅니다. (차량은 꺼져 있어야 합니다)"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "QR Code Error"
+msgstr "QR 코드 오류"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "REMOVE"
+msgstr "제거"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "RESET"
+msgstr "재설정"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "REVIEW"
+msgstr "검토"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Re-enter the \"sunnylink\" panel to verify sponsorship status"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reboot"
+msgstr "재시작"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Reboot Device"
+msgstr "장치 재시작"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Reboot and Update"
+msgstr "재시작 및 업데이트"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and Upload Driver Camera"
+msgstr "운전자 카메라 기록 및 업로드"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and Upload Microphone Audio"
+msgstr "마이크 오디오 기록 및 업로드"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and store microphone audio while driving. The audio will be included in the dashcam video in nmk connect."
+msgstr "주행 중 마이크 오디오를 기록하고 저장합니다. 오디오는 nmk connect의 대시캠 영상에 포함됩니다."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Regulatory"
+msgstr "규제 정보"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Relaxed"
+msgstr "편안한"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote access"
+msgstr "원격 액세스"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote snapshots"
+msgstr "원격 스냅샷"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "Request timed out"
+msgstr "요청 시간이 초과되었습니다"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset"
+msgstr "재설정"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset Calibration"
+msgstr "캘리브레이션 재설정"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review Training Guide"
+msgstr "학습 가이드 검토"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review the rules, features, and limitations of sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "SELECT"
+msgstr "선택"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "SSH Keys"
+msgstr "SSH 키"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to login to your GitHub account"
+msgstr ""
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to visit sunnyhaibin's GitHub Sponsors page"
+msgstr ""
+
+#: system/ui/widgets/network.py
+msgid "Scanning Wi-Fi networks..."
+msgstr "Wi‑Fi 네트워크 검색 중..."
+
+#: system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Search"
+msgstr ""
+
+#: system/ui/widgets/option_dialog.py
+msgid "Select"
+msgstr "선택"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Select a branch"
+msgstr "브랜치 선택"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Select a language"
+msgstr "언어 선택"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Serial"
+msgstr "시리얼"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Snooze Update"
+msgstr "업데이트 나중에 알림"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Software"
+msgstr "소프트웨어"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Standard"
+msgstr "표준"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "System Unresponsive"
+msgstr "시스템 응답 없음"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "TAKE CONTROL IMMEDIATELY"
+msgstr "즉시 수동 조작하세요"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "TEMP"
+msgstr "온도"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Target Branch"
+msgstr "대상 브랜치"
+
+#: system/ui/widgets/network.py
+msgid "Tethering Password"
+msgstr "테더링 비밀번호"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Toggles"
+msgstr "토글"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "UI Debug Mode"
+msgstr "UI 디버그 모드"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "UNINSTALL"
+msgstr "제거"
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "UPDATE"
+msgstr "업데이트"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Uninstall"
+msgstr "제거"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Unknown"
+msgstr "알수없음"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Updates are only downloaded while the car is off."
+msgstr "업데이트는 차량 전원이 꺼져 있을 때만 다운로드됩니다."
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Upgrade Now"
+msgstr "지금 업그레이드"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Upload data from the driver facing camera and help improve the driver monitoring algorithm."
+msgstr "운전자 방향 카메라 데이터를 업로드하여 운전자 모니터링 알고리즘 개선에 도움을 주세요."
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Use Metric System"
+msgstr "미터법 사용"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "VEHICLE"
+msgstr "차량"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "VIEW"
+msgstr "보기"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Waiting to start"
+msgstr "시작 대기 중"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Welcome to sunnypilot"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "When enabled, pressing the accelerator pedal will disengage sunnypilot."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Wi-Fi"
+msgstr "Wi‑Fi"
+
+#: system/ui/widgets/network.py
+msgid "Wi-Fi Network Metered"
+msgstr "Wi‑Fi 네트워크 종량제"
+
+#: system/ui/widgets/network.py
+msgid "Wrong password"
+msgstr "비밀번호가 올바르지 않습니다"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "You must accept the Terms of Service in order to use sunnypilot."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "You must accept the Terms of Service to use sunnypilot."
+msgstr "You must accept the Terms of Service to use sunnypilot."
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "You must accept the Terms of Service to use sunnypilot. Read the latest terms at https://sunnypilot.ai/terms before continuing."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"accept\n"
+"terms"
+msgstr ""
+"accept\n"
+"terms"
+
+#: openpilot/selfdrive/ui/onroad/driver_camera_dialog.py
+msgid "camera starting"
+msgstr "카메라 시작 중"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "checking..."
+msgstr "확인 중..."
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"decline &\n"
+"uninstall"
+msgstr ""
+"decline &\n"
+"uninstall"
+
+#: system/ui/widgets/network.py
+msgid "default"
+msgstr "기본값"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "down"
+msgstr "아래"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "downloading..."
+msgstr "다운로드 중..."
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "failed to check for update"
+msgstr "업데이트 확인 실패"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "finalizing update..."
+msgstr "업데이트 마무리 중..."
+
+#: system/ui/widgets/network.py
+msgid "for \"{}\""
+msgstr "\"{}\"용"
+
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "km/h"
+msgstr "km/h"
+
+#: system/ui/widgets/network.py
+msgid "leave blank for automatic configuration"
+msgstr "자동 구성을 사용하려면 비워 두세요"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "left"
+msgstr "왼쪽"
+
+#: system/ui/widgets/network.py
+msgid "metered"
+msgstr "종량제"
+
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "mph"
+msgstr "mph"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "never"
+msgstr "없음"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "nmk prime"
+msgstr "nmk 프라임"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "now"
+msgstr "지금"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "or go to https://sunnypilot.ai/terms"
+msgstr "or go to https://sunnypilot.ai/terms"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "right"
+msgstr "오른쪽"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "scroll to continue"
+msgstr "scroll to continue"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "sunnypilot Longitudinal Control (Alpha)"
+msgstr ""
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "sunnypilot Unavailable"
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "sunnypilot longitudinal control may come in a future update."
+msgstr ""
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "sunnypilot requires the device to be mounted within 4° left or right and within 5° up or 9° down."
+msgstr ""
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "swipe for QR code"
+msgstr "swipe for QR code"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device.py
+msgid ""
+"terms &\n"
+"conditions"
+msgstr ""
+"terms &\n"
+"conditions"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"terms of\n"
+"service"
+msgstr ""
+"terms of\n"
+"service"
+
+#: system/ui/widgets/network.py
+msgid "unmetered"
+msgstr "비종량제"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "up"
+msgstr "위"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked never"
+msgstr "최신입니다. 마지막 확인: 없음"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked {}"
+msgstr "최신입니다. 마지막 확인: {}"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "update available"
+msgstr "업데이트 가능"
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "{} ALERT"
+msgid_plural "{} ALERTS"
+msgstr[0] "{}건의 알림"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} day ago"
+msgid_plural "{} days ago"
+msgstr[0] "{}일 전"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} hour ago"
+msgid_plural "{} hours ago"
+msgstr[0] "{}시간 전"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} minute ago"
+msgid_plural "{} minutes ago"
+msgstr[0] "{}분 전"
+
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+msgid "{} segment of your driving is in the training dataset so far."
+msgid_plural "{} segments of your driving is in the training dataset so far."
+msgstr[0] "현재까지 귀하의 주행 {}구간이 학습 데이터셋에 포함되었습니다."
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "✓ SUBSCRIBED"
+msgstr "✓ 구독됨"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "🔥 Firehose Mode 🔥"
+msgstr "🔥 파이어호스 모드 🔥"
+
+msgid "no alerts"
+msgstr "no alerts"
+
+msgid "Device must be registered with the nmk.ai backend to pair."
+msgstr "Device must be registered with the nmk.ai backend to pair."
+
+msgid "Please connect to Wi-Fi to complete initial pairing."
+msgstr "Please connect to Wi-Fi to complete initial pairing."
+
+msgid "Please connect to Wi-Fi to update."
+msgstr "Please connect to Wi-Fi to update."
+
+msgid "ACTIVE"
+msgstr "ACTIVE"
+
+msgid "INACTIVE: connect to an unmetered network"
+msgstr "INACTIVE: connect to an unmetered network"
+
+msgid "Frequently Asked Questions"
+msgstr "Frequently Asked Questions"
+
+msgid "Any fast phone or laptop charger should be fine."
+msgstr "Any fast phone or laptop charger should be fine."
+
+msgid "Do all of my segments get pulled in Firehose Mode?"
+msgstr "Do all of my segments get pulled in Firehose Mode?"
+
+msgid "Does it matter how or where I drive?"
+msgstr "Does it matter how or where I drive?"
+
+msgid "Does it matter which software I run?"
+msgstr "Does it matter which software I run?"
+
+msgid "No, we selectively pull a subset of your segments."
+msgstr "No, we selectively pull a subset of your segments."
+
+msgid "Nope, just drive as you normally would."
+msgstr "Nope, just drive as you normally would."
+
+msgid "What's a good USB-C adapter?"
+msgstr "What's a good USB-C adapter?"
+
+msgid "Yes, only upstream openpilot (and particular forks) are able to be used for training."
+msgstr "Yes, only upstream openpilot (and particular forks) are able to be used for training."
+
+msgid "Disable"
+msgstr "Disable"
+
+msgid "No"
+msgstr "No"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "Confirm"
+msgstr "Confirm"
+
+msgid "Default"
+msgstr "Default"
+
+msgid "Off"
+msgstr "Off"
+
+msgid "None"
+msgstr "None"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Warning"
+msgstr "Warning"
+
+msgid "Fixed"
+msgstr "Fixed"
+
+msgid "Assist"
+msgstr "Assist"
+
+msgid "Combined"
+msgstr "Combined"
+
+msgid "Custom ACC Speed Increments"
+msgstr "Custom ACC Speed Increments"
+
+msgid "Enable Dynamic Experimental Control"
+msgstr "Enable Dynamic Experimental Control"
+
+msgid "Intelligent Cruise Button Management (ICBM) (Alpha)"
+msgstr "Intelligent Cruise Button Management (ICBM) (Alpha)"
+
+msgid "Long Press Increment"
+msgstr "Long Press Increment"
+
+msgid "Short Press Increment"
+msgstr "Short Press Increment"
+
+msgid "Smart Cruise Control - Map"
+msgstr "Smart Cruise Control - Map"
+
+msgid "Smart Cruise Control - Vision"
+msgstr "Smart Cruise Control - Vision"
+
+msgid "Speed Limit"
+msgstr "Speed Limit"
+
+msgid "Speed Limit Source"
+msgstr "Speed Limit Source"
+
+msgid "Speed Limit Offset"
+msgstr "Speed Limit Offset"
+
+msgid "Start the vehicle to check vehicle compatibility."
+msgstr "Start the vehicle to check vehicle compatibility."
+
+msgid "This feature can only be used with sunnypilot longitudinal control enabled."
+msgstr "This feature can only be used with sunnypilot longitudinal control enabled."
+
+msgid "This feature is not supported on this platform due to vehicle limitations."
+msgstr "This feature is not supported on this platform due to vehicle limitations."
+
+msgid "sunnypilot Longitudinal Control is the default longitudinal control for this platform."
+msgstr "sunnypilot Longitudinal Control is the default longitudinal control for this platform."
+
+msgid "Use map data to estimate the appropriate speed to drive through turns ahead."
+msgstr "Use map data to estimate the appropriate speed to drive through turns ahead."
+
+msgid "Use vision path predictions to estimate the appropriate speed to drive through turns ahead."
+msgstr "Use vision path predictions to estimate the appropriate speed to drive through turns ahead."
+
+msgid "Car First"
+msgstr "Car First"
+
+msgid "Car Only"
+msgstr "Car Only"
+
+msgid "Map First"
+msgstr "Map First"
+
+msgid "Map Only"
+msgstr "Map Only"
+
+msgid "Customize Source"
+msgstr "Customize Source"
+
+msgid "Car First: Use Speed Limit data from Car if available, else use from OpenStreetMaps"
+msgstr "Car First: Use Speed Limit data from Car if available, else use from OpenStreetMaps"
+
+msgid "Car Only: Use Speed Limit data only from Car"
+msgstr "Car Only: Use Speed Limit data only from Car"
+
+msgid "Map First: Use Speed Limit data from OpenStreetMaps if available, else use from Car"
+msgstr "Map First: Use Speed Limit data from OpenStreetMaps if available, else use from Car"
+
+msgid "Map Only: Use Speed Limit data only from OpenStreetMaps"
+msgstr "Map Only: Use Speed Limit data only from OpenStreetMaps"
+
+msgid "Combined: Use combined Speed Limit data from Car & OpenStreetMaps"
+msgstr "Combined: Use combined Speed Limit data from Car & OpenStreetMaps"
+
+msgid "Error Log"
+msgstr "Error Log"
+
+msgid "GitHub Runner Service"
+msgstr "GitHub Runner Service"
+
+msgid "Quickboot Mode"
+msgstr "Quickboot Mode"
+
+msgid "Show Advanced Controls"
+msgstr "Show Advanced Controls"
+
+msgid "copyparty Service"
+msgstr "copyparty Service"
+
+msgid "Enables or disables the GitHub runner service."
+msgstr "Enables or disables the GitHub runner service."
+
+msgid "View the error log for sunnypilot crashes."
+msgstr "View the error log for sunnypilot crashes."
+
+msgid "Would you like to delete this log?"
+msgstr "Would you like to delete this log?"
+
+msgid "Always On"
+msgstr "Always On"
+
+msgid "Wake Up Behavior"
+msgstr "Wake Up Behavior"
+
+msgid "Offroad"
+msgstr "Offroad"
+
+msgid "Enable Always Offroad"
+msgstr "Enable Always Offroad"
+
+msgid "Exit Always Offroad"
+msgstr "Exit Always Offroad"
+
+msgid "Max Time Offroad"
+msgstr "Max Time Offroad"
+
+msgid "Onroad Uploads"
+msgstr "Onroad Uploads"
+
+msgid "Quiet Mode"
+msgstr "Quiet Mode"
+
+msgid "Reset Settings"
+msgstr "Reset Settings"
+
+msgid "Training Guide"
+msgstr "Training Guide"
+
+msgid "Driver Camera Preview"
+msgstr "Driver Camera Preview"
+
+msgid "Are you sure you want to enter Always Offroad mode?"
+msgstr "Are you sure you want to enter Always Offroad mode?"
+
+msgid "Are you sure you want to exit Always Offroad mode?"
+msgstr "Are you sure you want to exit Always Offroad mode?"
+
+msgid "Are you sure you want to reset all sunnypilot settings to default? Once the settings are reset, there is no going back."
+msgstr "Are you sure you want to reset all sunnypilot settings to default? Once the settings are reset, there is no going back."
+
+msgid "The reset cannot be undone. You have been warned."
+msgstr "The reset cannot be undone. You have been warned."
+
+msgid "Auto (Dark)"
+msgstr "Auto (Dark)"
+
+msgid "Auto (Default)"
+msgstr "Auto (Default)"
+
+msgid "Interactivity Timeout"
+msgstr "Interactivity Timeout"
+
+msgid "Onroad Brightness"
+msgstr "Onroad Brightness"
+
+msgid "Onroad Brightness Delay"
+msgstr "Onroad Brightness Delay"
+
+msgid "Screen Off"
+msgstr "Screen Off"
+
+msgid "Current Model"
+msgstr "Current Model"
+
+msgid "Default Model"
+msgstr "Default Model"
+
+msgid "Driving Model"
+msgstr "Driving Model"
+
+msgid "Vision Model"
+msgstr "Vision Model"
+
+msgid "Policy Model"
+msgstr "Policy Model"
+
+msgid "Off-Policy Model"
+msgstr "Off-Policy Model"
+
+msgid "On-Policy Model"
+msgstr "On-Policy Model"
+
+msgid "Fetching Latest Models"
+msgstr "Fetching Latest Models"
+
+msgid "Select a Model"
+msgstr "Select a Model"
+
+msgid "Refresh Model List"
+msgstr "Refresh Model List"
+
+msgid "Clear Cache"
+msgstr "Clear Cache"
+
+msgid "Clear Model Cache"
+msgstr "Clear Model Cache"
+
+msgid "Cancel Download"
+msgstr "Cancel Download"
+
+msgid "CLEAR"
+msgstr "CLEAR"
+
+msgid "REFRESH"
+msgstr "REFRESH"
+
+msgid "ready"
+msgstr "ready"
+
+msgid "Software Delay:"
+msgstr "Software Delay:"
+
+msgid "Actuator Delay:"
+msgstr "Actuator Delay:"
+
+msgid "Live Steer Delay:"
+msgstr "Live Steer Delay:"
+
+msgid "Total Delay:"
+msgstr "Total Delay:"
+
+msgid "Adjust Software Delay"
+msgstr "Adjust Software Delay"
+
+msgid "Live Learning Steer Delay"
+msgstr "Live Learning Steer Delay"
+
+msgid "Use Lane Turn Desires"
+msgstr "Use Lane Turn Desires"
+
+msgid "Adjust Lane Turn Speed"
+msgstr "Adjust Lane Turn Speed"
+
+msgid "Scan"
+msgstr "Scan"
+
+msgid "Scanning..."
+msgstr "Scanning..."
+
+msgid "Country"
+msgstr "Country"
+
+msgid "State"
+msgstr "State"
+
+msgid "All states (~6.0 GB)"
+msgstr "All states (~6.0 GB)"
+
+msgid "Database Update"
+msgstr "Database Update"
+
+msgid "Downloaded Maps"
+msgstr "Downloaded Maps"
+
+msgid "Downloading Map"
+msgstr "Downloading Map"
+
+msgid "Downloading Maps..."
+msgstr "Downloading Maps..."
+
+msgid "Error: Invalid download. Retry."
+msgstr "Error: Invalid download. Retry."
+
+msgid "FETCHING..."
+msgstr "FETCHING..."
+
+msgid "Last checked {}"
+msgstr "Last checked {}"
+
+msgid "Mapd Version"
+msgstr "Mapd Version"
+
+msgid "Start Download"
+msgstr "Start Download"
+
+msgid "DELETE"
+msgstr "DELETE"
+
+msgid "Yes, delete all maps"
+msgstr "Yes, delete all maps"
+
+msgid "Cruise"
+msgstr "Cruise"
+
+msgid "Display"
+msgstr "Display"
+
+msgid "Models"
+msgstr "Models"
+
+msgid "OSM"
+msgstr "OSM"
+
+msgid "Steering"
+msgstr "Steering"
+
+msgid "Trips"
+msgstr "Trips"
+
+msgid "Vehicle"
+msgstr "Vehicle"
+
+msgid "Visuals"
+msgstr "Visuals"
+
+msgid "Disable Updates"
+msgstr "Disable Updates"
+
+msgid "Customize Lane Change"
+msgstr "Customize Lane Change"
+
+msgid "Customize MADS"
+msgstr "Customize MADS"
+
+msgid "Customize Torque Params"
+msgstr "Customize Torque Params"
+
+msgid "Enforce Torque Lateral Control"
+msgstr "Enforce Torque Lateral Control"
+
+msgid "Minimum Speed to Pause Lateral Control"
+msgstr "Minimum Speed to Pause Lateral Control"
+
+msgid "Modular Assistive Driving System (MADS)"
+msgstr "Modular Assistive Driving System (MADS)"
+
+msgid "Neural Network Lateral Control (NNLC)"
+msgstr "Neural Network Lateral Control (NNLC)"
+
+msgid "Pause Lateral Control with Blinker"
+msgstr "Pause Lateral Control with Blinker"
+
+msgid "Post-Blinker Delay"
+msgstr "Post-Blinker Delay"
+
+msgid "Auto Lane Change by Blinker"
+msgstr "Auto Lane Change by Blinker"
+
+msgid "Auto Lane Change: Delay with Blind Spot"
+msgstr "Auto Lane Change: Delay with Blind Spot"
+
+msgid "Nudge"
+msgstr "Nudge"
+
+msgid "Nudgeless"
+msgstr "Nudgeless"
+
+msgid "Disengage"
+msgstr "Disengage"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Remain Active"
+msgstr "Remain Active"
+
+msgid "Steering Mode on Brake Pedal"
+msgstr "Steering Mode on Brake Pedal"
+
+msgid "Toggle with Main Cruise"
+msgstr "Toggle with Main Cruise"
+
+msgid "Unified Engagement Mode (UEM)"
+msgstr "Unified Engagement Mode (UEM)"
+
+msgid "Enable Custom Tuning"
+msgstr "Enable Custom Tuning"
+
+msgid "Friction"
+msgstr "Friction"
+
+msgid "Lateral Acceleration Factor"
+msgstr "Lateral Acceleration Factor"
+
+msgid "Manual Real-Time Tuning"
+msgstr "Manual Real-Time Tuning"
+
+msgid "Offline Only"
+msgstr "Offline Only"
+
+msgid "Real-Time & Offline"
+msgstr "Real-Time & Offline"
+
+msgid "Self-Tune"
+msgstr "Self-Tune"
+
+msgid "Torque Control Tune Version"
+msgstr "Torque Control Tune Version"
+
+msgid "Select Torque Control Tune Version"
+msgstr "Select Torque Control Tune Version"
+
+msgid "Backup Failed"
+msgstr "Backup Failed"
+
+msgid "Backup Settings"
+msgstr "Backup Settings"
+
+msgid "Enable sunnylink"
+msgstr "Enable sunnylink"
+
+msgid "Not Paired"
+msgstr "Not Paired"
+
+msgid "Not Sponsor"
+msgstr "Not Sponsor"
+
+msgid "Pair GitHub Account"
+msgstr "Pair GitHub Account"
+
+msgid "Paired"
+msgstr "Paired"
+
+msgid "Restore Failed"
+msgstr "Restore Failed"
+
+msgid "Restore Settings"
+msgstr "Restore Settings"
+
+msgid "SPONSOR"
+msgstr "SPONSOR"
+
+msgid "Sponsor Status"
+msgstr "Sponsor Status"
+
+msgid "THANKS â™¥"
+msgstr "THANKS â™¥"
+
+msgid "ALL TIME"
+msgstr "ALL TIME"
+
+msgid "PAST WEEK"
+msgstr "PAST WEEK"
+
+msgid "Drives"
+msgstr "Drives"
+
+msgid "Hours"
+msgstr "Hours"
+
+msgid "KM"
+msgstr "KM"
+
+msgid "Miles"
+msgstr "Miles"
+
+msgid "Custom Longitudinal Tuning"
+msgstr "Custom Longitudinal Tuning"
+
+msgid "Dynamic"
+msgstr "Dynamic"
+
+msgid "Predictive"
+msgstr "Predictive"
+
+msgid "Stop and Go (Beta)"
+msgstr "Stop and Go (Beta)"
+
+msgid "Stop and Go for Manual Parking Brake (Beta)"
+msgstr "Stop and Go for Manual Parking Brake (Beta)"
+
+msgid "Cooperative Steering (Beta)"
+msgstr "Cooperative Steering (Beta)"
+
+msgid "Enforce Factory Longitudinal Control"
+msgstr "Enforce Factory Longitudinal Control"
+
+msgid "Stop and Go Hack (Alpha)"
+msgstr "Stop and Go Hack (Alpha)"
+
+msgid "Colors represent vehicle fingerprint status:"
+msgstr "Colors represent vehicle fingerprint status:"
+
+msgid "Enter model year (e.g., 2021) and model (Toyota Corolla):"
+msgstr "Enter model year (e.g., 2021) and model (Toyota Corolla):"
+
+msgid "Fingerprinted automatically"
+msgstr "Fingerprinted automatically"
+
+msgid "Manually selected fingerprint"
+msgstr "Manually selected fingerprint"
+
+msgid "No vehicle selected"
+msgstr "No vehicle selected"
+
+msgid "Not fingerprinted or manually selected"
+msgstr "Not fingerprinted or manually selected"
+
+msgid "Search your vehicle"
+msgstr "Search your vehicle"
+
+msgid "Select a vehicle"
+msgstr "Select a vehicle"
+
+msgid "Unrecognized Vehicle"
+msgstr "Unrecognized Vehicle"
+
+msgid "All"
+msgstr "All"
+
+msgid "Bottom"
+msgstr "Bottom"
+
+msgid "Right"
+msgstr "Right"
+
+msgid "Right & Bottom"
+msgstr "Right & Bottom"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Speed"
+msgstr "Speed"
+
+msgid "Time"
+msgstr "Time"
+
+msgid "Developer UI"
+msgstr "Developer UI"
+
+msgid "Display Metrics Below Chevron"
+msgstr "Display Metrics Below Chevron"
+
+msgid "Display Road Name"
+msgstr "Display Road Name"
+
+msgid "Display Turn Signals"
+msgstr "Display Turn Signals"
+
+msgid "Enable Standstill Timer"
+msgstr "Enable Standstill Timer"
+
+msgid "Enable Tesla Rainbow Mode"
+msgstr "Enable Tesla Rainbow Mode"
+
+msgid "Green Traffic Light Alert (Beta)"
+msgstr "Green Traffic Light Alert (Beta)"
+
+msgid "Lead Departure Alert (Beta)"
+msgstr "Lead Departure Alert (Beta)"
+
+msgid "Real-time Acceleration Bar"
+msgstr "Real-time Acceleration Bar"
+
+msgid "Show Blind Spot Warnings"
+msgstr "Show Blind Spot Warnings"
+
+msgid "Speedometer: Always Display True Speed"
+msgstr "Speedometer: Always Display True Speed"
+
+msgid "Speedometer: Hide from Onroad Screen"
+msgstr "Speedometer: Hide from Onroad Screen"
+
+msgid "Steering Arc"
+msgstr "Steering Arc"
+
+msgid "DISABLED"
+msgstr "DISABLED"
+
+msgid "FAULT"
+msgstr "FAULT"
+
+msgid "REGIST..."
+msgstr "REGIST..."
+
+msgid "SUNNYLINK"
+msgstr "SUNNYLINK"
+
+msgid "active model"
+msgstr "active model"
+
+msgid "cache size"
+msgstr "cache size"
+
+msgid "cancel download"
+msgstr "cancel download"
+
+msgid "default model"
+msgstr "default model"
+
+msgid "download failed"
+msgstr "download failed"
+
+msgid "downloading"
+msgstr "downloading"
+
+msgid "error"
+msgstr "error"
+
+msgid "progress"
+msgstr "progress"
+
+msgid "select model"
+msgstr "select model"
+
+msgid "backing up"
+msgstr "backing up"
+
+msgid "backup"
+msgstr "backup"
+
+msgid "backup settings"
+msgstr "backup settings"
+
+msgid "device id"
+msgstr "device id"
+
+msgid "enable sunnylink"
+msgstr "enable sunnylink"
+
+msgid "failed"
+msgstr "failed"
+
+msgid "no internet"
+msgstr "no internet"
+
+msgid "pair"
+msgstr "pair"
+
+msgid "paired"
+msgstr "paired"
+
+msgid "restore"
+msgstr "restore"
+
+msgid "restore settings"
+msgstr "restore settings"
+
+msgid "restoring"
+msgstr "restoring"
+
+msgid "settings backed up"
+msgstr "settings backed up"
+
+msgid "slide to backup"
+msgstr "slide to backup"
+
+msgid "slide to restore"
+msgstr "slide to restore"
+
+msgid "sponsor"
+msgstr "sponsor"
+
+msgid "sponsor tier"
+msgstr "sponsor tier"
+
+msgid "sunnylink dongle id not found"
+msgstr "sunnylink dongle id not found"
+
+msgid "sunnylink uploader"
+msgstr "sunnylink uploader"
+
+msgid "thanks"
+msgstr "thanks"
+
+msgid "unable to restore"
+msgstr "unable to restore"
+
+msgid "become a sunnypilot sponsor"
+msgstr "become a sunnypilot sponsor"
+
+msgid "pair with sunnylink"
+msgstr "pair with sunnylink"
+
+msgid "Near"
+msgstr "Near"
+
+msgid "update required"
+msgstr "update required"
+
+msgid "the download size\nis approximately 1 GB"
+msgstr "the download size\nis approximately 1 GB"
+
+msgid "caution: installing\n3rd party software"
+msgstr "caution: installing\n3rd party software"
+
+msgid "swipe down to go back"
+msgstr "swipe down to go back"
+
+msgid "• It has not been tested by nmk."
+msgstr "• It has not been tested by nmk."
+
+msgid "• It may not comply with safety standards."
+msgstr "• It may not comply with safety standards."
+
+msgid "• It may damage your device and/or vehicle."
+msgstr "• It may damage your device and/or vehicle."
+
+msgid "how to restore to a\nfactory state later"
+msgstr "how to restore to a\nfactory state later"
+
+msgid "reboot\ndevice"
+msgstr "reboot\ndevice"
+
+msgid "connect to\ninternet"
+msgstr "connect to\ninternet"
+
+msgid "reset &\nerase"
+msgstr "reset &\nerase"
+
+msgid "cancel"
+msgstr "cancel"
+
+msgid "factory reset"
+msgstr "factory reset"
+
+msgid "resetting erases\nall user content & data"
+msgstr "resetting erases\nall user content & data"
+
+msgid "driver monitoring\ncheck"
+msgstr "driver monitoring\ncheck"
+
+msgid "looking for driver"
+msgstr "looking for driver"
+
+msgid "make sure nmk\nfour can see your face"
+msgstr "make sure nmk\nfour can see your face"
+
+msgid "allow data uploading"
+msgstr "allow data uploading"
+
+msgid "no, don't upload"
+msgstr "no, don't upload"
+
+msgid "driver camera data"
+msgstr "driver camera data"
+
+msgid "what is sunnypilot?"
+msgstr "what is sunnypilot?"
+
+msgid "SSH keys"
+msgstr "SSH keys"
+
+msgid "Not set"
+msgstr "Not set"
+
+msgid "joystick debug mode"
+msgstr "joystick debug mode"
+
+msgid "longitudinal maneuver mode"
+msgstr "longitudinal maneuver mode"
+
+msgid "lateral maneuver mode"
+msgstr "lateral maneuver mode"
+
+msgid "alpha longitudinal"
+msgstr "alpha longitudinal"
+
+msgid "ui debug mode"
+msgstr "ui debug mode"
+
+msgid "reset calibration"
+msgstr "reset calibration"
+
+msgid "reset"
+msgstr "reset"
+
+msgid "uninstall sunnypilot"
+msgstr "uninstall sunnypilot"
+
+msgid "uninstall"
+msgstr "uninstall"
+
+msgid "regulatory info"
+msgstr "regulatory info"
+
+msgid "driver\ncamera preview"
+msgstr "driver\ncamera preview"
+
+msgid "review\ntraining guide"
+msgstr "review\ntraining guide"
+
+msgid "toggles"
+msgstr "toggles"
+
+msgid "network"
+msgstr "network"
+
+msgid "device"
+msgstr "device"
+
+msgid "developer"
+msgstr "developer"
+
+msgid "firehose"
+msgstr "firehose"
+
+msgid "driving personality"
+msgstr "driving personality"
+
+msgid "aggressive"
+msgstr "aggressive"
+
+msgid "standard"
+msgstr "standard"
+
+msgid "relaxed"
+msgstr "relaxed"
+
+msgid "experimental mode"
+msgstr "experimental mode"
+
+msgid "use metric units"
+msgstr "use metric units"
+
+msgid "lane departure warnings"
+msgstr "lane departure warnings"
+
+msgid "always-on driver monitor"
+msgstr "always-on driver monitor"
+
+msgid "record & upload driver camera"
+msgstr "record & upload driver camera"
+
+msgid "record & upload mic audio"
+msgstr "record & upload mic audio"
+
+msgid "enable sunnypilot"
+msgstr "enable sunnypilot"
+
+msgid "enable tethering"
+msgstr "enable tethering"
+
+msgid "tethering password"
+msgstr "tethering password"
+
+msgid "enable roaming"
+msgstr "enable roaming"
+
+msgid "apn settings"
+msgstr "apn settings"
+
+msgid "edit"
+msgstr "edit"
+
+msgid "cellular metered"
+msgstr "cellular metered"
+
+msgid "slide to forget"
+msgstr "slide to forget"
+
+msgid "sunnylink"
+msgstr "sunnylink"
+
+msgid "Disable the sunnypilot Longitudinal Control (alpha) toggle to allow Intelligent Cruise Button Management."
+msgstr "Disable the sunnypilot Longitudinal Control (alpha) toggle to allow Intelligent Cruise Button Management."
+
+msgid "Enable custom Short & Long press increments for cruise speed increase/decrease."
+msgstr "Enable custom Short & Long press increments for cruise speed increase/decrease."
+
+msgid "Enable toggle to allow the model to determine when to use sunnypilot ACC or sunnypilot End to End Longitudinal."
+msgstr "Enable toggle to allow the model to determine when to use sunnypilot ACC or sunnypilot End to End Longitudinal."
+
+msgid "Intelligent Cruise Button Management is currently unavailable on this platform."
+msgstr "Intelligent Cruise Button Management is currently unavailable on this platform."
+
+msgid "%"
+msgstr "%"
+
+msgid "Assist: Adjusts the vehicle's cruise speed based on the current road's speed limit when operating the +/- buttons."
+msgstr "Assist: Adjusts the vehicle's cruise speed based on the current road's speed limit when operating the +/- buttons."
+
+msgid "Fixed: Adds a fixed offset [Speed Limit + Offset]"
+msgstr "Fixed: Adds a fixed offset [Speed Limit + Offset]"
+
+msgid "Information: Displays the current road's speed limit."
+msgstr "Information: Displays the current road's speed limit."
+
+msgid "None: No Offset"
+msgstr "None: No Offset"
+
+msgid "Off: Disables the Speed Limit functions."
+msgstr "Off: Disables the Speed Limit functions."
+
+msgid "Percent: Adds a percent offset [Speed Limit + (Offset % Speed Limit)]"
+msgstr "Percent: Adds a percent offset [Speed Limit + (Offset % Speed Limit)]"
+
+msgid "Warning: Provides a warning when exceeding the current road's speed limit."
+msgstr "Warning: Provides a warning when exceeding the current road's speed limit."
+
+msgid "Quickboot mode requires updates to be disabled.<br>Enable 'Disable Updates' in the Software panel first."
+msgstr "Quickboot mode requires updates to be disabled.<br>Enable 'Disable Updates' in the Software panel first."
+
+msgid " (Default)"
+msgstr " (Default)"
+
+msgid "Controls state of the device after boot/sleep."
+msgstr "Controls state of the device after boot/sleep."
+
+msgid "Default: Device will boot/wake-up normally & will be ready to engage."
+msgstr "Default: Device will boot/wake-up normally & will be ready to engage."
+
+msgid "(30h is the default)"
+msgstr "(30h is the default)"
+
+msgid "Disengage to Enter Always Offroad Mode"
+msgstr "Disengage to Enter Always Offroad Mode"
+
+msgid "Offroad: Device will be in Always Offroad mode after boot/wake-up."
+msgstr "Offroad: Device will be in Always Offroad mode after boot/wake-up."
+
+msgid "h"
+msgstr "h"
+
+msgid "m"
+msgstr "m"
+
+msgid "Adjust the software delay when Live Learning Steer Delay is toggled off. The default software delay value is 0.2"
+msgstr "Adjust the software delay when Live Learning Steer Delay is toggled off. The default software delay value is 0.2"
+
+msgid "Model download has started in the background. We suggest resetting calibration. Would you like to do that now?"
+msgstr "Model download has started in the background. We suggest resetting calibration. Would you like to do that now?"
+
+msgid "Only available when vehicle is off, or always offroad mode is on"
+msgstr "Only available when vehicle is off, or always offroad mode is on"
+
+msgid "Set the maximum speed for lane turn desires. Default is 19 mph."
+msgstr "Set the maximum speed for lane turn desires. Default is 19 mph."
+
+msgid "This will delete ALL downloaded models from the cache except the currently active model. Are you sure?"
+msgstr "This will delete ALL downloaded models from the cache except the currently active model. Are you sure?"
+
+msgid "Are you sure you want to delete all maps?"
+msgstr "Are you sure you want to delete all maps?"
+
+msgid "This will start the download process and it might take a while to complete."
+msgstr "This will start the download process and it might take a while to complete."
+
+msgid "Please enable \"Always Offroad\" mode or turn off the vehicle to adjust these toggles."
+msgstr "Please enable \"Always Offroad\" mode or turn off the vehicle to adjust these toggles."
+
+msgid "System reboot required for changes to take effect. Reboot now?"
+msgstr "System reboot required for changes to take effect. Reboot now?"
+
+msgid "When enabled, automatic software updates will be off.<br><b>This requires a reboot to take effect.</b>"
+msgstr "When enabled, automatic software updates will be off.<br><b>This requires a reboot to take effect.</b>"
+
+msgid "Delay before lateral control resumes after the turn signal ends."
+msgstr "Delay before lateral control resumes after the turn signal ends."
+
+msgid "Enable this to enforce sunnypilot to steer with Torque lateral control."
+msgstr "Enable this to enforce sunnypilot to steer with Torque lateral control."
+
+msgid "Pause lateral control with blinker when traveling below the desired speed selected."
+msgstr "Pause lateral control with blinker when traveling below the desired speed selected."
+
+msgid "This platform supports all MADS settings."
+msgstr "This platform supports all MADS settings."
+
+msgid "This platform supports limited MADS settings."
+msgstr "This platform supports limited MADS settings."
+
+msgid "s"
+msgstr "s"
+
+msgid "Choose how Automatic Lane Centering (ALC) behaves after the brake pedal is manually pressed in sunnypilot."
+msgstr "Choose how Automatic Lane Centering (ALC) behaves after the brake pedal is manually pressed in sunnypilot."
+
+msgid "Disengage: ALC will disengage when the brake pedal is pressed."
+msgstr "Disengage: ALC will disengage when the brake pedal is pressed."
+
+msgid "Engage lateral and longitudinal control with cruise control engagement."
+msgstr "Engage lateral and longitudinal control with cruise control engagement."
+
+msgid "Note: For vehicles without LFA/LKAS button, disabling this will prevent lateral control engagement."
+msgstr "Note: For vehicles without LFA/LKAS button, disabling this will prevent lateral control engagement."
+
+msgid "Note: Once lateral control is engaged via UEM, it will remain engaged until it is manually disabled via the MADS button or car shut off."
+msgstr "Note: Once lateral control is engaged via UEM, it will remain engaged until it is manually disabled via the MADS button or car shut off."
+
+msgid "Pause: ALC will pause when the brake pedal is pressed."
+msgstr "Pause: ALC will pause when the brake pedal is pressed."
+
+msgid "Remain Active: ALC will remain active when the brake pedal is pressed."
+msgstr "Remain Active: ALC will remain active when the brake pedal is pressed."
+
+msgid "This feature defaults to OFF, and does not allow selection due to vehicle limitations."
+msgstr "This feature defaults to OFF, and does not allow selection due to vehicle limitations."
+
+msgid "This feature defaults to ON, and does not allow selection due to vehicle limitations."
+msgstr "This feature defaults to ON, and does not allow selection due to vehicle limitations."
+
+msgid "This platform only supports Disengage mode due to vehicle limitations."
+msgstr "This platform only supports Disengage mode due to vehicle limitations."
+
+msgid "Less Restrict Settings for Self-Tune (Beta)"
+msgstr "Less Restrict Settings for Self-Tune (Beta)"
+
+msgid "(Only for highest tiers, and does NOT bring ANY benefit to you yet. We are just testing data volume.)"
+msgstr "(Only for highest tiers, and does NOT bring ANY benefit to you yet. We are just testing data volume.)"
+
+msgid ", but we'll be here when you're ready to come back."
+msgstr ", but we'll be here when you're ready to come back."
+
+msgid "Are you sure you want to backup your current sunnypilot settings?"
+msgstr "Are you sure you want to backup your current sunnypilot settings?"
+
+msgid "Are you sure you want to restore the last backed up sunnypilot settings?"
+msgstr "Are you sure you want to restore the last backed up sunnypilot settings?"
+
+msgid "Become a sponsor of sunnypilot to get early access to sunnylink features when they become available."
+msgstr "Become a sponsor of sunnypilot to get early access to sunnylink features when they become available."
+
+msgid "Click the Sponsor button for more details"
+msgstr "Click the Sponsor button for more details"
+
+msgid "Enable sunnylink uploader (infrastructure test)"
+msgstr "Enable sunnylink uploader (infrastructure test)"
+
+msgid "Enable sunnylink uploader to allow sunnypilot to upload your driving data to sunnypilot servers. "
+msgstr "Enable sunnylink uploader to allow sunnypilot to upload your driving data to sunnypilot servers. "
+
+msgid "For secure backup, restore, and remote configuration"
+msgstr "For secure backup, restore, and remote configuration"
+
+msgid "Not going to lie, it's sad to see you disabled sunnylink"
+msgstr "Not going to lie, it's sad to see you disabled sunnylink"
+
+msgid "Pair your GitHub account to grant your device sponsor benefits, including API access on sunnylink."
+msgstr "Pair your GitHub account to grant your device sponsor benefits, including API access on sunnylink."
+
+msgid "Please reboot and try again."
+msgstr "Please reboot and try again."
+
+msgid "Settings backup completed."
+msgstr "Settings backup completed."
+
+msgid "Settings restored. Confirm to restart the interface."
+msgstr "Settings restored. Confirm to restart the interface."
+
+msgid "Sponsorship isn't required for basic backup/restore"
+msgstr "Sponsorship isn't required for basic backup/restore"
+
+msgid "THANKS ♥"
+msgstr "THANKS ♥"
+
+msgid "This is the master switch, it will allow you to cutoff any sunnylink requests should you want to do that."
+msgstr "This is the master switch, it will allow you to cutoff any sunnylink requests should you want to do that."
+
+msgid "This may be due to weak internet connection or sunnylink registration issue. "
+msgstr "This may be due to weak internet connection or sunnylink registration issue. "
+
+msgid "Unable to restore the settings, try again later."
+msgstr "Unable to restore the settings, try again later."
+
+msgid "Welcome back!! We're excited to see you've enabled sunnylink again!"
+msgstr "Welcome back!! We're excited to see you've enabled sunnylink again!"
+
+msgid "sunnylink Dongle ID not found. "
+msgstr "sunnylink Dongle ID not found. "
+
+msgid "This feature is unavailable because sunnypilot Longitudinal Control (Alpha) is not enabled."
+msgstr "This feature is unavailable because sunnypilot Longitudinal Control (Alpha) is not enabled."
+
+msgid "This feature is unavailable while the car is onroad."
+msgstr "This feature is unavailable while the car is onroad."
+
+msgid "Your vehicle will use the Default longitudinal tuning."
+msgstr "Your vehicle will use the Default longitudinal tuning."
+
+msgid "Your vehicle will use the Dynamic longitudinal tuning."
+msgstr "Your vehicle will use the Dynamic longitudinal tuning."
+
+msgid "Your vehicle will use the Predictive longitudinal tuning."
+msgstr "Your vehicle will use the Predictive longitudinal tuning."
+
+msgid "Enable \"Always Offroad\" in Device panel, or turn vehicle off to toggle."
+msgstr "Enable \"Always Offroad\" in Device panel, or turn vehicle off to toggle."
+
+msgid "Experimental feature to enable auto-resume during stop-and-go for certain supported Subaru platforms."
+msgstr "Experimental feature to enable auto-resume during stop-and-go for certain supported Subaru platforms."
+
+msgid "This feature is currently not available on this platform."
+msgstr "This feature is currently not available on this platform."
+
+msgid "Allows the driver to provide limited steering input while openpilot is engaged."
+msgstr "Allows the driver to provide limited steering input while openpilot is engaged."
+
+msgid "sunnypilot Longitudinal Control must be available and enabled for your vehicle to use this feature."
+msgstr "sunnypilot Longitudinal Control must be available and enabled for your vehicle to use this feature."
+
+msgid "sunnypilot will not take over control of gas and brakes. Factory Toyota longitudinal control will be used."
+msgstr "sunnypilot will not take over control of gas and brakes. Factory Toyota longitudinal control will be used."
+
+msgid "Select vehicle to force fingerprint manually."
+msgstr "Select vehicle to force fingerprint manually."
+
+msgid "This setting will take effect immediately."
+msgstr "This setting will take effect immediately."
+
+msgid "This setting will take effect once the device enters offroad state."
+msgstr "This setting will take effect once the device enters offroad state."
+
+msgid "Display real-time parameters and metrics from various sources."
+msgstr "Display real-time parameters and metrics from various sources."
+
+msgid "Display steering arc on the driving screen when lateral control is enabled."
+msgstr "Display steering arc on the driving screen when lateral control is enabled."
+
+msgid "For applicable vehicles, always display the true vehicle current speed from wheel speed sensors."
+msgstr "For applicable vehicles, always display the true vehicle current speed from wheel speed sensors."
+
+msgid "Show a timer on the HUD when the car is at a standstill."
+msgstr "Show a timer on the HUD when the car is at a standstill."
+
+msgid "This feature requires sunnypilot longitudinal control to be available."
+msgstr "This feature requires sunnypilot longitudinal control to be available."
+
+msgid "When enabled, the speedometer on the onroad screen is not displayed."
+msgstr "When enabled, the speedometer on the onroad screen is not displayed."
+
+msgid "When enabled, visual turn indicators are drawn on the HUD."
+msgstr "When enabled, visual turn indicators are drawn on the HUD."
+
+msgid "disengage to enable always offroad"
+msgstr "disengage to enable always offroad"
+
+msgid "slide to exit always offroad"
+msgstr "slide to exit always offroad"
+
+msgid "slide to force offroad"
+msgstr "slide to force offroad"
+
+msgid "please connect to WiFi & try again"
+msgstr "please connect to WiFi & try again"
+
+msgid "please reboot & try again"
+msgstr "please reboot & try again"
+
+msgid "Device will automatically shutdown after set time once the engine is turned off.\n(30h is the default)"
+msgstr "Device will automatically shutdown after set time once the engine is turned off.\n(30h is the default)"
+
+msgid "This will delete ALL downloaded maps\n\nAre you sure you want to delete all maps?"
+msgstr "This will delete ALL downloaded maps\n\nAre you sure you want to delete all maps?"

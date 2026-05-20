@@ -1,0 +1,2582 @@
+#
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is complete."
+msgstr " اكتملت معايرة استجابة عزم التوجيه."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is {}% complete."
+msgstr " اكتملت معايرة استجابة عزم التوجيه بنسبة {}%."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Your device is pointed {:.1f}° {} and {:.1f}° {}."
+msgstr " جهازك موجه بمقدار {:.1f}° {} و {:.1f}° {}."
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "--"
+msgstr "--"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "1 year of drive storage"
+msgstr "تخزين القيادة لمدة سنة"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "24/7 LTE connectivity"
+msgstr "اتصال LTE على مدار الساعة"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "2G"
+msgstr "2G"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "3G"
+msgstr "3G"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "5G"
+msgstr "5G"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is complete."
+msgstr "<br><br>اكتملت معايرة تأخر التوجيه."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is {}% complete."
+msgstr "<br><br>اكتملت معايرة تأخر التوجيه بنسبة {}%."
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "ADD"
+msgstr "إضافة"
+
+#: system/ui/widgets/network.py
+msgid "APN Setting"
+msgstr "إعداد APN"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Acknowledge Excessive Actuation"
+msgstr "تأكيد الحركة الزائدة"
+
+#: system/ui/widgets/network.py
+msgid "Advanced"
+msgstr "متقدم"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Aggressive"
+msgstr "رياضي"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Agree"
+msgstr "أوافق"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Always-On Driver Monitoring"
+msgstr "مراقبة السائق دائما"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to power off?"
+msgstr "هل أنت متأكد أنك تريد إيقاف التشغيل؟"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reboot?"
+msgstr "هل أنت متأكد أنك تريد إعادة التشغيل؟"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reset calibration?"
+msgstr "هل أنت متأكد أنك تريد إعادة ضبط المعايرة؟"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Are you sure you want to uninstall?"
+msgstr "هل أنت متأكد أنك تريد إلغاء التثبيت؟"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py system/ui/widgets/network.py
+msgid "Back"
+msgstr "رجوع"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Become a nmk prime member at connect.nmk.ai"
+msgstr "اشترك في nmk prime عبر connect.nmk.ai"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Bookmark connect.nmk.ai to your home screen to use it like an app"
+msgstr "أضف connect.nmk.ai إلى الشاشة الرئيسية لاستخدامه كتطبيق"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "CHANGE"
+msgstr "تغيير"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "CHECK"
+msgstr "تحقق"
+
+#: openpilot/selfdrive/ui/widgets/exp_mode_button.py
+msgid "CHILL MODE ON"
+msgstr "وضع الهدوء مفعل"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py system/ui/widgets/network.py
+msgid "CONNECT"
+msgstr "اتصال"
+
+#: system/ui/widgets/network.py
+msgid "CONNECTING..."
+msgstr "جار الاتصال..."
+
+#: system/ui/widgets/confirm_dialog.py system/ui/widgets/keyboard.py
+#: system/ui/widgets/network.py system/ui/widgets/option_dialog.py
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: system/ui/widgets/network.py
+msgid "Cellular Metered"
+msgstr "بيانات الجوال محدودة"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Change Language"
+msgstr "تغيير اللغة"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid ""
+"Changing this setting will restart sunnypilot if the car is powered on."
+msgstr ""
+"تغيير هذا الإعداد سيعيد تشغيل القائد الآلي إذا كانت السيارة قيد التشغيل."
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Choose your sponsorship tier and confirm your support"
+msgstr "اختر فئة الرعاية وأكد دعمك"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Click \"add new device\" and scan the QR code on the right"
+msgstr "اضغط \"إضافة جهاز جديد\" وامسح رمز QR على اليمين"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Close"
+msgstr "إغلاق"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Current Version"
+msgstr "الإصدار الحالي"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "DOWNLOAD"
+msgstr "تنزيل"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline"
+msgstr "رفض"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline, uninstall sunnypilot"
+msgstr "رفض وإلغاء تثبيت القائد الآلي"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Developer"
+msgstr "المطور"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Device"
+msgstr "الجهاز"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Disengage on Accelerator Pedal"
+msgstr "إلغاء التفعيل عند ضغط دواسة الوقود"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Power Off"
+msgstr "أوقف التفعيل لإيقاف التشغيل"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reboot"
+msgstr "أوقف التفعيل لإعادة التشغيل"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reset Calibration"
+msgstr "أوقف التفعيل لإعادة ضبط المعايرة"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Display speed in km/h instead of mph."
+msgstr "عرض السرعة بالكيلومتر/ساعة بدلا من الميل/ساعة."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Dongle ID"
+msgstr "معرف الجهاز"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Download"
+msgstr "تنزيل"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Driver Camera"
+msgstr "كاميرا السائق"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Driving Personality"
+msgstr "نمط القيادة"
+
+#: system/ui/widgets/network.py
+msgid "EDIT"
+msgstr "تعديل"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ERROR"
+msgstr "خطأ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ETH"
+msgstr "إيثرنت"
+
+#: openpilot/selfdrive/ui/widgets/exp_mode_button.py
+msgid "EXPERIMENTAL MODE ON"
+msgstr "الوضع التجريبي مفعل"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Early Access: Become a sunnypilot Sponsor"
+msgstr "وصول مبكر :كن راعيا للقائد الآلي"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable"
+msgstr "تفعيل"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable ADB"
+msgstr "تفعيل ADB"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable Lane Departure Warnings"
+msgstr "تفعيل تحذيرات مغادرة المسار"
+
+#: system/ui/widgets/network.py
+msgid "Enable Roaming"
+msgstr "تفعيل التجوال"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable SSH"
+msgstr "تفعيل SSH"
+
+#: system/ui/widgets/network.py
+msgid "Enable Tethering"
+msgstr "تفعيل نقطة الاتصال"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable driver monitoring even when sunnypilot is not engaged."
+msgstr "تفعيل مراقبة السائق حتى عندما لا يكون القائد الآلي مفعلا."
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable sunnypilot"
+msgstr "تفعيل القائد الآلي"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid ""
+"Enable the sunnypilot longitudinal control (alpha) toggle to allow "
+"Experimental mode."
+msgstr "فعل خيار التحكم الطولي للقائد الآلي (ألفا) للسماح بالوضع التجريبي."
+
+#: system/ui/widgets/network.py
+msgid "Enter APN"
+msgstr "أدخل APN"
+
+#: system/ui/widgets/network.py
+msgid "Enter SSID"
+msgstr "أدخل اسم الشبكة SSID"
+
+#: system/ui/widgets/network.py
+msgid "Enter new tethering password"
+msgstr "أدخل كلمة مرور نقطة الاتصال الجديدة"
+
+#: system/ui/widgets/network.py
+msgid "Enter password"
+msgstr "أدخل كلمة المرور"
+
+#: system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Enter search query"
+msgstr "أدخل عبارة البحث"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "Enter your GitHub username"
+msgstr "أدخل اسم مستخدم GitHub"
+
+#: system/ui/widgets/list_view.py
+msgid "Error"
+msgstr "خطأ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Experimental Mode"
+msgstr "الوضع التجريبي"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid ""
+"Experimental mode is currently unavailable on this car since the car's stock"
+" ACC is used for longitudinal control."
+msgstr ""
+"الوضع التجريبي غير متاح حاليا لهذه السيارة لأن نظام ACC الأصلي يستخدم "
+"للتحكم الطولي."
+
+#: system/ui/widgets/network.py
+msgid "FORGETTING..."
+msgstr "جار الحذف..."
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Finish Setup"
+msgstr "إنهاء الإعداد"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Firehose"
+msgstr "المشاركة الكاملة"
+
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+msgid "Firehose Mode"
+msgstr "وضع المشاركة الكاملة"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Follow the prompts to complete the pairing process"
+msgstr "اتبع التعليمات لإكمال عملية الاقتران"
+
+#: system/ui/widgets/network.py
+msgid "Forget"
+msgstr "حذف"
+
+#: system/ui/widgets/network.py
+msgid "Forget Wi-Fi Network \"{}\"?"
+msgstr "هل تريد حذف شبكة Wi-Fi \"{}\"؟"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "GOOD"
+msgstr "جيد"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Go to https://connect.nmk.ai on your phone"
+msgstr "افتح https://connect.nmk.ai على هاتفك"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "HIGH"
+msgstr "مرتفع"
+
+#: system/ui/widgets/network.py
+msgid "Hidden Network"
+msgstr "شبكة مخفية"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "INSTALL"
+msgstr "تثبيت"
+
+#: system/ui/widgets/network.py
+msgid "IP Address"
+msgstr "عنوان IP"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid ""
+"If sponsorship status was not updated, please contact a moderator on the "
+"community forum at https://community.sunnypilot.ai"
+msgstr ""
+"إذا لم تحدث حالة الرعاية، يرجى التواصل مع أحد المشرفين في منتدى المجتمع."
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Install Update"
+msgstr "تثبيت التحديث"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid ""
+"Join our Community Forum at https://community.sunnypilot.ai and reach out to"
+" a moderator if you have issues"
+msgstr "انضم إلى منتدى المجتمع وتواصل مع أحد المشرفين إذا واجهت مشاكل."
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Joystick Debug Mode"
+msgstr "وضع تصحيح عصا التحكم"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "LOADING"
+msgstr "جار التحميل"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "LTE"
+msgstr "LTE"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Lateral Maneuver Mode"
+msgstr "وضع المناورة الجانبية"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Longitudinal Maneuver Mode"
+msgstr "وضع المناورة الطولية"
+
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "MAX"
+msgstr "الحد الأقصى"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid ""
+"Maximize your training data uploads to improve openpilot's driving models."
+msgstr "ارفع أكبر قدر من بيانات التدريب لتحسين نماذج قيادة القائد الآلي."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "N/A"
+msgstr "غير متاح"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "NO"
+msgstr "لا"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Network"
+msgstr "الشبكة"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "No SSH keys found for user '{}'"
+msgstr "لم يتم العثور على مفاتيح SSH للمستخدم '{}'"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "No release notes available."
+msgstr "لا توجد ملاحظات إصدار متاحة."
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "OFFLINE"
+msgstr "غير متصل"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+#: system/ui/widgets/confirm_dialog.py system/ui/widgets/html_render.py
+msgid "OK"
+msgstr "موافق"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ONLINE"
+msgstr "متصل"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Open"
+msgstr "فتح"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "PAIR"
+msgstr "اقتران"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "PANDA"
+msgstr "PANDA"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "PREVIEW"
+msgstr "معاينة"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "PRIME FEATURES:"
+msgstr "ميزات PRIME:"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Pair Device"
+msgstr "اقتران الجهاز"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Pair device"
+msgstr "اقتران الجهاز"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Pair your GitHub account"
+msgstr "اقترن بحساب GitHub"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Pair your device to your nmk account"
+msgstr "اقرن جهازك بحساب nmk الخاص بك"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid ""
+"Pair your device with nmk connect (connect.nmk.ai) and claim your nmk prime "
+"offer."
+msgstr "اقرن جهازك مع nmk connect (connect.nmk.ai) واحصل على عرض nmk prime."
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Please connect to Wi-Fi to complete initial pairing"
+msgstr "يرجى الاتصال بشبكة Wi-Fi لإكمال الاقتران الأولي"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Power Off"
+msgstr "إيقاف التشغيل"
+
+#: system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered Wi-Fi connection"
+msgstr "منع رفع البيانات الكبيرة عند استخدام اتصال Wi-Fi محدود"
+
+#: system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered cellular connection"
+msgstr "منع رفع البيانات الكبيرة عند استخدام اتصال جوال محدود"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid ""
+"Preview the driver facing camera to ensure that driver monitoring has good "
+"visibility. (vehicle must be off)"
+msgstr ""
+"عاين الكاميرا المواجهة للسائق للتأكد من وضوح مراقبة السائق. (يجب أن تكون "
+"السيارة متوقفة)"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "QR Code Error"
+msgstr "خطأ في رمز QR"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "REMOVE"
+msgstr "إزالة"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "RESET"
+msgstr "إعادة ضبط"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "REVIEW"
+msgstr "مراجعة"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Re-enter the \"sunnylink\" panel to verify sponsorship status"
+msgstr "ادخل إلى لوحة \"NMK\" مرة أخرى للتحقق من حالة الرعاية"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reboot"
+msgstr "إعادة التشغيل"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Reboot Device"
+msgstr "إعادة تشغيل الجهاز"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Reboot and Update"
+msgstr "إعادة التشغيل والتحديث"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and Upload Driver Camera"
+msgstr "تسجيل ورفع كاميرا السائق"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and Upload Microphone Audio"
+msgstr "تسجيل ورفع صوت الميكروفون"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid ""
+"Record and store microphone audio while driving. The audio will be included "
+"in the dashcam video in nmk connect."
+msgstr ""
+"تسجيل صوت الميكروفون وتخزينه أثناء القيادة. سيتم تضمين الصوت في فيديو كاميرا"
+" السيارة في nmk connect."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Regulatory"
+msgstr "المعلومات التنظيمية"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Relaxed"
+msgstr "هادئ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote access"
+msgstr "وصول عن بعد"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote snapshots"
+msgstr "لقطات عن بعد"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "Request timed out"
+msgstr "انتهت مهلة الطلب"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset Calibration"
+msgstr "إعادة ضبط المعايرة"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review Training Guide"
+msgstr "مراجعة دليل التدريب"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review the rules, features, and limitations of sunnypilot"
+msgstr "راجع القواعد والميزات وحدود القائد الآلي"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "SELECT"
+msgstr "اختيار"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "SSH Keys"
+msgstr "مفاتيح SSH"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to login to your GitHub account"
+msgstr "امسح رمز QR لتسجيل الدخول إلى حساب GitHub"
+
+#: system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to visit sunnyhaibin's GitHub Sponsors page"
+msgstr "امسح رمز QR لزيارة صفحة رعاة GitHub الخاصة ب sunnyhaibin"
+
+#: system/ui/widgets/network.py
+msgid "Scanning Wi-Fi networks..."
+msgstr "جار البحث عن شبكات Wi-Fi..."
+
+#: system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Search"
+msgstr "بحث"
+
+#: system/ui/widgets/option_dialog.py
+msgid "Select"
+msgstr "اختيار"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Select a branch"
+msgstr "اختر فرعا"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Select a language"
+msgstr "اختر لغة"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Serial"
+msgstr "الرقم التسلسلي"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Snooze Update"
+msgstr "تأجيل التحديث"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Software"
+msgstr "البرنامج"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Standard"
+msgstr "قياسي"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "System Unresponsive"
+msgstr "النظام لا يستجيب"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "TAKE CONTROL IMMEDIATELY"
+msgstr "تول التحكم فورا"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "TEMP"
+msgstr "الحرارة"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Target Branch"
+msgstr "الفرع المستهدف"
+
+#: system/ui/widgets/network.py
+msgid "Tethering Password"
+msgstr "كلمة مرور نقطة الاتصال"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Toggles"
+msgstr "المفاتيح"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "UI Debug Mode"
+msgstr "وضع تصحيح الواجهة"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "UNINSTALL"
+msgstr "إلغاء التثبيت"
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "UPDATE"
+msgstr "تحديث"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Uninstall"
+msgstr "إلغاء التثبيت"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Unknown"
+msgstr "غير معروف"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Updates are only downloaded while the car is off."
+msgstr "يتم تنزيل التحديثات فقط عندما تكون السيارة متوقفة."
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Upgrade Now"
+msgstr "الترقية الآن"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid ""
+"Upload data from the driver facing camera and help improve the driver "
+"monitoring algorithm."
+msgstr ""
+"ارفع بيانات الكاميرا المواجهة للسائق وساعد في تحسين خوارزمية مراقبة السائق."
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Use Metric System"
+msgstr "استخدام النظام المتري"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "VEHICLE"
+msgstr "المركبة"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "VIEW"
+msgstr "عرض"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Waiting to start"
+msgstr "بانتظار البدء"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Welcome to sunnypilot"
+msgstr "مرحبا بك في القائد الآلي"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid ""
+"When enabled, pressing the accelerator pedal will disengage sunnypilot."
+msgstr ""
+"عند التفعيل، سيؤدي الضغط على دواسة الوقود إلى إلغاء تفعيل القائد الآلي."
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: system/ui/widgets/network.py
+msgid "Wi-Fi Network Metered"
+msgstr "شبكة Wi-Fi محدودة"
+
+#: system/ui/widgets/network.py
+msgid "Wrong password"
+msgstr "كلمة المرور غير صحيحة"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "You must accept the Terms of Service in order to use sunnypilot."
+msgstr "يجب قبول شروط الخدمة لاستخدام القائد الآلي."
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "You must accept the Terms of Service to use sunnypilot."
+msgstr "يجب قبول شروط الخدمة لاستخدام القائد الآلي."
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid ""
+"You must accept the Terms of Service to use sunnypilot. Read the latest "
+"terms at https://sunnypilot.ai/terms before continuing."
+msgstr ""
+"يجب قبول شروط الخدمة لاستخدام القائد الآلي. اقرأ أحدث الشروط قبل المتابعة."
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"accept\n"
+"terms"
+msgstr ""
+"قبول\n"
+"الشروط"
+
+#: openpilot/selfdrive/ui/onroad/driver_camera_dialog.py
+msgid "camera starting"
+msgstr "جار تشغيل الكاميرا"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "checking..."
+msgstr "جار التحقق..."
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"decline &\n"
+"uninstall"
+msgstr ""
+"رفض\n"
+"وإلغاء التثبيت"
+
+#: system/ui/widgets/network.py
+msgid "default"
+msgstr "افتراضي"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "down"
+msgstr "للأسفل"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "downloading..."
+msgstr "جار التنزيل..."
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "failed to check for update"
+msgstr "فشل التحقق من وجود تحديث"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "finalizing update..."
+msgstr "جار إنهاء التحديث..."
+
+#: system/ui/widgets/network.py
+msgid "for \"{}\""
+msgstr "ل \"{}\""
+
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "km/h"
+msgstr "كم/س"
+
+#: system/ui/widgets/network.py
+msgid "leave blank for automatic configuration"
+msgstr "اتركه فارغا للإعداد التلقائي"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "left"
+msgstr "لليسار"
+
+#: system/ui/widgets/network.py
+msgid "metered"
+msgstr "محدود"
+
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "mph"
+msgstr "ميل/س"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "never"
+msgstr "أبدا"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "nmk prime"
+msgstr "nmk prime"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "now"
+msgstr "الآن"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "or go to https://sunnypilot.ai/terms"
+msgstr "أو افتح صفحة شروط الخدمة"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "right"
+msgstr "لليمين"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "scroll to continue"
+msgstr "مرر للمتابعة"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "sunnypilot Longitudinal Control (Alpha)"
+msgstr "التحكم الطولي للقائد الآلي (ألفا)"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "sunnypilot Unavailable"
+msgstr "القائد الآلي غير متاح"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "sunnypilot longitudinal control may come in a future update."
+msgstr "قد يتوفر التحكم الطولي للقائد الآلي في تحديث مستقبلي."
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid ""
+"sunnypilot requires the device to be mounted within 4° left or right and "
+"within 5° up or 9° down."
+msgstr ""
+"يتطلب القائد الآلي تركيب الجهاز ضمن 4° يمينا أو يسارا وضمن 5° للأعلى أو 9°"
+" للأسفل."
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "swipe for QR code"
+msgstr "اسحب لرمز QR"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device.py
+msgid ""
+"terms &\n"
+"conditions"
+msgstr ""
+"الشروط\n"
+"والأحكام"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"terms of\n"
+"service"
+msgstr ""
+"شروط\n"
+"الخدمة"
+
+#: system/ui/widgets/network.py
+msgid "unmetered"
+msgstr "غير محدود"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "up"
+msgstr "للأعلى"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked never"
+msgstr "محدث، لم يتم التحقق سابقا"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked {}"
+msgstr "محدث، آخر تحقق {}"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "update available"
+msgstr "يتوفر تحديث"
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "{} ALERT"
+msgid_plural "{} ALERTS"
+msgstr[0] "{} تنبيه"
+msgstr[1] "{} تنبيه"
+msgstr[2] "{} تنبيهان"
+msgstr[3] "{} تنبيهات"
+msgstr[4] "{} تنبيها"
+msgstr[5] "{} تنبيه"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} day ago"
+msgid_plural "{} days ago"
+msgstr[0] "قبل {} يوم"
+msgstr[1] "قبل {} يوم"
+msgstr[2] "قبل {} يومين"
+msgstr[3] "قبل {} أيام"
+msgstr[4] "قبل {} يوما"
+msgstr[5] "قبل {} يوم"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} hour ago"
+msgid_plural "{} hours ago"
+msgstr[0] "قبل {} ساعة"
+msgstr[1] "قبل {} ساعة"
+msgstr[2] "قبل {} ساعتين"
+msgstr[3] "قبل {} ساعات"
+msgstr[4] "قبل {} ساعة"
+msgstr[5] "قبل {} ساعة"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} minute ago"
+msgid_plural "{} minutes ago"
+msgstr[0] "قبل {} دقيقة"
+msgstr[1] "قبل {} دقيقة"
+msgstr[2] "قبل {} دقيقتين"
+msgstr[3] "قبل {} دقائق"
+msgstr[4] "قبل {} دقيقة"
+msgstr[5] "قبل {} دقيقة"
+
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+msgid "{} segment of your driving is in the training dataset so far."
+msgid_plural "{} segments of your driving is in the training dataset so far."
+msgstr[0] "حتى الآن، يوجد {} مقطع من قيادتك في مجموعة بيانات التدريب."
+msgstr[1] "حتى الآن، يوجد {} مقطع من قيادتك في مجموعة بيانات التدريب."
+msgstr[2] "حتى الآن، يوجد {} مقطعان من قيادتك في مجموعة بيانات التدريب."
+msgstr[3] "حتى الآن، توجد {} مقاطع من قيادتك في مجموعة بيانات التدريب."
+msgstr[4] "حتى الآن، يوجد {} مقطعا من قيادتك في مجموعة بيانات التدريب."
+msgstr[5] "حتى الآن، يوجد {} مقطع من قيادتك في مجموعة بيانات التدريب."
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "✓ SUBSCRIBED"
+msgstr "✓ مشترك"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "🔥 Firehose Mode 🔥"
+msgstr "🔥 وضع المشاركة الكاملة 🔥"
+
+msgid "no alerts"
+msgstr "لا توجد تنبيهات"
+
+msgid "Device must be registered with the nmk.ai backend to pair."
+msgstr "يجب تسجيل الجهاز في خوادم nmk.ai حتى تتم عملية الاقتران."
+
+msgid "Please connect to Wi-Fi to complete initial pairing."
+msgstr "يرجى الاتصال بشبكة Wi-Fi لإكمال الاقتران الأولي."
+
+msgid "Please connect to Wi-Fi to update."
+msgstr "يرجى الاتصال بشبكة Wi-Fi للتحديث."
+
+msgid "ACTIVE"
+msgstr "نشط"
+
+msgid "INACTIVE: connect to an unmetered network"
+msgstr "غير نشط :اتصل بشبكة غير محدودة البيانات"
+
+msgid "Frequently Asked Questions"
+msgstr "الأسئلة الشائعة"
+
+msgid "Any fast phone or laptop charger should be fine."
+msgstr "أي شاحن سريع للهاتف أو الحاسوب المحمول سيكون مناسبا."
+
+msgid "Do all of my segments get pulled in Firehose Mode?"
+msgstr "هل يتم سحب كل مقاطع القيادة في وضع Firehose؟"
+
+msgid "Does it matter how or where I drive?"
+msgstr "هل يهم كيف أو أين أقود؟"
+
+msgid "Does it matter which software I run?"
+msgstr "هل يهم أي برنامج أستخدم؟"
+
+msgid "No, we selectively pull a subset of your segments."
+msgstr "لا، يتم سحب مجموعة مختارة فقط من مقاطع القيادة."
+
+msgid "Nope, just drive as you normally would."
+msgstr "لا، قد كالمعتاد فقط."
+
+msgid "What's a good USB-C adapter?"
+msgstr "ما محول USB-C المناسب؟"
+
+msgid ""
+"Yes, only upstream openpilot (and particular forks) are able to be used for "
+"training."
+msgstr ""
+"نعم، لا يمكن استخدام التدريب إلا مع القائد الآلي الأصلي وبعض الفروع المحددة."
+
+msgid "Disable"
+msgstr "تعطيل"
+
+msgid "No"
+msgstr "لا"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Default"
+msgstr "افتراضي"
+
+msgid "Off"
+msgstr "إيقاف"
+
+msgid "None"
+msgstr "بدون"
+
+msgid "Info"
+msgstr "معلومات"
+
+msgid "Warning"
+msgstr "تحذير"
+
+msgid "Fixed"
+msgstr "ثابت"
+
+msgid "Assist"
+msgstr "مساعدة"
+
+msgid "Combined"
+msgstr "مدمج"
+
+msgid "Custom ACC Speed Increments"
+msgstr "زيادات سرعة ACC مخصصة"
+
+msgid "Enable Dynamic Experimental Control"
+msgstr "تفعيل التحكم التجريبي الديناميكي"
+
+msgid "Intelligent Cruise Button Management (ICBM) (Alpha)"
+msgstr "إدارة أزرار مثبت السرعة الذكية (ICBM) (ألفا)"
+
+msgid "Long Press Increment"
+msgstr "زيادة الضغط الطويل"
+
+msgid "Short Press Increment"
+msgstr "زيادة الضغط القصير"
+
+msgid "Smart Cruise Control - Map"
+msgstr "مثبت السرعة الذكي - الخريطة"
+
+msgid "Smart Cruise Control - Vision"
+msgstr "مثبت السرعة الذكي - الرؤية"
+
+msgid "Speed Limit"
+msgstr "حد السرعة"
+
+msgid "Speed Limit Source"
+msgstr "مصدر حد السرعة"
+
+msgid "Speed Limit Offset"
+msgstr "هامش حد السرعة"
+
+msgid "Start the vehicle to check vehicle compatibility."
+msgstr "شغل المركبة للتحقق من التوافق."
+
+msgid ""
+"This feature can only be used with sunnypilot longitudinal control enabled."
+msgstr ""
+"لا يمكن استخدام هذه الميزة إلا عند تفعيل التحكم الطولي في القائد الآلي."
+
+msgid ""
+"This feature is not supported on this platform due to vehicle limitations."
+msgstr "هذه الميزة غير مدعومة على هذه المنصة بسبب قيود المركبة."
+
+msgid ""
+"sunnypilot Longitudinal Control is the default longitudinal control for this"
+" platform."
+msgstr "التحكم الطولي في القائد الآلي هو التحكم الطولي الافتراضي لهذه المنصة."
+
+msgid ""
+"Use map data to estimate the appropriate speed to drive through turns ahead."
+msgstr "استخدم بيانات الخريطة لتقدير السرعة المناسبة للمنعطفات القادمة."
+
+msgid ""
+"Use vision path predictions to estimate the appropriate speed to drive "
+"through turns ahead."
+msgstr "استخدم توقعات مسار الرؤية لتقدير السرعة المناسبة للمنعطفات القادمة."
+
+msgid "Car First"
+msgstr "المركبة أولا"
+
+msgid "Car Only"
+msgstr "المركبة فقط"
+
+msgid "Map First"
+msgstr "الخريطة أولا"
+
+msgid "Map Only"
+msgstr "الخريطة فقط"
+
+msgid "Customize Source"
+msgstr "تخصيص المصدر"
+
+msgid ""
+"Car First: Use Speed Limit data from Car if available, else use from "
+"OpenStreetMaps"
+msgstr ""
+"المركبة أولا :استخدم بيانات حد السرعة من المركبة إن توفرت، وإلا استخدم "
+"OpenStreetMaps."
+
+msgid "Car Only: Use Speed Limit data only from Car"
+msgstr "المركبة فقط :استخدم بيانات حد السرعة من المركبة فقط."
+
+msgid ""
+"Map First: Use Speed Limit data from OpenStreetMaps if available, else use "
+"from Car"
+msgstr ""
+"الخريطة أولا :استخدم بيانات حد السرعة من OpenStreetMaps إن توفرت، وإلا "
+"استخدم المركبة."
+
+msgid "Map Only: Use Speed Limit data only from OpenStreetMaps"
+msgstr "الخريطة فقط :استخدم بيانات حد السرعة من OpenStreetMaps فقط."
+
+msgid "Combined: Use combined Speed Limit data from Car & OpenStreetMaps"
+msgstr "مدمج :استخدم بيانات حد السرعة المدمجة من المركبة وOpenStreetMaps."
+
+msgid "Error Log"
+msgstr "سجل الأخطاء"
+
+msgid "GitHub Runner Service"
+msgstr "خدمة GitHub Runner"
+
+msgid "Quickboot Mode"
+msgstr "وضع التشغيل السريع"
+
+msgid "Show Advanced Controls"
+msgstr "إظهار عناصر التحكم المتقدمة"
+
+msgid "copyparty Service"
+msgstr "خدمة copyparty"
+
+msgid "Enables or disables the GitHub runner service."
+msgstr "يفعل أو يعطل خدمة GitHub Runner."
+
+msgid "View the error log for sunnypilot crashes."
+msgstr "عرض سجل أخطاء تعطل القائد الآلي."
+
+msgid "Would you like to delete this log?"
+msgstr "هل تريد حذف هذا السجل؟"
+
+msgid "Always On"
+msgstr "تشغيل دائم"
+
+msgid "Wake Up Behavior"
+msgstr "سلوك الاستيقاظ"
+
+msgid "Offroad"
+msgstr "خارج الطريق"
+
+msgid "Enable Always Offroad"
+msgstr "تفعيل خارج الطريق دائما"
+
+msgid "Exit Always Offroad"
+msgstr "الخروج من خارج الطريق دائما"
+
+msgid "Max Time Offroad"
+msgstr "الحد الأقصى خارج الطريق"
+
+msgid "Onroad Uploads"
+msgstr "رفع البيانات أثناء القيادة"
+
+msgid "Quiet Mode"
+msgstr "الوضع الهادئ"
+
+msgid "Reset Settings"
+msgstr "إعادة ضبط الإعدادات"
+
+msgid "Training Guide"
+msgstr "دليل التدريب"
+
+msgid "Driver Camera Preview"
+msgstr "معاينة كاميرا السائق"
+
+msgid "Are you sure you want to enter Always Offroad mode?"
+msgstr "هل تريد بالتأكيد الدخول إلى وضع خارج الطريق دائما؟"
+
+msgid "Are you sure you want to exit Always Offroad mode?"
+msgstr "هل تريد بالتأكيد الخروج من وضع خارج الطريق دائما؟"
+
+msgid ""
+"Are you sure you want to reset all sunnypilot settings to default? Once the "
+"settings are reset, there is no going back."
+msgstr ""
+"هل تريد بالتأكيد إعادة كل إعدادات القائد الآلي إلى الوضع الافتراضي؟ بعد "
+"إعادة الضبط لا يمكن التراجع."
+
+msgid "The reset cannot be undone. You have been warned."
+msgstr "لا يمكن التراجع عن إعادة الضبط. تم تنبيهك."
+
+msgid "Auto (Dark)"
+msgstr "تلقائي (داكن)"
+
+msgid "Auto (Default)"
+msgstr "تلقائي (افتراضي)"
+
+msgid "Interactivity Timeout"
+msgstr "مهلة التفاعل"
+
+msgid "Onroad Brightness"
+msgstr "سطوع شاشة القيادة"
+
+msgid "Onroad Brightness Delay"
+msgstr "تأخير سطوع شاشة القيادة"
+
+msgid "Screen Off"
+msgstr "إطفاء الشاشة"
+
+msgid "Current Model"
+msgstr "النموذج الحالي"
+
+msgid "Default Model"
+msgstr "النموذج الافتراضي"
+
+msgid "Driving Model"
+msgstr "نموذج القيادة"
+
+msgid "Vision Model"
+msgstr "نموذج الرؤية"
+
+msgid "Policy Model"
+msgstr "نموذج السياسة"
+
+msgid "Off-Policy Model"
+msgstr "نموذج خارج السياسة"
+
+msgid "On-Policy Model"
+msgstr "نموذج ضمن السياسة"
+
+msgid "Fetching Latest Models"
+msgstr "جار جلب أحدث النماذج"
+
+msgid "Select a Model"
+msgstr "اختر نموذجا"
+
+msgid "Refresh Model List"
+msgstr "تحديث قائمة النماذج"
+
+msgid "Clear Cache"
+msgstr "مسح الذاكرة المؤقتة"
+
+msgid "Clear Model Cache"
+msgstr "مسح ذاكرة النماذج المؤقتة"
+
+msgid "Cancel Download"
+msgstr "إلغاء التنزيل"
+
+msgid "CLEAR"
+msgstr "مسح"
+
+msgid "REFRESH"
+msgstr "تحديث"
+
+msgid "ready"
+msgstr "جاهز"
+
+msgid "Software Delay:"
+msgstr "تأخير البرنامج:"
+
+msgid "Actuator Delay:"
+msgstr "تأخير المشغل:"
+
+msgid "Live Steer Delay:"
+msgstr "تأخير التوجيه المباشر:"
+
+msgid "Total Delay:"
+msgstr "إجمالي التأخير:"
+
+msgid "Adjust Software Delay"
+msgstr "ضبط تأخير البرنامج"
+
+msgid "Live Learning Steer Delay"
+msgstr "تعلم تأخير التوجيه المباشر"
+
+msgid "Use Lane Turn Desires"
+msgstr "استخدام رغبات انعطاف المسار"
+
+msgid "Adjust Lane Turn Speed"
+msgstr "ضبط سرعة رغبة الانعطاف للمسار"
+
+msgid "Scan"
+msgstr "بحث"
+
+msgid "Scanning..."
+msgstr "جار البحث..."
+
+msgid "Country"
+msgstr "الدولة"
+
+msgid "State"
+msgstr "الولاية"
+
+msgid "All states (~6.0 GB)"
+msgstr "كل الولايات (~6.0 غيغابايت)"
+
+msgid "Database Update"
+msgstr "تحديث قاعدة البيانات"
+
+msgid "Downloaded Maps"
+msgstr "الخرائط المنزلة"
+
+msgid "Downloading Map"
+msgstr "جار تنزيل الخريطة"
+
+msgid "Downloading Maps..."
+msgstr "جار تنزيل الخرائط..."
+
+msgid "Error: Invalid download. Retry."
+msgstr "خطأ :تنزيل غير صالح. أعد المحاولة."
+
+msgid "FETCHING..."
+msgstr "جار الجلب..."
+
+msgid "Last checked {}"
+msgstr "آخر فحص {}"
+
+msgid "Mapd Version"
+msgstr "إصدار Mapd"
+
+msgid "Start Download"
+msgstr "بدء التنزيل"
+
+msgid "DELETE"
+msgstr "حذف"
+
+msgid "Yes, delete all maps"
+msgstr "نعم، احذف كل الخرائط"
+
+msgid "Cruise"
+msgstr "مثبت السرعة"
+
+msgid "Display"
+msgstr "العرض"
+
+msgid "Models"
+msgstr "النماذج"
+
+msgid "OSM"
+msgstr "OSM"
+
+msgid "Steering"
+msgstr "التوجيه"
+
+msgid "Trips"
+msgstr "الرحلات"
+
+msgid "Vehicle"
+msgstr "المركبة"
+
+msgid "Visuals"
+msgstr "المرئيات"
+
+msgid "Disable Updates"
+msgstr "تعطيل التحديثات"
+
+msgid "Customize Lane Change"
+msgstr "تخصيص تغيير المسار"
+
+msgid "Customize MADS"
+msgstr "تخصيص MADS"
+
+msgid "Customize Torque Params"
+msgstr "تخصيص معاملات العزم"
+
+msgid "Enforce Torque Lateral Control"
+msgstr "فرض التحكم الجانبي بالعزم"
+
+msgid "Minimum Speed to Pause Lateral Control"
+msgstr "أقل سرعة لإيقاف التحكم الجانبي مؤقتا"
+
+msgid "Modular Assistive Driving System (MADS)"
+msgstr "نظام القيادة المساعدة المعياري (MADS)"
+
+msgid "Neural Network Lateral Control (NNLC)"
+msgstr "التحكم الجانبي بالشبكة العصبية (NNLC)"
+
+msgid "Pause Lateral Control with Blinker"
+msgstr "إيقاف التحكم الجانبي مؤقتا مع الإشارة"
+
+msgid "Post-Blinker Delay"
+msgstr "تأخير ما بعد الإشارة"
+
+msgid "Auto Lane Change by Blinker"
+msgstr "تغيير المسار تلقائيا بالإشارة"
+
+msgid "Auto Lane Change: Delay with Blind Spot"
+msgstr "تغيير المسار تلقائيا :التأخير مع النقطة العمياء"
+
+msgid "Nudge"
+msgstr "دفعة بسيطة"
+
+msgid "Nudgeless"
+msgstr "بدون دفعة"
+
+msgid "Disengage"
+msgstr "إلغاء التفعيل"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"
+
+msgid "Remain Active"
+msgstr "البقاء نشطا"
+
+msgid "Steering Mode on Brake Pedal"
+msgstr "وضع التوجيه عند دواسة الفرامل"
+
+msgid "Toggle with Main Cruise"
+msgstr "التبديل مع مثبت السرعة الرئيسي"
+
+msgid "Unified Engagement Mode (UEM)"
+msgstr "وضع التفعيل الموحد (UEM)"
+
+msgid "Enable Custom Tuning"
+msgstr "تفعيل الضبط المخصص"
+
+msgid "Friction"
+msgstr "الاحتكاك"
+
+msgid "Lateral Acceleration Factor"
+msgstr "عامل التسارع الجانبي"
+
+msgid "Manual Real-Time Tuning"
+msgstr "ضبط يدوي فوري"
+
+msgid "Offline Only"
+msgstr "دون اتصال فقط"
+
+msgid "Real-Time & Offline"
+msgstr "فوري ودون اتصال"
+
+msgid "Self-Tune"
+msgstr "الضبط الذاتي"
+
+msgid "Torque Control Tune Version"
+msgstr "إصدار ضبط التحكم بالعزم"
+
+msgid "Select Torque Control Tune Version"
+msgstr "اختر إصدار ضبط التحكم بالعزم"
+
+msgid "Backup Failed"
+msgstr "فشل النسخ الاحتياطي"
+
+msgid "Backup Settings"
+msgstr "نسخ الإعدادات احتياطيا"
+
+msgid "Enable sunnylink"
+msgstr "تفعيل NMK"
+
+msgid "Not Paired"
+msgstr "غير مقترن"
+
+msgid "Not Sponsor"
+msgstr "ليس راعيا"
+
+msgid "Pair GitHub Account"
+msgstr "إقران حساب GitHub"
+
+msgid "Paired"
+msgstr "مقترن"
+
+msgid "Restore Failed"
+msgstr "فشلت الاستعادة"
+
+msgid "Restore Settings"
+msgstr "استعادة الإعدادات"
+
+msgid "SPONSOR"
+msgstr "راعي"
+
+msgid "Sponsor Status"
+msgstr "حالة الرعاية"
+
+msgid "THANKS â™¥"
+msgstr "شكرا ♥"
+
+msgid "ALL TIME"
+msgstr "كل الوقت"
+
+msgid "PAST WEEK"
+msgstr "الأسبوع الماضي"
+
+msgid "Drives"
+msgstr "القيادات"
+
+msgid "Hours"
+msgstr "الساعات"
+
+msgid "KM"
+msgstr "كم"
+
+msgid "Miles"
+msgstr "الأميال"
+
+msgid "Custom Longitudinal Tuning"
+msgstr "ضبط طولي مخصص"
+
+msgid "Dynamic"
+msgstr "ديناميكي"
+
+msgid "Predictive"
+msgstr "تنبؤي"
+
+msgid "Stop and Go (Beta)"
+msgstr "توقف وانطلاق (بيتا)"
+
+msgid "Stop and Go for Manual Parking Brake (Beta)"
+msgstr "توقف وانطلاق لفرامل التوقف اليدوية (بيتا)"
+
+msgid "Cooperative Steering (Beta)"
+msgstr "التوجيه التعاوني (بيتا)"
+
+msgid "Enforce Factory Longitudinal Control"
+msgstr "فرض التحكم الطولي الأصلي للمصنع"
+
+msgid "Stop and Go Hack (Alpha)"
+msgstr "حيلة التوقف والانطلاق (ألفا)"
+
+msgid "Colors represent vehicle fingerprint status:"
+msgstr "تمثل الألوان حالة بصمة المركبة:"
+
+msgid "Enter model year (e.g., 2021) and model (Toyota Corolla):"
+msgstr "أدخل سنة الطراز (مثل 2021) والموديل (Toyota Corolla):"
+
+msgid "Fingerprinted automatically"
+msgstr "تم التعرف على البصمة تلقائيا"
+
+msgid "Manually selected fingerprint"
+msgstr "بصمة مختارة يدويا"
+
+msgid "No vehicle selected"
+msgstr "لم يتم اختيار مركبة"
+
+msgid "Not fingerprinted or manually selected"
+msgstr "لم يتم التعرف على البصمة أو اختيارها يدويا"
+
+msgid "Search your vehicle"
+msgstr "ابحث عن مركبتك"
+
+msgid "Select a vehicle"
+msgstr "اختر مركبة"
+
+msgid "Unrecognized Vehicle"
+msgstr "مركبة غير معروفة"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Bottom"
+msgstr "أسفل"
+
+msgid "Right"
+msgstr "يمين"
+
+msgid "Right & Bottom"
+msgstr "يمين وأسفل"
+
+msgid "Distance"
+msgstr "المسافة"
+
+msgid "Speed"
+msgstr "السرعة"
+
+msgid "Time"
+msgstr "الوقت"
+
+msgid "Developer UI"
+msgstr "واجهة المطور"
+
+msgid "Display Metrics Below Chevron"
+msgstr "عرض المقاييس أسفل المؤشر"
+
+msgid "Display Road Name"
+msgstr "عرض اسم الطريق"
+
+msgid "Display Turn Signals"
+msgstr "عرض إشارات الانعطاف"
+
+msgid "Enable Standstill Timer"
+msgstr "تفعيل مؤقت التوقف"
+
+msgid "Enable Tesla Rainbow Mode"
+msgstr "تفعيل وضع قوس قزح Tesla"
+
+msgid "Green Traffic Light Alert (Beta)"
+msgstr "تنبيه الإشارة الخضراء (بيتا)"
+
+msgid "Lead Departure Alert (Beta)"
+msgstr "تنبيه تحرك المركبة الأمامية (بيتا)"
+
+msgid "Real-time Acceleration Bar"
+msgstr "شريط التسارع الفوري"
+
+msgid "Show Blind Spot Warnings"
+msgstr "إظهار تحذيرات النقطة العمياء"
+
+msgid "Speedometer: Always Display True Speed"
+msgstr "عداد السرعة :عرض السرعة الحقيقية دائما"
+
+msgid "Speedometer: Hide from Onroad Screen"
+msgstr "عداد السرعة :إخفاء من شاشة القيادة"
+
+msgid "Steering Arc"
+msgstr "قوس التوجيه"
+
+msgid "DISABLED"
+msgstr "معطل"
+
+msgid "FAULT"
+msgstr "خلل"
+
+msgid "REGIST..."
+msgstr "تسجيل..."
+
+msgid "SUNNYLINK"
+msgstr "القائد الآلي"
+
+msgid "active model"
+msgstr "النموذج النشط"
+
+msgid "cache size"
+msgstr "حجم الذاكرة المؤقتة"
+
+msgid "cancel download"
+msgstr "إلغاء التنزيل"
+
+msgid "default model"
+msgstr "النموذج الافتراضي"
+
+msgid "download failed"
+msgstr "فشل التنزيل"
+
+msgid "downloading"
+msgstr "جار التنزيل"
+
+msgid "error"
+msgstr "خطأ"
+
+msgid "progress"
+msgstr "التقدم"
+
+msgid "select model"
+msgstr "اختر النموذج"
+
+msgid "backing up"
+msgstr "جار النسخ الاحتياطي"
+
+msgid "backup"
+msgstr "نسخ احتياطي"
+
+msgid "backup settings"
+msgstr "نسخ الإعدادات احتياطيا"
+
+msgid "device id"
+msgstr "معرف الجهاز"
+
+msgid "enable sunnylink"
+msgstr "تفعيل NMK"
+
+msgid "failed"
+msgstr "فشل"
+
+msgid "no internet"
+msgstr "لا يوجد إنترنت"
+
+msgid "pair"
+msgstr "إقران"
+
+msgid "paired"
+msgstr "مقترن"
+
+msgid "restore"
+msgstr "استعادة"
+
+msgid "restore settings"
+msgstr "استعادة الإعدادات"
+
+msgid "restoring"
+msgstr "جار الاستعادة"
+
+msgid "settings backed up"
+msgstr "تم نسخ الإعدادات احتياطيا"
+
+msgid "slide to backup"
+msgstr "اسحب للنسخ الاحتياطي"
+
+msgid "slide to restore"
+msgstr "اسحب للاستعادة"
+
+msgid "sponsor"
+msgstr "راعي"
+
+msgid "sponsor tier"
+msgstr "مستوى الرعاية"
+
+msgid "sunnylink dongle id not found"
+msgstr "لم يتم العثور على معرف دونجل NMK"
+
+msgid "sunnylink uploader"
+msgstr "رافع NMK"
+
+msgid "thanks"
+msgstr "شكرا"
+
+msgid "unable to restore"
+msgstr "تعذرت الاستعادة"
+
+msgid "become a sunnypilot sponsor"
+msgstr "كن راعيا للقائد الآلي"
+
+msgid "pair with sunnylink"
+msgstr "الاقتران مع NMK"
+
+msgid "Near"
+msgstr "قريب"
+
+msgid "update required"
+msgstr "التحديث مطلوب"
+
+msgid ""
+"the download size\n"
+"is approximately 1 GB"
+msgstr ""
+"حجم التنزيل\n"
+"حوالي 1 غيغابايت"
+
+msgid ""
+"caution: installing\n"
+"3rd party software"
+msgstr ""
+"تحذير :تثبيت\n"
+"برنامج طرف ثالث"
+
+msgid "swipe down to go back"
+msgstr "اسحب للأسفل للعودة"
+
+msgid "• It has not been tested by nmk."
+msgstr "• لم يتم اختباره بواسطة nmk."
+
+msgid "• It may not comply with safety standards."
+msgstr "• قد لا يتوافق مع معايير السلامة."
+
+msgid "• It may damage your device and/or vehicle."
+msgstr "• قد يسبب ضررا لجهازك و/أو مركبتك."
+
+msgid ""
+"how to restore to a\n"
+"factory state later"
+msgstr ""
+"كيفية الاستعادة إلى\n"
+"حالة المصنع لاحقا"
+
+msgid ""
+"reboot\n"
+"device"
+msgstr ""
+"إعادة تشغيل\n"
+"الجهاز"
+
+msgid ""
+"connect to\n"
+"internet"
+msgstr ""
+"الاتصال\n"
+"بالإنترنت"
+
+msgid ""
+"reset &\n"
+"erase"
+msgstr ""
+"إعادة ضبط\n"
+"ومسح"
+
+msgid "cancel"
+msgstr "إلغاء"
+
+msgid "factory reset"
+msgstr "إعادة ضبط المصنع"
+
+msgid ""
+"resetting erases\n"
+"all user content & data"
+msgstr ""
+"إعادة الضبط تمسح\n"
+"كل محتوى وبيانات المستخدم"
+
+msgid ""
+"driver monitoring\n"
+"check"
+msgstr ""
+"فحص مراقبة\n"
+"السائق"
+
+msgid "looking for driver"
+msgstr "جار البحث عن السائق"
+
+msgid ""
+"make sure nmk\n"
+"four can see your face"
+msgstr ""
+"تأكد أن nmk\n"
+"four يستطيع رؤية وجهك"
+
+msgid "allow data uploading"
+msgstr "السماح برفع البيانات"
+
+msgid "no, don't upload"
+msgstr "لا، لا ترفع البيانات"
+
+msgid "driver camera data"
+msgstr "بيانات كاميرا السائق"
+
+msgid "what is sunnypilot?"
+msgstr "ما هو القائد الآلي؟"
+
+msgid "SSH keys"
+msgstr "مفاتيح SSH"
+
+msgid "Not set"
+msgstr "غير محدد"
+
+msgid "joystick debug mode"
+msgstr "وضع تصحيح عصا التحكم"
+
+msgid "longitudinal maneuver mode"
+msgstr "وضع مناورة التحكم الطولي"
+
+msgid "lateral maneuver mode"
+msgstr "وضع مناورة التحكم الجانبي"
+
+msgid "alpha longitudinal"
+msgstr "التحكم الطولي ألفا"
+
+msgid "ui debug mode"
+msgstr "وضع تصحيح الواجهة"
+
+msgid "reset calibration"
+msgstr "إعادة ضبط المعايرة"
+
+msgid "reset"
+msgstr "إعادة ضبط"
+
+msgid "uninstall sunnypilot"
+msgstr "إلغاء تثبيت القائد الآلي"
+
+msgid "uninstall"
+msgstr "إلغاء التثبيت"
+
+msgid "regulatory info"
+msgstr "معلومات تنظيمية"
+
+msgid ""
+"driver\n"
+"camera preview"
+msgstr ""
+"معاينة\n"
+"كاميرا السائق"
+
+msgid ""
+"review\n"
+"training guide"
+msgstr ""
+"مراجعة\n"
+"دليل التدريب"
+
+msgid "toggles"
+msgstr "الخيارات"
+
+msgid "network"
+msgstr "الشبكة"
+
+msgid "device"
+msgstr "الجهاز"
+
+msgid "developer"
+msgstr "المطور"
+
+msgid "firehose"
+msgstr "Firehose"
+
+msgid "driving personality"
+msgstr "شخصية القيادة"
+
+msgid "aggressive"
+msgstr "هجومي"
+
+msgid "standard"
+msgstr "قياسي"
+
+msgid "relaxed"
+msgstr "هادئ"
+
+msgid "experimental mode"
+msgstr "الوضع التجريبي"
+
+msgid "use metric units"
+msgstr "استخدام الوحدات المترية"
+
+msgid "lane departure warnings"
+msgstr "تحذيرات مغادرة المسار"
+
+msgid "always-on driver monitor"
+msgstr "مراقبة السائق دائما"
+
+msgid "record & upload driver camera"
+msgstr "تسجيل ورفع كاميرا السائق"
+
+msgid "record & upload mic audio"
+msgstr "تسجيل ورفع صوت الميكروفون"
+
+msgid "enable sunnypilot"
+msgstr "تفعيل القائد الآلي"
+
+msgid "enable tethering"
+msgstr "تفعيل نقطة الاتصال"
+
+msgid "tethering password"
+msgstr "كلمة مرور نقطة الاتصال"
+
+msgid "enable roaming"
+msgstr "تفعيل التجوال"
+
+msgid "apn settings"
+msgstr "إعدادات APN"
+
+msgid "edit"
+msgstr "تعديل"
+
+msgid "cellular metered"
+msgstr "بيانات الجوال محدودة"
+
+msgid "slide to forget"
+msgstr "اسحب للنسيان"
+
+msgid "sunnylink"
+msgstr "القائد الآلي"
+
+msgid ""
+"Disable the sunnypilot Longitudinal Control (alpha) toggle to allow "
+"Intelligent Cruise Button Management."
+msgstr ""
+"عطل مفتاح التحكم الطولي في القائد الآلي (ألفا) للسماح بإدارة أزرار مثبت "
+"السرعة الذكية."
+
+msgid ""
+"Enable custom Short & Long press increments for cruise speed "
+"increase/decrease."
+msgstr "تفعيل زيادات مخصصة للضغط القصير والطويل عند رفع أو خفض سرعة المثبت."
+
+msgid ""
+"Enable toggle to allow the model to determine when to use sunnypilot ACC or "
+"sunnypilot End to End Longitudinal."
+msgstr ""
+"فعل المفتاح للسماح للنموذج بتحديد وقت استخدام ACC الخاص بالقائد الآلي أو "
+"التحكم الطولي من طرف إلى طرف الخاص بالقائد الآلي."
+
+msgid ""
+"Intelligent Cruise Button Management is currently unavailable on this "
+"platform."
+msgstr "إدارة أزرار مثبت السرعة الذكية غير متوفرة حاليا على هذه المنصة."
+
+msgid "%"
+msgstr "%"
+
+msgid ""
+"Assist: Adjusts the vehicle's cruise speed based on the current road's speed"
+" limit when operating the +/- buttons."
+msgstr ""
+"مساعدة :يعدل سرعة المثبت حسب حد السرعة الحالي للطريق عند استخدام أزرار +/-."
+
+msgid "Fixed: Adds a fixed offset [Speed Limit + Offset]"
+msgstr "ثابت :يضيف هامشا ثابتا [حد السرعة + الهامش]."
+
+msgid "Information: Displays the current road's speed limit."
+msgstr "معلومات :يعرض حد السرعة الحالي للطريق."
+
+msgid "None: No Offset"
+msgstr "بدون :لا يوجد هامش."
+
+msgid "Off: Disables the Speed Limit functions."
+msgstr "إيقاف :يعطل وظائف حد السرعة."
+
+msgid "Percent: Adds a percent offset [Speed Limit + (Offset % Speed Limit)]"
+msgstr ""
+"النسبة :تضيف هامشا بالنسبة المئوية [حد السرعة + (الهامش % من حد السرعة)]."
+
+msgid ""
+"Warning: Provides a warning when exceeding the current road's speed limit."
+msgstr "تحذير :يعطي تنبيها عند تجاوز حد السرعة الحالي للطريق."
+
+msgid ""
+"Quickboot mode requires updates to be disabled.<br>Enable 'Disable Updates' "
+"in the Software panel first."
+msgstr ""
+"يتطلب وضع التشغيل السريع تعطيل التحديثات.<br>فعل خيار 'تعطيل التحديثات' من "
+"لوحة البرامج أولا."
+
+msgid " (Default)"
+msgstr " (افتراضي)"
+
+msgid "Controls state of the device after boot/sleep."
+msgstr "يتحكم بحالة الجهاز بعد التشغيل أو الاستيقاظ."
+
+msgid "Default: Device will boot/wake-up normally & will be ready to engage."
+msgstr "افتراضي :سيعمل الجهاز أو يستيقظ بشكل طبيعي وسيكون جاهزا للتفعيل."
+
+msgid "(30h is the default)"
+msgstr "(30 ساعة هي القيمة الافتراضية)"
+
+msgid "Disengage to Enter Always Offroad Mode"
+msgstr "ألغ التفعيل للدخول إلى وضع خارج الطريق دائما"
+
+msgid "Offroad: Device will be in Always Offroad mode after boot/wake-up."
+msgstr ""
+"خارج الطريق :سيكون الجهاز في وضع خارج الطريق دائما بعد التشغيل أو "
+"الاستيقاظ."
+
+msgid "h"
+msgstr "س"
+
+msgid "m"
+msgstr "د"
+
+msgid ""
+"Adjust the software delay when Live Learning Steer Delay is toggled off. The"
+" default software delay value is 0.2"
+msgstr ""
+"يضبط تأخير البرنامج عند إيقاف تعلم تأخير التوجيه المباشر. القيمة الافتراضية "
+"لتأخير البرنامج هي 0.2."
+
+msgid ""
+"Model download has started in the background. We suggest resetting "
+"calibration. Would you like to do that now?"
+msgstr ""
+"بدأ تنزيل النموذج في الخلفية. ننصح بإعادة ضبط المعايرة. هل تريد فعل ذلك "
+"الآن؟"
+
+msgid "Only available when vehicle is off, or always offroad mode is on"
+msgstr ""
+"متاح فقط عندما تكون المركبة متوقفة أو عند تفعيل وضع خارج الطريق دائما."
+
+msgid "Set the maximum speed for lane turn desires. Default is 19 mph."
+msgstr "اضبط السرعة القصوى لرغبات انعطاف المسار. الافتراضي 19 ميل/س."
+
+msgid ""
+"This will delete ALL downloaded models from the cache except the currently "
+"active model. Are you sure?"
+msgstr ""
+"سيحذف هذا كل النماذج المنزلة من الذاكرة المؤقتة باستثناء النموذج النشط "
+"حاليا. هل أنت متأكد؟"
+
+msgid "Are you sure you want to delete all maps?"
+msgstr "هل تريد بالتأكيد حذف كل الخرائط؟"
+
+msgid ""
+"This will start the download process and it might take a while to complete."
+msgstr "سيبدأ هذا عملية التنزيل وقد تستغرق بعض الوقت حتى تكتمل."
+
+msgid ""
+"Please enable \"Always Offroad\" mode or turn off the vehicle to adjust "
+"these toggles."
+msgstr ""
+"يرجى تفعيل وضع \"خارج الطريق دائما\" أو إيقاف المركبة لتعديل هذه الخيارات."
+
+msgid "System reboot required for changes to take effect. Reboot now?"
+msgstr "يلزم إعادة تشغيل النظام لتطبيق التغييرات. هل تريد إعادة التشغيل الآن؟"
+
+msgid ""
+"When enabled, automatic software updates will be off.<br><b>This requires a "
+"reboot to take effect.</b>"
+msgstr ""
+"عند التفعيل، سيتم إيقاف التحديثات التلقائية للبرنامج.<br><b>يتطلب هذا إعادة "
+"تشغيل ليصبح ساريا.</b>"
+
+msgid "Delay before lateral control resumes after the turn signal ends."
+msgstr "التأخير قبل استئناف التحكم الجانبي بعد انتهاء إشارة الانعطاف."
+
+msgid ""
+"Enable this to enforce sunnypilot to steer with Torque lateral control."
+msgstr "فعل هذا لفرض التوجيه عبر التحكم الجانبي بالعزم في القائد الآلي."
+
+msgid ""
+"Pause lateral control with blinker when traveling below the desired speed "
+"selected."
+msgstr ""
+"إيقاف التحكم الجانبي مؤقتا مع الإشارة عند القيادة بسرعة أقل من السرعة "
+"المختارة."
+
+msgid "This platform supports all MADS settings."
+msgstr "هذه المنصة تدعم كل إعدادات MADS."
+
+msgid "This platform supports limited MADS settings."
+msgstr "هذه المنصة تدعم إعدادات MADS محدودة."
+
+msgid "s"
+msgstr "ث"
+
+msgid ""
+"Choose how Automatic Lane Centering (ALC) behaves after the brake pedal is "
+"manually pressed in sunnypilot."
+msgstr ""
+"اختر كيفية تصرف التمركز التلقائي في المسار (ALC) بعد الضغط اليدوي على دواسة"
+" الفرامل في القائد الآلي."
+
+msgid "Disengage: ALC will disengage when the brake pedal is pressed."
+msgstr "إلغاء التفعيل :سيتم إلغاء تفعيل ALC عند الضغط على دواسة الفرامل."
+
+msgid ""
+"Engage lateral and longitudinal control with cruise control engagement."
+msgstr "تفعيل التحكم الجانبي والطولي عند تفعيل مثبت السرعة."
+
+msgid ""
+"Note: For vehicles without LFA/LKAS button, disabling this will prevent "
+"lateral control engagement."
+msgstr ""
+"ملاحظة :في المركبات التي لا تحتوي زر LFA/LKAS، سيمنع تعطيل هذا الخيار تفعيل "
+"التحكم الجانبي."
+
+msgid ""
+"Note: Once lateral control is engaged via UEM, it will remain engaged until "
+"it is manually disabled via the MADS button or car shut off."
+msgstr ""
+"ملاحظة :عند تفعيل التحكم الجانبي عبر UEM، سيبقى مفعلا حتى يتم تعطيله "
+"يدويا عبر زر MADS أو إطفاء المركبة."
+
+msgid "Pause: ALC will pause when the brake pedal is pressed."
+msgstr "إيقاف مؤقت :سيتم إيقاف ALC مؤقتا عند الضغط على دواسة الفرامل."
+
+msgid "Remain Active: ALC will remain active when the brake pedal is pressed."
+msgstr "البقاء نشطا :سيبقى ALC نشطا عند الضغط على دواسة الفرامل."
+
+msgid ""
+"This feature defaults to OFF, and does not allow selection due to vehicle "
+"limitations."
+msgstr "هذه الميزة افتراضيا متوقفة ولا تسمح بالاختيار بسبب قيود المركبة."
+
+msgid ""
+"This feature defaults to ON, and does not allow selection due to vehicle "
+"limitations."
+msgstr "هذه الميزة افتراضيا مفعلة ولا تسمح بالاختيار بسبب قيود المركبة."
+
+msgid "This platform only supports Disengage mode due to vehicle limitations."
+msgstr "هذه المنصة تدعم وضع إلغاء التفعيل فقط بسبب قيود المركبة."
+
+msgid "Less Restrict Settings for Self-Tune (Beta)"
+msgstr "قيود أقل لإعدادات الضبط الذاتي (بيتا)"
+
+msgid ""
+"(Only for highest tiers, and does NOT bring ANY benefit to you yet. We are "
+"just testing data volume.)"
+msgstr ""
+"(لأعلى المستويات فقط، ولا يقدم لك أي فائدة حاليا. نحن نختبر حجم البيانات "
+"فقط.)"
+
+msgid ", but we'll be here when you're ready to come back."
+msgstr "، وسنكون هنا عندما تكون جاهزا للعودة."
+
+msgid "Are you sure you want to backup your current sunnypilot settings?"
+msgstr "هل أنت متأكد أنك تريد نسخ إعدادات القائد الآلي الحالية احتياطيا؟"
+
+msgid ""
+"Are you sure you want to restore the last backed up sunnypilot settings?"
+msgstr ""
+"هل أنت متأكد أنك تريد استعادة آخر نسخة احتياطية من إعدادات القائد الآلي؟"
+
+msgid ""
+"Become a sponsor of sunnypilot to get early access to sunnylink features "
+"when they become available."
+msgstr "كن راعيا للقائد الآلي للحصول على وصول مبكر إلى ميزات NMK عند توفرها."
+
+msgid "Click the Sponsor button for more details"
+msgstr "اضغط زر الراعي لمزيد من التفاصيل"
+
+msgid "Enable sunnylink uploader (infrastructure test)"
+msgstr "تفعيل رافع NMK (اختبار البنية التحتية)"
+
+msgid ""
+"Enable sunnylink uploader to allow sunnypilot to upload your driving data to"
+" sunnypilot servers. "
+msgstr ""
+"فعل رافع NMK للسماح للقائد الآلي برفع بيانات قيادتك إلى خوادم القائد الآلي."
+
+msgid "For secure backup, restore, and remote configuration"
+msgstr "للنسخ الاحتياطي والاستعادة والتهيئة عن بعد بأمان"
+
+msgid "Not going to lie, it's sad to see you disabled sunnylink"
+msgstr "بصراحة، من المؤسف رؤية تعطيلك ل NMK"
+
+msgid ""
+"Pair your GitHub account to grant your device sponsor benefits, including "
+"API access on sunnylink."
+msgstr ""
+"اقرن حساب GitHub لمنح جهازك مزايا الرعاية، بما في ذلك الوصول إلى API على "
+"NMK."
+
+msgid "Please reboot and try again."
+msgstr "يرجى إعادة التشغيل والمحاولة مرة أخرى."
+
+msgid "Settings backup completed."
+msgstr "اكتمل النسخ الاحتياطي للإعدادات."
+
+msgid "Settings restored. Confirm to restart the interface."
+msgstr "تمت استعادة الإعدادات. أكد لإعادة تشغيل الواجهة."
+
+msgid "Sponsorship isn't required for basic backup/restore"
+msgstr "الرعاية غير مطلوبة للنسخ الاحتياطي أو الاستعادة الأساسية"
+
+msgid "THANKS ♥"
+msgstr "شكرا ♥"
+
+msgid ""
+"This is the master switch, it will allow you to cutoff any sunnylink "
+"requests should you want to do that."
+msgstr "هذا هو المفتاح الرئيسي، ويسمح لك بإيقاف أي طلبات NMK إذا أردت ذلك."
+
+msgid ""
+"This may be due to weak internet connection or sunnylink registration issue."
+" "
+msgstr "قد يكون ذلك بسبب ضعف الاتصال بالإنترنت أو مشكلة في تسجيل NMK. "
+
+msgid "Unable to restore the settings, try again later."
+msgstr "تعذرت استعادة الإعدادات، حاول لاحقا."
+
+msgid "Welcome back!! We're excited to see you've enabled sunnylink again!"
+msgstr "مرحبا بعودتك! يسعدنا أنك فعلت NMK مرة أخرى!"
+
+msgid "sunnylink Dongle ID not found. "
+msgstr "لم يتم العثور على معرف دونجل NMK. "
+
+msgid ""
+"This feature is unavailable because sunnypilot Longitudinal Control (Alpha) "
+"is not enabled."
+msgstr ""
+"This feature is unavailable because القائد الآلي Longitudinal Control "
+"(Alpha) is not enabled."
+
+msgid "This feature is unavailable while the car is onroad."
+msgstr "هذه الميزة غير متاحة أثناء قيادة المركبة."
+
+msgid "Your vehicle will use the Default longitudinal tuning."
+msgstr "ستستخدم مركبتك الضبط الطولي الافتراضي."
+
+msgid "Your vehicle will use the Dynamic longitudinal tuning."
+msgstr "ستستخدم مركبتك الضبط الطولي الديناميكي."
+
+msgid "Your vehicle will use the Predictive longitudinal tuning."
+msgstr "ستستخدم مركبتك الضبط الطولي التنبؤي."
+
+msgid "Enable \"Always Offroad\" in Device panel, or turn vehicle off to toggle."
+msgstr "فعل \"خارج الطريق دائما\" في لوحة الجهاز، أو أوقف المركبة للتبديل."
+
+msgid ""
+"Experimental feature to enable auto-resume during stop-and-go for certain "
+"supported Subaru platforms."
+msgstr ""
+"ميزة تجريبية لتفعيل الاستئناف التلقائي أثناء التوقف والانطلاق لبعض منصات "
+"Subaru المدعومة."
+
+msgid "This feature is currently not available on this platform."
+msgstr "هذه الميزة غير متاحة حاليا على هذه المنصة."
+
+msgid ""
+"Allows the driver to provide limited steering input while openpilot is "
+"engaged."
+msgstr ""
+"Allows the driver to provide limited steering input while القائد الآلي is "
+"engaged."
+
+msgid ""
+"sunnypilot Longitudinal Control must be available and enabled for your "
+"vehicle to use this feature."
+msgstr ""
+"القائد الآلي Longitudinal Control must be available and enabled for your "
+"vehicle to use this feature."
+
+msgid ""
+"sunnypilot will not take over control of gas and brakes. Factory Toyota "
+"longitudinal control will be used."
+msgstr ""
+"القائد الآلي will not take over control of gas and brakes. Factory Toyota "
+"longitudinal control will be used."
+
+msgid "Select vehicle to force fingerprint manually."
+msgstr "اختر المركبة لفرض البصمة يدويا."
+
+msgid "This setting will take effect immediately."
+msgstr "سيصبح هذا الإعداد ساريا فورا."
+
+msgid "This setting will take effect once the device enters offroad state."
+msgstr "سيصبح هذا الإعداد ساريا عند دخول الجهاز إلى حالة خارج الطريق."
+
+msgid "Display real-time parameters and metrics from various sources."
+msgstr "عرض المعلمات والمقاييس الفورية من مصادر متعددة."
+
+msgid ""
+"Display steering arc on the driving screen when lateral control is enabled."
+msgstr "عرض قوس التوجيه على شاشة القيادة عند تفعيل التحكم الجانبي."
+
+msgid ""
+"For applicable vehicles, always display the true vehicle current speed from "
+"wheel speed sensors."
+msgstr ""
+"للمركبات المناسبة، اعرض دائما السرعة الحقيقية الحالية من حساسات سرعة "
+"العجلات."
+
+msgid "Show a timer on the HUD when the car is at a standstill."
+msgstr "إظهار مؤقت على شاشة القيادة عند توقف المركبة."
+
+msgid "This feature requires sunnypilot longitudinal control to be available."
+msgstr ""
+"This feature requires القائد الآلي longitudinal control to be available."
+
+msgid "When enabled, the speedometer on the onroad screen is not displayed."
+msgstr "عند التفعيل، لن يتم عرض عداد السرعة على شاشة القيادة."
+
+msgid "When enabled, visual turn indicators are drawn on the HUD."
+msgstr "عند التفعيل، يتم رسم مؤشرات الانعطاف المرئية على شاشة القيادة."
+
+msgid "disengage to enable always offroad"
+msgstr "ألغ التفعيل لتشغيل خارج الطريق دائما"
+
+msgid "slide to exit always offroad"
+msgstr "اسحب للخروج من خارج الطريق دائما"
+
+msgid "slide to force offroad"
+msgstr "اسحب لفرض خارج الطريق"
+
+msgid "please connect to WiFi & try again"
+msgstr "يرجى الاتصال ب WiFi والمحاولة مرة أخرى"
+
+msgid "please reboot & try again"
+msgstr "يرجى إعادة التشغيل والمحاولة مرة أخرى"
+
+msgid ""
+"Device will automatically shutdown after set time once the engine is turned off.\n"
+"(30h is the default)"
+msgstr ""
+"سيتم إيقاف الجهاز تلقائيا بعد الوقت المحدد عند إطفاء المحرك.\n"
+"(30 ساعة هي القيمة الافتراضية)"
+
+msgid ""
+"This will delete ALL downloaded maps\n"
+"\n"
+"Are you sure you want to delete all maps?"
+msgstr ""
+"سيحذف هذا كل الخرائط المنزلة\n"
+"\n"
+"هل تريد بالتأكيد حذف كل الخرائط؟"
+
+msgid "Free"
+msgstr "مجاني"
+
+msgid "Unpaired"
+msgstr "غير مقترن"
+
+msgid "Update"
+msgstr "تحديث"
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Enable openpilot"
+msgstr "تفعيل القائد الآلي"
+
+msgid "End-to-End Longitudinal Control"
+msgstr "التحكم الطولي الكامل (E2E)"
+
+msgid "New Driving Visualization"
+msgstr "تصور قيادة جديد"
+
+msgid ""
+"Use the sunnypilot system for adaptive cruise control and lane keep driver "
+"assistance. Your attention is required at all times to use this feature."
+msgstr ""
+"استخدم نظام القائد الآلي لمثبت السرعة التكيفي والحفاظ على المسار. يتطلب "
+"انتباهك الكامل في جميع الأوقات لاستخدام هذه الميزة."
+
+msgid ""
+"sunnypilot defaults to driving in chill mode. Experimental mode enables "
+"alpha-level features that aren't ready for chill mode. Experimental features"
+" are listed below:"
+msgstr ""
+"القائد الآلي يعمل افتراضيا في الوضع الهادئ. الوضع التجريبي يفعل ميزات في "
+"مرحلة الألفا غير جاهزة للوضع الهادئ. الميزات التجريبية مذكورة أدناه :"
+
+msgid ""
+"Let the driving model control the gas and brakes. sunnypilot will drive as "
+"it thinks a human would, including stopping for red lights and stop signs. "
+"Since the driving model decides the speed to drive, the set speed will only "
+"act as an upper bound. This is an alpha quality feature; mistakes should be "
+"expected."
+msgstr ""
+"دع نموذج القيادة يتحكم بالبنزين والفرامل. القائد الآلي سيقود كما يتوقع "
+"الإنسان، بما في ذلك التوقف عند الإشارات الحمراء وعلامات الوقوف. بما أن "
+"النموذج يقرر السرعة، فإن السرعة المحددة ستعمل كحد أعلى فقط. هذه ميزة بجودة "
+"ألفا — توقع وجود أخطاء."
+
+msgid ""
+"The driving visualization will transition to the road-facing wide-angle "
+"camera at low speeds to better show some turns. The Experimental mode logo "
+"will also be shown in the top right corner."
+msgstr ""
+"سيتحول تصور القيادة إلى الكاميرا العريضة المواجهة للطريق عند السرعات "
+"المنخفضة لإظهار بعض المنعطفات بشكل أوضح. سيظهر أيضا شعار الوضع التجريبي في "
+"الزاوية العلوية اليمنى."
+
+msgid ""
+"If you're driving at 20 mph (32 km/h) or below and have your blinker on, the"
+" car will plan a turn in that direction at the nearest drivable path. This "
+"prevents situations (like at red lights) where the car might plan the wrong "
+"turn direction."
+msgstr ""
+"إذا كنت تقود بسرعة 32 كم/س أو أقل وكان الغماز مفعلا، ستخطط السيارة "
+"للانعطاف في ذلك الاتجاه عبر أقرب مسار قابل للقيادة. هذا يمنع المواقف (مثل "
+"الإشارات الحمراء) التي قد تخطط فيها السيارة لاتجاه انعطاف خاطئ."
+
+msgid ""
+"Enable this for the car to learn and adapt its steering response time. "
+"Disable to use a fixed steering response time. Keeping this on provides the "
+"stock openpilot experience."
+msgstr ""
+"فعل هذا لتتعلم السيارة وتتكيف مع زمن استجابة التوجيه. عطله لاستخدام زمن "
+"ثابت. إبقاؤه مفعلا يوفر تجربة القائد الآلي الافتراضية."
+
+msgid ""
+"Intelligent Cruise Button Management is currently unavailable on this "
+"platform. Disable the sunnypilot Longitudinal Control (alpha) toggle to "
+"allow Intelligent Cruise Button Management."
+msgstr ""
+"إدارة أزرار مثبت السرعة الذكية غير متوفرة حاليا على هذه المنصة. عطل خيار "
+"التحكم الطولي (ألفا) للقائد الآلي للسماح بإدارة الأزرار الذكية."
+
+msgid ""
+"When enabled, sunnypilot will attempt to manage the built-in cruise control "
+"buttons by emulating button presses for limited longitudinal control."
+msgstr ""
+"عند التفعيل، سيحاول القائد الآلي إدارة أزرار مثبت السرعة المدمجة عبر محاكاة "
+"ضغطات الأزرار لتحكم طولي محدود."
+
+msgid ""
+"Enabling this will display warnings when a vehicle is detected in your blind"
+" spot as long as your car has BSM supported."
+msgstr ""
+"عند التفعيل، تظهر تحذيرات عند رصد مركبة في النقطة العمياء، شرط دعم سيارتك "
+"لميزة BSM."
+
+msgid ""
+"A beautiful rainbow effect on the path the model wants to take. It does not "
+"affect driving in any way."
+msgstr ""
+"تأثير قوس قزح جميل على المسار الذي يريد النموذج اتباعه. لا يؤثر على القيادة "
+"بأي شكل."
+
+msgid "Displays the name of the road the car is traveling on."
+msgstr "يعرض اسم الطريق الذي تسير عليه السيارة."
+
+msgid ""
+"The OpenStreetMap database of the location must be downloaded from the OSM "
+"panel to fetch the road name."
+msgstr ""
+"يجب تنزيل قاعدة بيانات OpenStreetMap للموقع من لوحة OSM لجلب اسم الطريق."
+
+msgid ""
+"A chime and on-screen alert will play when the traffic light you are waiting"
+" for turns green and you have no vehicle in front of you."
+msgstr ""
+"سيصدر تنبيه صوتي ومرئي عند تحول الإشارة التي تنتظرها للأخضر ولا توجد مركبة "
+"أمامك."
+
+msgid ""
+"Note: This chime is only designed as a notification. It is the driver's "
+"responsibility to observe their environment and make decisions accordingly."
+msgstr ""
+"ملاحظة :هذا التنبيه مصمم كإشعار فقط. مسؤولية مراقبة المحيط واتخاذ القرارات "
+"تقع على عاتق السائق."
+
+msgid ""
+"A chime and on-screen alert will play when you are stopped, and the vehicle "
+"in front of you start moving."
+msgstr "سيصدر تنبيه صوتي ومرئي عند توقفك وبدء حركة المركبة الأمامية."
+
+msgid ""
+"Show an indicator on the left side of the screen to display real-time "
+"vehicle acceleration and deceleration. This displays what the car is "
+"currently doing, not what the planner is requesting."
+msgstr ""
+"عرض مؤشر على يسار الشاشة لإظهار التسارع والتباطؤ الفوري. يعرض ما تفعله "
+"السيارة حاليا، وليس ما يطلبه المخطط."
+
+msgid "sunnypilot learns to drive by watching humans, like you, drive."
+msgstr "القائد الآلي يتعلم القيادة بمراقبة البشر، مثلك، أثناء القيادة."
+
+msgid ""
+"Firehose Mode allows you to maximize your training data uploads to improve "
+"openpilot's driving models. More data means bigger models, which means "
+"better Experimental Mode."
+msgstr ""
+"وضع المشاركة الكاملة يتيح رفع أقصى قدر من بيانات التدريب لتحسين نماذج قيادة "
+"القائد الآلي. بيانات أكثر = نماذج أكبر = وضع تجريبي أفضل."
+
+msgid ""
+"For maximum effectiveness, bring your device inside and connect to a good "
+"USB-C adapter and Wi-Fi weekly."
+msgstr ""
+"لأفضل النتائج، أحضر جهازك للداخل وصله بمحول USB-C جيد و Wi-Fi أسبوعيا."
+
+msgid ""
+"Firehose Mode can also work while you're driving if connected to a hotspot "
+"or unlimited SIM card."
+msgstr ""
+"وضع المشاركة الكاملة يعمل أثناء القيادة أيضا لو اتصلت بنقطة إنترنت أو شريحة"
+" بيانات غير محدودة."
+
+msgid ""
+"ADB (Android Debug Bridge) allows connecting to your device over USB or over"
+" the network. See https://docs.nmk.ai/how-to/connect-to-nmk for more info."
+msgstr ""
+"ADB (جسر تصحيح أندرويد) يتيح الاتصال بجهازك عبر USB أو الشبكة. راجع "
+"https://docs.nmk.ai/how-to/connect-to-nmk للمزيد."
+
+msgid "Cruise Fault: Restart the car to engage"
+msgstr "عطل في المثبت :أعد تشغيل السيارة للتفعيل"
+
+msgid "Cruise Fault"
+msgstr "عطل في مثبت السرعة"
+
+msgid "Toggle visibility of advanced sunnypilot controls."
+msgstr "تبديل ظهور عناصر التحكم المتقدمة للقائد الآلي."
+
+msgid ""
+"This only changes the visibility of the toggles; it does not change the "
+"actual enabled/disabled state."
+msgstr ""
+"هذا يغير ظهور الخيارات فقط ؛لا يغير الحالة الفعلية للتفعيل أو التعطيل."
+
+msgid ""
+"Warning: This grants SSH access to all public keys in your GitHub settings. "
+"Never enter a GitHub username other than your own. A nmk employee will NEVER"
+" ask you to add their GitHub username."
+msgstr ""
+"تحذير :هذا يمنح وصول SSH لجميع المفاتيح العامة في إعدادات GitHub الخاصة بك. "
+"لا تدخل أبدا اسم مستخدم GitHub غير اسمك. موظف NMK لن يطلب منك أبدا إضافة "
+"اسم مستخدمه على GitHub."
+
+msgid "🚀 sunnylink 🚀"
+msgstr "🚀 القائد الآلي 🚀"
+
+msgid "Sunnylink"
+msgstr "القائد الآلي"
